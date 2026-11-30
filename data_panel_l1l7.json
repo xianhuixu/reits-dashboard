@@ -2220,228 +2220,228 @@
     },
     {
       "date": "2026-06-18",
-      "ttmYield": 4.796,
+      "ttmYield": 4.424,
       "y10": 1.73,
-      "spread": 3.0659,
-      "pctile": 0.6391,
-      "pctileFull": 0.7429,
-      "n": 43
+      "spread": 2.6945,
+      "pctile": 0.5386,
+      "pctileFull": 0.6712,
+      "n": 44
     },
     {
       "date": "2026-06-26",
-      "ttmYield": 4.995,
+      "ttmYield": 4.598,
       "y10": 1.731,
-      "spread": 3.2638,
-      "pctile": 0.6479,
-      "pctileFull": 0.75,
-      "n": 43
+      "spread": 2.8661,
+      "pctile": 0.6039,
+      "pctileFull": 0.7188,
+      "n": 44
     },
     {
       "date": "2026-07-03",
-      "ttmYield": 4.779,
+      "ttmYield": 4.43,
       "y10": 1.746,
-      "spread": 3.0327,
-      "pctile": 0.6231,
-      "pctileFull": 0.7337,
-      "n": 46
-    },
-    {
-      "date": "2026-07-10",
-      "ttmYield": 4.793,
-      "y10": 1.74,
-      "spread": 3.053,
-      "pctile": 0.6245,
-      "pctileFull": 0.736,
-      "n": 46
-    },
-    {
-      "date": "2026-07-17",
-      "ttmYield": 4.825,
-      "y10": 1.74,
-      "spread": 3.0848,
-      "pctile": 0.6259,
-      "pctileFull": 0.7382,
-      "n": 46
-    },
-    {
-      "date": "2026-07-24",
-      "ttmYield": 4.913,
-      "y10": 1.728,
-      "spread": 3.1845,
-      "pctile": 0.6341,
-      "pctileFull": 0.7452,
-      "n": 46
-    },
-    {
-      "date": "2026-07-31",
-      "ttmYield": 4.904,
-      "y10": 1.714,
-      "spread": 3.1902,
-      "pctile": 0.63,
-      "pctileFull": 0.7436,
-      "n": 46
-    },
-    {
-      "date": "2026-08-07",
-      "ttmYield": 5.201,
-      "y10": 1.711,
-      "spread": 3.4896,
-      "pctile": 0.6836,
-      "pctileFull": 0.7818,
+      "spread": 2.6833,
+      "pctile": 0.5241,
+      "pctileFull": 0.6638,
       "n": 47
     },
     {
+      "date": "2026-07-10",
+      "ttmYield": 4.439,
+      "y10": 1.74,
+      "spread": 2.6994,
+      "pctile": 0.5241,
+      "pctileFull": 0.6654,
+      "n": 47
+    },
+    {
+      "date": "2026-07-17",
+      "ttmYield": 4.465,
+      "y10": 1.74,
+      "spread": 2.7248,
+      "pctile": 0.5392,
+      "pctileFull": 0.6776,
+      "n": 47
+    },
+    {
+      "date": "2026-07-24",
+      "ttmYield": 4.539,
+      "y10": 1.728,
+      "spread": 2.8109,
+      "pctile": 0.5763,
+      "pctileFull": 0.705,
+      "n": 47
+    },
+    {
+      "date": "2026-07-31",
+      "ttmYield": 4.537,
+      "y10": 1.714,
+      "spread": 2.8224,
+      "pctile": 0.575,
+      "pctileFull": 0.7054,
+      "n": 47
+    },
+    {
+      "date": "2026-08-07",
+      "ttmYield": 4.817,
+      "y10": 1.711,
+      "spread": 3.1055,
+      "pctile": 0.6382,
+      "pctileFull": 0.7505,
+      "n": 48
+    },
+    {
       "date": "2026-08-14",
-      "ttmYield": 5.175,
+      "ttmYield": 4.825,
       "y10": 1.696,
-      "spread": 3.4788,
-      "pctile": 0.6781,
-      "pctileFull": 0.779,
-      "n": 50
+      "spread": 3.1288,
+      "pctile": 0.6382,
+      "pctileFull": 0.7517,
+      "n": 51
     },
     {
       "date": "2026-08-21",
-      "ttmYield": 5.012,
+      "ttmYield": 4.677,
       "y10": 1.684,
-      "spread": 3.3286,
-      "pctile": 0.6382,
-      "pctileFull": 0.7528,
-      "n": 50
+      "spread": 2.9933,
+      "pctile": 0.6204,
+      "pctileFull": 0.7406,
+      "n": 51
     },
     {
       "date": "2026-08-28",
-      "ttmYield": 5.015,
+      "ttmYield": 4.694,
       "y10": 1.695,
-      "spread": 3.3197,
-      "pctile": 0.6286,
-      "pctileFull": 0.7474,
-      "n": 52
+      "spread": 2.999,
+      "pctile": 0.619,
+      "pctileFull": 0.7409,
+      "n": 53
     },
     {
       "date": "2026-09-04",
-      "ttmYield": 5.168,
+      "ttmYield": 4.837,
       "y10": 1.68,
-      "spread": 3.4878,
-      "pctile": 0.6795,
-      "pctileFull": 0.7831,
-      "n": 53
+      "spread": 3.1568,
+      "pctile": 0.641,
+      "pctileFull": 0.757,
+      "n": 54
     },
     {
       "date": "2026-09-11",
-      "ttmYield": 5.177,
+      "ttmYield": 4.843,
       "y10": 1.69,
-      "spread": 3.4866,
-      "pctile": 0.6726,
-      "pctileFull": 0.7794,
-      "n": 53
+      "spread": 3.1532,
+      "pctile": 0.6341,
+      "pctileFull": 0.7535,
+      "n": 54
     },
     {
       "date": "2026-09-18",
-      "ttmYield": 5.217,
+      "ttmYield": 4.883,
       "y10": 1.682,
-      "spread": 3.5352,
-      "pctile": 0.6946,
-      "pctileFull": 0.7952,
-      "n": 53
+      "spread": 3.2015,
+      "pctile": 0.6424,
+      "pctileFull": 0.7601,
+      "n": 54
     },
     {
       "date": "2026-09-24",
-      "ttmYield": 5.207,
+      "ttmYield": 4.876,
       "y10": 1.674,
-      "spread": 3.5335,
-      "pctile": 0.6878,
-      "pctileFull": 0.7914,
-      "n": 53
+      "spread": 3.2021,
+      "pctile": 0.6382,
+      "pctileFull": 0.7583,
+      "n": 54
     },
     {
       "date": "2026-09-30",
-      "ttmYield": 5.156,
+      "ttmYield": 4.829,
       "y10": 1.682,
-      "spread": 3.4734,
-      "pctile": 0.6556,
-      "pctileFull": 0.7709,
-      "n": 53
+      "spread": 3.1468,
+      "pctile": 0.6226,
+      "pctileFull": 0.7489,
+      "n": 54
     },
     {
       "date": "2026-10-09",
-      "ttmYield": 5.228,
+      "ttmYield": 4.898,
       "y10": 1.686,
-      "spread": 3.5412,
-      "pctile": 0.6933,
-      "pctileFull": 0.796,
-      "n": 53
+      "spread": 3.2117,
+      "pctile": 0.6396,
+      "pctileFull": 0.7603,
+      "n": 54
     },
     {
       "date": "2026-10-16",
-      "ttmYield": 5.154,
+      "ttmYield": 4.828,
       "y10": 1.648,
-      "spread": 3.506,
-      "pctile": 0.6726,
-      "pctileFull": 0.7832,
-      "n": 53
+      "spread": 3.1803,
+      "pctile": 0.6286,
+      "pctileFull": 0.7541,
+      "n": 54
     },
     {
       "date": "2026-10-23",
-      "ttmYield": 5.102,
+      "ttmYield": 4.78,
       "y10": 1.64,
-      "spread": 3.4621,
-      "pctile": 0.6424,
-      "pctileFull": 0.7643,
-      "n": 53
+      "spread": 3.1395,
+      "pctile": 0.6094,
+      "pctileFull": 0.7425,
+      "n": 54
     },
     {
       "date": "2026-10-30",
-      "ttmYield": 5.224,
+      "ttmYield": 4.894,
       "y10": 1.65,
-      "spread": 3.5745,
-      "pctile": 0.7084,
-      "pctileFull": 0.8087,
-      "n": 53
+      "spread": 3.2438,
+      "pctile": 0.6465,
+      "pctileFull": 0.7681,
+      "n": 54
     },
     {
       "date": "2026-11-06",
-      "ttmYield": 5.323,
+      "ttmYield": 4.983,
       "y10": 1.587,
-      "spread": 3.7364,
-      "pctile": 0.7387,
-      "pctileFull": 0.8293,
-      "n": 53
+      "spread": 3.3965,
+      "pctile": 0.6713,
+      "pctileFull": 0.7853,
+      "n": 54
     },
     {
       "date": "2026-11-13",
-      "ttmYield": 5.386,
+      "ttmYield": 5.038,
       "y10": 1.612,
-      "spread": 3.7741,
-      "pctile": 0.7455,
-      "pctileFull": 0.8345,
-      "n": 53
+      "spread": 3.4261,
+      "pctile": 0.674,
+      "pctileFull": 0.788,
+      "n": 54
     },
     {
       "date": "2026-11-20",
-      "ttmYield": 5.256,
+      "ttmYield": 4.917,
       "y10": 1.58,
-      "spread": 3.6761,
-      "pctile": 0.7208,
-      "pctileFull": 0.8192,
-      "n": 53
+      "spread": 3.3367,
+      "pctile": 0.641,
+      "pctileFull": 0.7676,
+      "n": 54
     },
     {
       "date": "2026-11-27",
-      "ttmYield": 5.295,
+      "ttmYield": 4.948,
       "y10": 1.597,
-      "spread": 3.6975,
-      "pctile": 0.7235,
-      "pctileFull": 0.8218,
-      "n": 53
+      "spread": 3.3504,
+      "pctile": 0.6465,
+      "pctileFull": 0.7722,
+      "n": 54
     },
     {
       "date": "2026-11-30",
-      "ttmYield": 5.519,
+      "ttmYield": 5.156,
       "y10": 1.584,
-      "spread": 3.9348,
-      "pctile": 0.7545,
-      "pctileFull": 0.8423,
-      "n": 53
+      "spread": 3.5723,
+      "pctile": 0.7062,
+      "pctileFull": 0.8113,
+      "n": 54
     }
   ],
   "operatingIrrSeries": [
@@ -2984,8 +2984,8 @@
   "propertySpread": {
     "asOf": "2026-11-30",
     "coverage": {
-      "included": 53,
-      "mcapWeighted": 53,
+      "included": 54,
+      "mcapWeighted": 54,
       "universe": 58,
       "excluded": [
         {
@@ -3008,20 +3008,20 @@
       ]
     },
     "latest": {
-      "ttmYieldMcap": 5.519,
-      "ttmYieldMedian": 5.817,
+      "ttmYieldMcap": 5.156,
+      "ttmYieldMedian": 5.743,
       "y10": 1.584,
-      "spreadBp": 393.5,
-      "spreadMedianBp": 423.3,
-      "pctRolling3y": 75.4,
-      "pctFull": 84.2,
-      "pctSinceN10": 76.6,
+      "spreadBp": 357.2,
+      "spreadMedianBp": 415.9,
+      "pctRolling3y": 70.6,
+      "pctFull": 81.1,
+      "pctSinceN10": 72.0,
       "pctRolling3yMedian": 100.0,
       "pctFullMedian": 100.0,
       "defaultPct": "pctRolling3y"
     },
     "gate60d": {
-      "pctileChangePP": 12.6,
+      "pctileChangePP": 8.7,
       "from": "2026-08-28",
       "to": "2026-11-30",
       "basis": "滚动 3 年分位（市值加权），60 个交易日"
@@ -3358,10 +3358,10 @@
       "y10Now": 1.584,
       "y10YearAgo": 1.841,
       "pointToPointBp": -25.7,
-      "ttmYieldMcap": 5.52,
+      "ttmYieldMcap": 5.16,
       "distYoYMedianPct": 2.25,
-      "distDragBp": 12.4,
-      "netBp": 11.8,
+      "distDragBp": 11.6,
+      "netBp": 11.0,
       "dominant": "rate",
       "text": "利率顺风占优：利率下行快过分派回落",
       "method": "利率顺风 = −(近 1 年 10Y 日均 − 前 1 年日均)，与 TTM 分派同窗口；点对点（t vs t−365）仅作次要参考。分派拖累 = 市值加权 TTM 分派率 × 分派同比中位数。"
@@ -3446,10 +3446,26 @@
         "distNDown": 3,
         "distState": "下滑",
         "valueTrap": false
+      },
+      {
+        "sector": "商业不动产",
+        "nReits": 1,
+        "yieldMcap": 0.0,
+        "spreadBp": -158.4,
+        "spreadMedianBp": -158.4,
+        "pctFull": 98.2,
+        "historyDays": 165,
+        "since": "2026-06-18",
+        "shortHistory": true,
+        "distYoYPct": null,
+        "distYoYN": 0,
+        "distNDown": 0,
+        "distState": null,
+        "valueTrap": false
       }
     ],
     "status": "ok",
-    "updated": "2026-11-30 10:50:02",
+    "updated": "2026-11-30 22:21:13",
     "source": "新浪 CN_MarketData 日收盘（不复权）· 东方财富 F10 分红送配详情 / 规模变动（季末份额）· 中债 10Y（macro_series.json，东财 RPTA_WEB_TREASURYYIELD）",
     "label": "产权利差 = 市值加权 TTM 分派率 − 中债 10Y",
     "pctNote": "默认显示滚动 3 年分位；2022 年以来全样本分位见悬浮提示（2022—2023H1 截面仅 2–6 只，早期噪音大）",
@@ -3460,19 +3476,22 @@
         "failed": []
       },
       "dists": {
-        "ok": 56,
+        "ok": 54,
         "failed": [
-          "180301.SZ",
+          "508098.SH",
+          "508027.SH",
+          "508099.SH",
           "180503.SZ"
         ]
       },
       "units": {
-        "ok": 57,
+        "ok": 56,
         "failed": [
+          "508000.SH",
           "508600.SH"
         ]
       },
-      "elapsedS": 189.6
+      "elapsedS": 200.6
     }
   },
   "operatingDisclosedIrr": {
