@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-07 18:56:51",
+ "updated": "2026-12-08 06:51:26",
  "lastTradeDate": "2026-12-07",
- "count": 88,
+ "count": 81,
  "sectors": [
   "产业园",
   "仓储物流",
@@ -716,8 +716,8 @@
     "moneyflow": 1,
     "performance": 0,
     "spread": 0,
-    "stockbond": -2,
-    "total": 3,
+    "stockbond": 0,
+    "total": 5,
     "label": "中性"
    }
   },
@@ -755,8 +755,8 @@
     "moneyflow": 1,
     "performance": 0,
     "spread": 0,
-    "stockbond": -1,
-    "total": 4,
+    "stockbond": 0,
+    "total": 5,
     "label": "中性"
    }
   },
@@ -794,8 +794,8 @@
     "moneyflow": -1,
     "performance": 0,
     "spread": 0,
-    "stockbond": -1,
-    "total": -4,
+    "stockbond": 0,
+    "total": -3,
     "label": "中性"
    }
   },
@@ -833,8 +833,8 @@
     "moneyflow": 1,
     "performance": 0,
     "spread": 0,
-    "stockbond": -1,
-    "total": 2,
+    "stockbond": 0,
+    "total": 3,
     "label": "中性"
    }
   },
@@ -872,8 +872,8 @@
     "moneyflow": -1,
     "performance": 0,
     "spread": 0,
-    "stockbond": -1,
-    "total": 1,
+    "stockbond": 0,
+    "total": 2,
     "label": "中性"
    }
   },
@@ -911,8 +911,8 @@
     "moneyflow": 1,
     "performance": 0,
     "spread": 0,
-    "stockbond": -1,
-    "total": -1,
+    "stockbond": 0,
+    "total": 0,
     "label": "中性"
    }
   },
@@ -950,8 +950,8 @@
     "moneyflow": 1,
     "performance": 0,
     "spread": 0,
-    "stockbond": -1,
-    "total": 2,
+    "stockbond": 0,
+    "total": 3,
     "label": "中性"
    }
   },
@@ -1028,8 +1028,8 @@
     "moneyflow": 1,
     "performance": 0,
     "spread": 0,
-    "stockbond": -1,
-    "total": -2,
+    "stockbond": 0,
+    "total": -1,
     "label": "中性"
    }
   },
@@ -1184,8 +1184,8 @@
     "moneyflow": 0,
     "performance": 0,
     "spread": 0,
-    "stockbond": -1,
-    "total": 1,
+    "stockbond": 0,
+    "total": 2,
     "label": "中性"
    }
   },
@@ -2354,8 +2354,8 @@
     "moneyflow": 0,
     "performance": 0,
     "spread": 0,
-    "stockbond": -1,
-    "total": 2,
+    "stockbond": 0,
+    "total": 3,
     "label": "中性"
    }
   },
@@ -2973,13 +2973,13 @@
    "volAnn": 12.4,
    "listDays": 286,
    "signals": {
-    "liquidity": 0,
+    "liquidity": 1,
     "sentiment": -2,
     "moneyflow": 0,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": -2,
+    "total": -1,
     "label": "中性"
    }
   },
@@ -3140,45 +3140,6 @@
    }
   },
   {
-   "code": "508012.SH",
-   "name": "招商科创孵化器REIT",
-   "sector": "产业园",
-   "right": "产权",
-   "strategy": "周期型",
-   "close": 1.725,
-   "pct": 0.17,
-   "volume": 53000,
-   "amount": 91425.0,
-   "ret5": -1.37,
-   "ret20": -0.58,
-   "ret60": -4.91,
-   "macd": {
-    "dif": -0.0168,
-    "dea": -0.0151,
-    "hist": -0.0033,
-    "cross": null
-   },
-   "rsi14": 43.0,
-   "pctRank": 4.9,
-   "devMA250": -28.33,
-   "amt5": 790591.0,
-   "amt20": 1594754.0,
-   "amtRatio": 0.83,
-   "sinceIPO": -46.48,
-   "volAnn": 16.4,
-   "listDays": 468,
-   "signals": {
-    "liquidity": -2,
-    "sentiment": -1,
-    "moneyflow": -1,
-    "performance": 0,
-    "spread": 0,
-    "stockbond": 0,
-    "total": -4,
-    "label": "中性"
-   }
-  },
-  {
    "code": "508084.SH",
    "name": "汇添富九州通医药REIT",
    "sector": "仓储物流",
@@ -3210,240 +3171,6 @@
     "liquidity": -1,
     "sentiment": 2,
     "moneyflow": -1,
-    "performance": 0,
-    "spread": 0,
-    "stockbond": 0,
-    "total": 0,
-    "label": "中性"
-   }
-  },
-  {
-   "code": "180106.SZ",
-   "name": "广发成都高投产业园REIT",
-   "sector": "产业园",
-   "right": "产权",
-   "strategy": "周期型",
-   "close": 2.704,
-   "pct": 0.63,
-   "volume": 106900,
-   "amount": 289057.6,
-   "ret5": 0.19,
-   "ret20": 4.52,
-   "ret60": 7.94,
-   "macd": {
-    "dif": 0.0472,
-    "dea": 0.0409,
-    "hist": 0.0126,
-    "cross": null
-   },
-   "rsi14": 69.6,
-   "pctRank": 20.4,
-   "devMA250": -7.74,
-   "amt5": 1095436.0,
-   "amt20": 3120804.0,
-   "amtRatio": 1.08,
-   "sinceIPO": -20.45,
-   "volAnn": 16.6,
-   "listDays": 476,
-   "signals": {
-    "liquidity": -1,
-    "sentiment": 2,
-    "moneyflow": 0,
-    "performance": 0,
-    "spread": 0,
-    "stockbond": 0,
-    "total": 1,
-    "label": "中性"
-   }
-  },
-  {
-   "code": "180701.SZ",
-   "name": "银华绍兴原水水利REIT",
-   "sector": "市政环保",
-   "right": "经营权",
-   "strategy": "防御型",
-   "close": 3.888,
-   "pct": -0.79,
-   "volume": 710500,
-   "amount": 2762424.0,
-   "ret5": -0.61,
-   "ret20": 0.62,
-   "ret60": 1.99,
-   "macd": {
-    "dif": 0.0061,
-    "dea": 0.0016,
-    "hist": 0.0091,
-    "cross": null
-   },
-   "rsi14": 49.3,
-   "pctRank": 23.4,
-   "devMA250": -1.7,
-   "amt5": 3410919.0,
-   "amt20": 2957868.0,
-   "amtRatio": 0.89,
-   "sinceIPO": 13.55,
-   "volAnn": 15.6,
-   "listDays": 500,
-   "signals": {
-    "liquidity": -1,
-    "sentiment": 0,
-    "moneyflow": -1,
-    "performance": 0,
-    "spread": 0,
-    "stockbond": 0,
-    "total": -2,
-    "label": "中性"
-   }
-  },
-  {
-   "code": "508600.SH",
-   "name": "汇添富上海地产商业REIT",
-   "sector": "商业不动产",
-   "right": "产权",
-   "strategy": "周期型",
-   "close": 3.115,
-   "pct": -0.8,
-   "volume": 648300,
-   "amount": 2019454.5,
-   "ret5": -1.83,
-   "ret20": -4.27,
-   "ret60": -13.18,
-   "macd": {
-    "dif": -0.0587,
-    "dea": -0.0626,
-    "hist": 0.0077,
-    "cross": null
-   },
-   "rsi14": 16.2,
-   "pctRank": 0.0,
-   "devMA250": null,
-   "amt5": 2041567.0,
-   "amt20": 6008041.0,
-   "amtRatio": 1.86,
-   "sinceIPO": -23.89,
-   "volAnn": 10.2,
-   "listDays": 116,
-   "signals": {
-    "liquidity": 2,
-    "sentiment": -2,
-    "moneyflow": 2,
-    "performance": 0,
-    "spread": 0,
-    "stockbond": 0,
-    "total": 2,
-    "label": "中性"
-   }
-  },
-  {
-   "code": "508601.SH",
-   "name": "中信建投首农商业REIT",
-   "sector": "商业不动产",
-   "right": "产权",
-   "strategy": "周期型",
-   "close": 2.659,
-   "pct": -0.45,
-   "volume": 1602100,
-   "amount": 4259983.9,
-   "ret5": -0.41,
-   "ret20": 0.61,
-   "ret60": -10.77,
-   "macd": {
-    "dif": -0.0315,
-    "dea": -0.0388,
-    "hist": 0.0147,
-    "cross": null
-   },
-   "rsi14": 38.8,
-   "pctRank": 5.2,
-   "devMA250": null,
-   "amt5": 2205451.0,
-   "amt20": 4424601.0,
-   "amtRatio": 0.92,
-   "sinceIPO": -12.99,
-   "volAnn": 10.5,
-   "listDays": 116,
-   "signals": {
-    "liquidity": 1,
-    "sentiment": -1,
-    "moneyflow": 0,
-    "performance": 0,
-    "spread": 0,
-    "stockbond": 0,
-    "total": 0,
-    "label": "中性"
-   }
-  },
-  {
-   "code": "508602.SH",
-   "name": "国泰海通砂之船商业REIT",
-   "sector": "商业不动产",
-   "right": "产权",
-   "strategy": "周期型",
-   "close": 6.185,
-   "pct": -0.34,
-   "volume": 723600,
-   "amount": 4475466.0,
-   "ret5": -0.18,
-   "ret20": -3.01,
-   "ret60": -3.72,
-   "macd": {
-    "dif": -0.0508,
-    "dea": -0.0486,
-    "hist": -0.0044,
-    "cross": null
-   },
-   "rsi14": 35.5,
-   "pctRank": 5.2,
-   "devMA250": null,
-   "amt5": 4541653.0,
-   "amt20": 5713039.0,
-   "amtRatio": 1.37,
-   "sinceIPO": 0.67,
-   "volAnn": 10.6,
-   "listDays": 116,
-   "signals": {
-    "liquidity": 1,
-    "sentiment": -1,
-    "moneyflow": 1,
-    "performance": 0,
-    "spread": 0,
-    "stockbond": 0,
-    "total": 1,
-    "label": "中性"
-   }
-  },
-  {
-   "code": "508603.SH",
-   "name": "中金唯品会商业REIT",
-   "sector": "商业不动产",
-   "right": "产权",
-   "strategy": "周期型",
-   "close": 3.782,
-   "pct": -0.24,
-   "volume": 574600,
-   "amount": 2173137.2,
-   "ret5": -1.56,
-   "ret20": -0.92,
-   "ret60": -2.48,
-   "macd": {
-    "dif": -0.0103,
-    "dea": -0.0125,
-    "hist": 0.0043,
-    "cross": null
-   },
-   "rsi14": 43.5,
-   "pctRank": 6.0,
-   "devMA250": null,
-   "amt5": 3050694.0,
-   "amt20": 4874606.0,
-   "amtRatio": 1.02,
-   "sinceIPO": -2.73,
-   "volAnn": 7.5,
-   "listDays": 116,
-   "signals": {
-    "liquidity": 1,
-    "sentiment": -1,
-    "moneyflow": 0,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
@@ -4464,18 +4191,12 @@
   }
  },
  "revaluation": {
-  "score": 1,
-  "stage": "重估暂停",
+  "score": 0,
+  "stage": "重估缺席",
   "items": [
    {
-    "name": "利率下行趋势",
-    "value": "国债指数60日 +1.13%",
-    "ok": true,
-    "desc": "无风险利率下行是重估的核心驱动力"
-   },
-   {
     "name": "资金中枢抬升",
-    "value": "60/250日成交额比 0.75",
+    "value": "60/250日成交额比 0.76",
     "ok": false,
     "desc": "流动性过剩溢出至 REITs 市场的直接证据"
    },
@@ -4487,7 +4208,7 @@
    },
    {
     "name": "估值分位抬升",
-    "value": "全市场历史分位均值 14%",
+    "value": "全市场历史分位均值 15%",
     "ok": false,
     "desc": "价格系统性站上历史中枢是重估的结果验证"
    }
@@ -4495,7 +4216,7 @@
  },
  "stratSignals": {
   "防御型": {
-   "avg": -0.1,
+   "avg": 0.4,
    "label": "中性"
   },
   "周期型": {
