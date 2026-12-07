@@ -2442,6 +2442,15 @@
       "pctile": 0.9917,
       "pctileFull": 0.9947,
       "n": 53
+    },
+    {
+      "date": "2026-12-07",
+      "ttmYield": 5.212,
+      "y10": 1.548,
+      "spread": 3.6636,
+      "pctile": 0.9945,
+      "pctileFull": 0.9965,
+      "n": 53
     }
   ],
   "operatingIrrSeries": [
@@ -2982,7 +2991,7 @@
     ]
   },
   "propertySpread": {
-    "asOf": "2026-12-04",
+    "asOf": "2026-12-07",
     "coverage": {
       "included": 53,
       "mcapWeighted": 53,
@@ -3008,27 +3017,27 @@
       ]
     },
     "latest": {
-      "ttmYieldMcap": 5.191,
-      "ttmYieldMedian": 5.623,
-      "y10": 1.558,
-      "spreadBp": 363.3,
-      "spreadMedianBp": 406.5,
-      "pctRolling3y": 99.2,
-      "pctFull": 99.5,
-      "pctSinceN10": 99.2,
-      "pctRolling3yMedian": 99.7,
-      "pctFullMedian": 99.8,
+      "ttmYieldMcap": 5.212,
+      "ttmYieldMedian": 5.688,
+      "y10": 1.548,
+      "spreadBp": 366.4,
+      "spreadMedianBp": 414.0,
+      "pctRolling3y": 99.4,
+      "pctFull": 99.6,
+      "pctSinceN10": 99.5,
+      "pctRolling3yMedian": 100.0,
+      "pctFullMedian": 100.0,
       "defaultPct": "pctRolling3y"
     },
     "gate60d": {
-      "pctileChangePP": 4.0,
-      "from": "2026-09-03",
-      "to": "2026-12-04",
+      "pctileChangePP": 3.3,
+      "from": "2026-09-04",
+      "to": "2026-12-07",
       "basis": "滚动 3 年分位（市值加权），60 个交易日"
     },
     "distYoY": {
-      "asOf": "2026-12-04",
-      "yearAgo": "2025-12-04",
+      "asOf": "2026-12-07",
+      "yearAgo": "2025-12-07",
       "n": 35,
       "medianPct": 2.25,
       "nDown": 15,
@@ -3351,14 +3360,14 @@
     },
     "rentVsRate": {
       "status": "ok",
-      "asOf": "2026-12-04",
-      "y10Avg1y": 1.74,
-      "y10AvgPrev1y": 1.738,
+      "asOf": "2026-12-07",
+      "y10Avg1y": 1.739,
+      "y10AvgPrev1y": 1.737,
       "rateTailwindBp": -0.2,
-      "y10Now": 1.558,
-      "y10YearAgo": 1.872,
-      "pointToPointBp": -31.4,
-      "ttmYieldMcap": 5.19,
+      "y10Now": 1.548,
+      "y10YearAgo": 1.848,
+      "pointToPointBp": -30.0,
+      "ttmYieldMcap": 5.21,
       "distYoYMedianPct": 2.25,
       "distDragBp": 11.7,
       "netBp": 11.5,
@@ -3370,11 +3379,11 @@
       {
         "sector": "产业园",
         "nReits": 20,
-        "yieldMcap": 7.432,
-        "spreadBp": 587.4,
-        "spreadMedianBp": 514.7,
+        "yieldMcap": 7.473,
+        "spreadBp": 592.4,
+        "spreadMedianBp": 518.0,
         "pctFull": 99.9,
-        "historyDays": 1702,
+        "historyDays": 1705,
         "since": "2022-04-07",
         "shortHistory": false,
         "distYoYPct": 14.7,
@@ -3386,11 +3395,11 @@
       {
         "sector": "数据中心",
         "nReits": 2,
-        "yieldMcap": 6.919,
-        "spreadBp": 536.1,
-        "spreadMedianBp": 520.4,
-        "pctFull": 96.2,
-        "historyDays": 115,
+        "yieldMcap": 6.962,
+        "spreadBp": 541.4,
+        "spreadMedianBp": 525.4,
+        "pctFull": 100.0,
+        "historyDays": 118,
         "since": "2026-08-11",
         "shortHistory": true,
         "distYoYPct": null,
@@ -3402,11 +3411,11 @@
       {
         "sector": "仓储物流",
         "nReits": 11,
-        "yieldMcap": 5.614,
-        "spreadBp": 405.6,
-        "spreadMedianBp": 347.7,
-        "pctFull": 92.2,
-        "historyDays": 1703,
+        "yieldMcap": 5.61,
+        "spreadBp": 406.2,
+        "spreadMedianBp": 350.4,
+        "pctFull": 92.5,
+        "historyDays": 1706,
         "since": "2022-04-06",
         "shortHistory": false,
         "distYoYPct": -7.3,
@@ -3418,11 +3427,11 @@
       {
         "sector": "消费",
         "nReits": 12,
-        "yieldMcap": 4.32,
-        "spreadBp": 276.2,
-        "spreadMedianBp": 264.0,
-        "pctFull": 85.2,
-        "historyDays": 851,
+        "yieldMcap": 4.35,
+        "spreadBp": 280.1,
+        "spreadMedianBp": 265.7,
+        "pctFull": 86.2,
+        "historyDays": 854,
         "since": "2024-08-05",
         "shortHistory": false,
         "distYoYPct": 5.8,
@@ -3434,11 +3443,11 @@
       {
         "sector": "保租房",
         "nReits": 8,
-        "yieldMcap": 2.951,
-        "spreadBp": 139.3,
-        "spreadMedianBp": 141.2,
-        "pctFull": 53.2,
-        "historyDays": 1187,
+        "yieldMcap": 2.955,
+        "spreadBp": 140.6,
+        "spreadMedianBp": 142.4,
+        "pctFull": 53.7,
+        "historyDays": 1190,
         "since": "2023-09-04",
         "shortHistory": false,
         "distYoYPct": -5.0,
@@ -3449,7 +3458,7 @@
       }
     ],
     "status": "ok",
-    "updated": "2026-12-07 01:50:08",
+    "updated": "2026-12-07 10:50:06",
     "source": "新浪 CN_MarketData 日收盘（不复权）· 东方财富 F10 分红送配详情 / 规模变动（季末份额）· 中债 10Y（macro_series.json，东财 RPTA_WEB_TREASURYYIELD）",
     "label": "产权利差 = 市值加权 TTM 分派率 − 中债 10Y",
     "pctNote": "默认显示滚动 3 年分位；2022 年以来全样本分位见悬浮提示（2022—2023H1 截面仅 2–6 只，早期噪音大）",
@@ -3460,18 +3469,22 @@
         "failed": []
       },
       "dists": {
-        "ok": 57,
+        "ok": 54,
         "failed": [
-          "180503.SZ"
+          "508068.SH",
+          "180501.SZ",
+          "180503.SZ",
+          "180607.SZ"
         ]
       },
       "units": {
-        "ok": 57,
+        "ok": 56,
         "failed": [
+          "180602.SZ",
           "508600.SH"
         ]
       },
-      "elapsedS": 216.7
+      "elapsedS": 227.8
     }
   },
   "operatingDisclosedIrr": {
