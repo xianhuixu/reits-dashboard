@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T18:49:36+08:00",
+  "checkedAt": "2026-12-08T08:05:58+08:00",
   "lastSuccessAt": "2026-11-10T09:47:32+08:00",
   "status": "ok",
   "schedule": "本机每日09:47/18:47（Scrapling StealthyFetcher）",
@@ -11,7 +11,7 @@
       "name": "中国招标投标公共服务平台（新站，Scrapling本机抓取）",
       "status": "failed",
       "count": 0,
-      "checkedAt": "2026-12-07T18:49:36+08:00",
+      "checkedAt": "2026-12-08T08:05:58+08:00",
       "lastSuccessAt": null,
       "latestBulletinDate": null
     },
@@ -612,16 +612,6 @@
       "date": "2026-09-09",
       "title": "徐州地铁集团有限公司轨道交通类REITs项目债项信用评级服务项目",
       "url": "https://ctbpsp.com/#/bulletinDetail?uuid=8a949485a05ff5cd01a0853a4a86364d&inpvalue=&dataSource=0&tenderAgency=",
-      "source": "ceb",
-      "tag": "招投标",
-      "media": "中国招标投标公共服务平台（官方备用列表）",
-      "summary": "招投标公告线索；请以链接中的原始公告及后续更正为准。"
-    },
-    {
-      "code": "bid_1afd8bfa019d68a39f1a",
-      "date": "2026-09-08",
-      "title": "郑州城发安居科技有限公司租赁住房REITs专项法律服务成交候选人公示",
-      "url": "https://ctbpsp.com/#/bulletinDetail?uuid=8a9494759dbedf9101a07ef0dacf60e2&inpvalue=&dataSource=0&tenderAgency=",
       "source": "ceb",
       "tag": "招投标",
       "media": "中国招标投标公共服务平台（官方备用列表）",
