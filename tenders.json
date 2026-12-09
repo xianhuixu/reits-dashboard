@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T20:26:39+08:00",
+  "checkedAt": "2026-12-09T09:49:36+08:00",
   "lastSuccessAt": "2026-11-10T09:47:32+08:00",
   "status": "ok",
   "schedule": "本机每日09:47/18:47（Scrapling StealthyFetcher）",
@@ -11,7 +11,7 @@
       "name": "中国招标投标公共服务平台（新站，Scrapling本机抓取）",
       "status": "failed",
       "count": 0,
-      "checkedAt": "2026-12-08T20:26:39+08:00",
+      "checkedAt": "2026-12-09T09:49:36+08:00",
       "lastSuccessAt": null,
       "latestBulletinDate": null
     },
@@ -592,26 +592,6 @@
       "date": "2026-09-14",
       "title": "郑州城发安居科技有限公司租赁住房REITs专项法律服务成交结果公告",
       "url": "https://ctbpsp.com/#/bulletinDetail?uuid=8a9494759dbedf9101a0a012baad63b8&inpvalue=&dataSource=0&tenderAgency=",
-      "source": "ceb",
-      "tag": "招投标",
-      "media": "中国招标投标公共服务平台（官方备用列表）",
-      "summary": "招投标公告线索；请以链接中的原始公告及后续更正为准。"
-    },
-    {
-      "code": "bid_6a40ecfc4a0093013e7c",
-      "date": "2026-09-09",
-      "title": "溧阳市中达置业有限公司资产证券化（类REITs）注册发行机构采购项目公开招标公告",
-      "url": "https://ctbpsp.com/#/bulletinDetail?uuid=8a9494759dbedf9101a0851436664941&inpvalue=&dataSource=0&tenderAgency=",
-      "source": "ceb",
-      "tag": "招投标",
-      "media": "中国招标投标公共服务平台（官方备用列表）",
-      "summary": "招投标公告线索；请以链接中的原始公告及后续更正为准。"
-    },
-    {
-      "code": "bid_d829af77fafb02e6911b",
-      "date": "2026-09-09",
-      "title": "徐州地铁集团有限公司轨道交通类REITs项目债项信用评级服务项目",
-      "url": "https://ctbpsp.com/#/bulletinDetail?uuid=8a949485a05ff5cd01a0853a4a86364d&inpvalue=&dataSource=0&tenderAgency=",
       "source": "ceb",
       "tag": "招投标",
       "media": "中国招标投标公共服务平台（官方备用列表）",
