@@ -67,7 +67,7 @@
     "399324.SZ": 0.0,
     "000012.SH": 0.05,
     "000300.SH": 0.01,
-    "399393.SZ": 0.06,
+    "399393.SZ": 0.05,
     "399995.SZ": 0.03,
     "399808.SZ": -0.02,
     "399437.SZ": 0.06,
@@ -78,14 +78,14 @@
    "防御型": {
     "399324.SZ": 0.04,
     "000012.SH": 0.1,
-    "000300.SH": 0.05,
+    "000300.SH": 0.04,
     "399393.SZ": 0.08,
-    "399995.SZ": 0.09,
-    "399808.SZ": 0.04,
+    "399995.SZ": 0.08,
+    "399808.SZ": 0.03,
     "399437.SZ": 0.07,
     "399353.SZ": -0.04,
     "399935.SZ": 0.03,
-    "000932.SH": 0.14
+    "000932.SH": 0.13
    },
    "周期型": {
     "399324.SZ": -0.01,
@@ -104,9 +104,9 @@
     "000012.SH": 0.11,
     "000300.SH": 0.03,
     "399393.SZ": -0.01,
-    "399995.SZ": 0.02,
+    "399995.SZ": 0.01,
     "399808.SZ": -0.01,
-    "399437.SZ": 0.07,
+    "399437.SZ": 0.06,
     "399353.SZ": -0.08,
     "399935.SZ": -0.0,
     "000932.SH": 0.11
@@ -125,7 +125,7 @@
    },
    "仓储物流": {
     "399324.SZ": -0.04,
-    "000012.SH": 0.01,
+    "000012.SH": 0.02,
     "000300.SH": -0.02,
     "399393.SZ": 0.05,
     "399995.SZ": 0.0,
@@ -139,7 +139,7 @@
     "399324.SZ": 0.01,
     "000012.SH": 0.2,
     "000300.SH": 0.02,
-    "399393.SZ": 0.01,
+    "399393.SZ": 0.0,
     "399995.SZ": 0.05,
     "399808.SZ": 0.01,
     "399437.SZ": 0.03,
@@ -149,14 +149,14 @@
    },
    "商业不动产": {
     "399324.SZ": -0.0,
-    "000012.SH": -0.06,
-    "000300.SH": 0.08,
+    "000012.SH": -0.07,
+    "000300.SH": 0.09,
     "399393.SZ": 0.03,
     "399995.SZ": 0.03,
     "399808.SZ": 0.03,
-    "399437.SZ": 0.16,
+    "399437.SZ": 0.17,
     "399353.SZ": -0.12,
-    "399935.SZ": 0.06,
+    "399935.SZ": 0.07,
     "000932.SH": -0.01
    },
    "市政环保": {
@@ -166,7 +166,7 @@
     "399393.SZ": 0.13,
     "399995.SZ": 0.14,
     "399808.SZ": 0.09,
-    "399437.SZ": 0.11,
+    "399437.SZ": 0.12,
     "399353.SZ": -0.02,
     "399935.SZ": 0.07,
     "000932.SH": 0.24
@@ -176,9 +176,9 @@
     "000012.SH": 0.11,
     "000300.SH": 0.03,
     "399393.SZ": -0.01,
-    "399995.SZ": 0.02,
+    "399995.SZ": 0.01,
     "399808.SZ": -0.01,
-    "399437.SZ": 0.07,
+    "399437.SZ": 0.06,
     "399353.SZ": -0.08,
     "399935.SZ": -0.0,
     "000932.SH": 0.11
@@ -196,21 +196,21 @@
     "000932.SH": 0.13
    },
    "能源": {
-    "399324.SZ": 0.01,
+    "399324.SZ": 0.0,
     "000012.SH": -0.06,
-    "000300.SH": 0.02,
-    "399393.SZ": 0.11,
-    "399995.SZ": 0.07,
-    "399808.SZ": 0.02,
+    "000300.SH": 0.01,
+    "399393.SZ": 0.1,
+    "399995.SZ": 0.06,
+    "399808.SZ": 0.01,
     "399437.SZ": 0.06,
     "399353.SZ": -0.09,
-    "399935.SZ": 0.02,
+    "399935.SZ": 0.01,
     "000932.SH": 0.09
    },
    "高速公路": {
-    "399324.SZ": 0.1,
-    "000012.SH": 0.04,
-    "000300.SH": 0.09,
+    "399324.SZ": 0.09,
+    "000012.SH": 0.05,
+    "000300.SH": 0.08,
     "399393.SZ": 0.06,
     "399995.SZ": 0.07,
     "399808.SZ": 0.01,
@@ -228,7 +228,7 @@
    },
    {
     "sector": "仓储物流",
-    "bond": 0.01,
+    "bond": 0.02,
     "equity": -0.02
    },
    {
@@ -238,8 +238,8 @@
    },
    {
     "sector": "商业不动产",
-    "bond": -0.06,
-    "equity": 0.08
+    "bond": -0.07,
+    "equity": 0.09
    },
    {
     "sector": "市政环保",
@@ -259,12 +259,12 @@
    {
     "sector": "能源",
     "bond": -0.06,
-    "equity": 0.02
+    "equity": 0.01
    },
    {
     "sector": "高速公路",
-    "bond": 0.04,
-    "equity": 0.09
+    "bond": 0.05,
+    "equity": 0.08
    }
   ],
   "peers": [
@@ -272,65 +272,65 @@
     "sector": "保租房",
     "peerCode": "399393.SZ",
     "peerName": "国证地产",
-    "corr": 0.01,
-    "reitRet": 3.81,
-    "peerRet": -11.1
+    "corr": 0.0,
+    "reitRet": 3.9,
+    "peerRet": -10.5
    },
    {
     "sector": "产业园",
     "peerCode": "399995.SZ",
     "peerName": "基建工程",
     "corr": -0.01,
-    "reitRet": -29.74,
-    "peerRet": -17.16
+    "reitRet": -29.73,
+    "peerRet": -16.59
    },
    {
     "sector": "市政环保",
     "peerCode": "399995.SZ",
     "peerName": "基建工程",
     "corr": 0.14,
-    "reitRet": -5.63,
-    "peerRet": -17.16
+    "reitRet": -5.75,
+    "peerRet": -16.59
    },
    {
     "sector": "能源",
     "peerCode": "399808.SZ",
     "peerName": "中证新能",
-    "corr": 0.02,
-    "reitRet": -11.45,
-    "peerRet": -41.05
+    "corr": 0.01,
+    "reitRet": -11.41,
+    "peerRet": -40.28
    },
    {
     "sector": "高速公路",
     "peerCode": "399437.SZ",
     "peerName": "国证运输",
     "corr": 0.17,
-    "reitRet": -10.5,
-    "peerRet": -7.71
+    "reitRet": -10.32,
+    "peerRet": -7.26
    },
    {
     "sector": "仓储物流",
     "peerCode": "399353.SZ",
     "peerName": "国证物流",
     "corr": -0.06,
-    "reitRet": -14.58,
-    "peerRet": 2.11
+    "reitRet": -14.34,
+    "peerRet": 2.34
    },
    {
     "sector": "数据中心",
     "peerCode": "399935.SZ",
     "peerName": "中证信息",
     "corr": -0.0,
-    "reitRet": -14.74,
-    "peerRet": -32.79
+    "reitRet": -14.66,
+    "peerRet": -32.02
    },
    {
     "sector": "消费",
     "peerCode": "000932.SH",
     "peerName": "中证消费",
     "corr": 0.13,
-    "reitRet": -12.45,
-    "peerRet": 10.21
+    "reitRet": -12.56,
+    "peerRet": 10.91
    }
   ],
   "betas": {
@@ -358,33 +358,33 @@
     {
      "sector": "产业园",
      "members": 20,
-     "betaEq": 0.049,
-     "betaBond": 0.676,
-     "sens10y": 0.337,
+     "betaEq": 0.047,
+     "betaBond": 0.679,
+     "sens10y": 0.341,
      "n": 102,
-     "score": 0.98,
+     "score": 0.978,
      "cls": "偏股",
      "rankEq": 2
     },
     {
      "sector": "仓储物流",
      "members": 11,
-     "betaEq": 0.014,
-     "betaBond": 1.061,
-     "sens10y": 0.328,
+     "betaEq": 0.013,
+     "betaBond": 1.106,
+     "sens10y": 0.317,
      "n": 102,
-     "score": 0.493,
+     "score": 0.478,
      "cls": "中性",
      "rankEq": 3
     },
     {
      "sector": "保租房",
      "members": 9,
-     "betaEq": -0.198,
-     "betaBond": 5.376,
-     "sens10y": -1.862,
+     "betaEq": -0.199,
+     "betaBond": 5.391,
+     "sens10y": -1.857,
      "n": 102,
-     "score": -3.476,
+     "score": -3.478,
      "cls": "偏债",
      "rankEq": 8
     },
@@ -401,55 +401,55 @@
     {
      "sector": "市政环保",
      "members": 4,
-     "betaEq": -0.076,
-     "betaBond": 2.77,
-     "sens10y": -0.802,
+     "betaEq": -0.077,
+     "betaBond": 2.75,
+     "sens10y": -0.79,
      "n": 102,
-     "score": -1.129,
+     "score": -1.111,
      "cls": "偏债",
      "rankEq": 7
     },
     {
      "sector": "数据中心",
      "members": 2,
-     "betaEq": 0.224,
-     "betaBond": -1.104,
-     "sens10y": 0.785,
+     "betaEq": 0.225,
+     "betaBond": -1.072,
+     "sens10y": 0.767,
      "n": 68,
-     "score": 3.341,
+     "score": 3.347,
      "cls": "偏股",
      "rankEq": 1
     },
     {
      "sector": "消费",
      "members": 12,
-     "betaEq": -0.069,
-     "betaBond": 2.643,
-     "sens10y": -0.983,
+     "betaEq": -0.072,
+     "betaBond": 2.623,
+     "sens10y": -0.965,
      "n": 102,
-     "score": -1.006,
+     "score": -1.004,
      "cls": "偏债",
      "rankEq": 6
     },
     {
      "sector": "能源",
      "members": 11,
-     "betaEq": -0.023,
-     "betaBond": 1.236,
-     "sens10y": -0.374,
+     "betaEq": -0.025,
+     "betaBond": 1.229,
+     "sens10y": -0.366,
      "n": 102,
-     "score": 0.097,
+     "score": 0.102,
      "cls": "中性",
      "rankEq": 5
     },
     {
      "sector": "高速公路",
      "members": 15,
-     "betaEq": 0.003,
-     "betaBond": 0.477,
-     "sens10y": 0.493,
+     "betaEq": 0.001,
+     "betaBond": 0.509,
+     "sens10y": 0.489,
      "n": 102,
-     "score": 0.702,
+     "score": 0.688,
      "cls": "中性",
      "rankEq": 4
     }
@@ -461,11 +461,11 @@
      "sector": "产业园",
      "strategy": "周期型",
      "betaEq": -0.016,
-     "betaBond": -0.992,
-     "sens10y": 0.975,
+     "betaBond": -0.878,
+     "sens10y": 0.941,
      "n": 102,
-     "score": 0.824,
-     "cls": "偏股",
+     "score": 0.789,
+     "cls": "中性",
      "expected": "偏股",
      "disagree": false
     },
@@ -474,11 +474,11 @@
      "name": "华夏合肥高新创新产业园REIT",
      "sector": "产业园",
      "strategy": "周期型",
-     "betaEq": 0.088,
-     "betaBond": 1.665,
-     "sens10y": 0.554,
+     "betaEq": 0.082,
+     "betaBond": 1.686,
+     "sens10y": 0.568,
      "n": 102,
-     "score": 0.579,
+     "score": 0.536,
      "cls": "中性",
      "expected": "偏股",
      "disagree": false
@@ -488,11 +488,11 @@
      "name": "华夏杭州和达高科产业园REIT",
      "sector": "产业园",
      "strategy": "周期型",
-     "betaEq": 0.109,
-     "betaBond": 0.678,
-     "sens10y": 0.773,
+     "betaEq": 0.103,
+     "betaBond": 0.664,
+     "sens10y": 0.795,
      "n": 102,
-     "score": 1.166,
+     "score": 1.142,
      "cls": "偏股",
      "expected": "偏股",
      "disagree": false
@@ -502,11 +502,11 @@
      "name": "易方达广州开发区高新产业园REIT",
      "sector": "产业园",
      "strategy": "周期型",
-     "betaEq": 0.065,
-     "betaBond": 0.224,
-     "sens10y": 0.298,
+     "betaEq": 0.064,
+     "betaBond": 0.205,
+     "sens10y": 0.307,
      "n": 102,
-     "score": 0.996,
+     "score": 1.014,
      "cls": "偏股",
      "expected": "偏股",
      "disagree": false
@@ -516,11 +516,11 @@
      "name": "广发成都高投产业园REIT",
      "sector": "产业园",
      "strategy": "周期型",
-     "betaEq": -0.225,
-     "betaBond": 2.926,
-     "sens10y": -0.988,
+     "betaEq": -0.224,
+     "betaBond": 2.981,
+     "sens10y": -1.003,
      "n": 101,
-     "score": -2.576,
+     "score": -2.589,
      "cls": "偏债",
      "expected": "偏股",
      "disagree": true
@@ -530,11 +530,11 @@
      "name": "华安张江产业园REIT",
      "sector": "产业园",
      "strategy": "周期型",
-     "betaEq": 0.138,
-     "betaBond": -1.709,
-     "sens10y": 1.572,
+     "betaEq": 0.136,
+     "betaBond": -1.64,
+     "sens10y": 1.552,
      "n": 102,
-     "score": 2.416,
+     "score": 2.397,
      "cls": "偏股",
      "expected": "偏股",
      "disagree": false
@@ -545,10 +545,10 @@
      "sector": "产业园",
      "strategy": "周期型",
      "betaEq": 0.025,
-     "betaBond": 1.677,
-     "sens10y": -0.603,
+     "betaBond": 1.646,
+     "sens10y": -0.589,
      "n": 102,
-     "score": 0.045,
+     "score": 0.071,
      "cls": "中性",
      "expected": "偏股",
      "disagree": false
@@ -558,11 +558,11 @@
      "name": "中金重庆两江产业园REIT",
      "sector": "产业园",
      "strategy": "周期型",
-     "betaEq": 0.124,
-     "betaBond": 4.496,
-     "sens10y": -0.876,
+     "betaEq": 0.126,
+     "betaBond": 4.747,
+     "sens10y": -0.947,
      "n": 102,
-     "score": -0.31,
+     "score": -0.379,
      "cls": "中性",
      "expected": "偏股",
      "disagree": false
@@ -572,11 +572,11 @@
      "name": "招商科创孵化器REIT",
      "sector": "产业园",
      "strategy": "周期型",
-     "betaEq": 0.24,
-     "betaBond": -0.326,
-     "sens10y": 1.405,
+     "betaEq": 0.242,
+     "betaBond": -0.273,
+     "sens10y": 1.378,
      "n": 99,
-     "score": 2.693,
+     "score": 2.711,
      "cls": "偏股",
      "expected": "偏股",
      "disagree": false
@@ -586,11 +586,11 @@
      "name": "中金湖北科投光谷产业园REIT",
      "sector": "产业园",
      "strategy": "周期型",
-     "betaEq": 0.088,
-     "betaBond": -0.018,
-     "sens10y": 0.685,
+     "betaEq": 0.079,
+     "betaBond": -0.071,
+     "sens10y": 0.725,
      "n": 102,
-     "score": 1.283,
+     "score": 1.257,
      "cls": "偏股",
      "expected": "偏股",
      "disagree": false
@@ -600,11 +600,11 @@
      "name": "国泰海通临港创新智造产业园REIT",
      "sector": "产业园",
      "strategy": "周期型",
-     "betaEq": 0.019,
-     "betaBond": -1.119,
-     "sens10y": 0.6,
+     "betaEq": 0.013,
+     "betaBond": -1.097,
+     "sens10y": 0.613,
      "n": 102,
-     "score": 1.172,
+     "score": 1.13,
      "cls": "偏股",
      "expected": "偏股",
      "disagree": false
@@ -614,11 +614,11 @@
      "name": "博时津开科工产业园REIT",
      "sector": "产业园",
      "strategy": "周期型",
-     "betaEq": 0.016,
-     "betaBond": 1.138,
-     "sens10y": -0.281,
+     "betaEq": 0.015,
+     "betaBond": 1.056,
+     "sens10y": -0.254,
      "n": 102,
-     "score": 0.193,
+     "score": 0.237,
      "cls": "中性",
      "expected": "偏股",
      "disagree": false
@@ -628,11 +628,11 @@
      "name": "东吴苏州工业园区产业园REIT",
      "sector": "产业园",
      "strategy": "周期型",
-     "betaEq": 0.206,
-     "betaBond": -1.084,
-     "sens10y": 0.882,
+     "betaEq": 0.196,
+     "betaBond": -0.966,
+     "sens10y": 0.88,
      "n": 102,
-     "score": 2.722,
+     "score": 2.618,
      "cls": "偏股",
      "expected": "偏股",
      "disagree": false
@@ -642,11 +642,11 @@
      "name": "中信建投沈阳国际软件园REIT",
      "sector": "产业园",
      "strategy": "周期型",
-     "betaEq": -0.088,
-     "betaBond": -1.969,
-     "sens10y": 0.599,
+     "betaEq": -0.08,
+     "betaBond": -1.814,
+     "sens10y": 0.458,
      "n": 55,
-     "score": 0.626,
+     "score": 0.646,
      "cls": "中性",
      "expected": "偏股",
      "disagree": false
@@ -656,11 +656,11 @@
      "name": "创金合信首农产业园REIT",
      "sector": "产业园",
      "strategy": "周期型",
-     "betaEq": -0.057,
-     "betaBond": 1.819,
-     "sens10y": -0.191,
+     "betaEq": -0.059,
+     "betaBond": 1.416,
+     "sens10y": -0.03,
      "n": 70,
-     "score": -0.703,
+     "score": -0.54,
      "cls": "偏债",
      "expected": "偏股",
      "disagree": true
@@ -670,11 +670,11 @@
      "name": "中金亦庄产业园REIT",
      "sector": "产业园",
      "strategy": "周期型",
-     "betaEq": 0.058,
-     "betaBond": -3.972,
-     "sens10y": 1.481,
+     "betaEq": 0.052,
+     "betaBond": -4.118,
+     "sens10y": 1.557,
      "n": 74,
-     "score": 2.7,
+     "score": 2.728,
      "cls": "偏股",
      "expected": "偏股",
      "disagree": false
@@ -684,11 +684,11 @@
      "name": "国泰海通东久新经济产业园REIT",
      "sector": "产业园",
      "strategy": "周期型",
-     "betaEq": 0.08,
-     "betaBond": -1.06,
-     "sens10y": 0.829,
+     "betaEq": 0.083,
+     "betaBond": -1.086,
+     "sens10y": 0.823,
      "n": 102,
-     "score": 1.656,
+     "score": 1.712,
      "cls": "偏股",
      "expected": "偏股",
      "disagree": false
@@ -698,11 +698,11 @@
      "name": "华夏金隅智造工场REIT",
      "sector": "产业园",
      "strategy": "周期型",
-     "betaEq": 0.028,
+     "betaEq": 0.031,
      "betaBond": 1.48,
-     "sens10y": 1.076,
+     "sens10y": 1.057,
      "n": 91,
-     "score": 0.15,
+     "score": 0.193,
      "cls": "中性",
      "expected": "偏股",
      "disagree": false
@@ -712,11 +712,11 @@
      "name": "华泰南京建邺REIT",
      "sector": "产业园",
      "strategy": "周期型",
-     "betaEq": 0.099,
-     "betaBond": 3.496,
-     "sens10y": -1.429,
+     "betaEq": 0.102,
+     "betaBond": 3.439,
+     "sens10y": -1.413,
      "n": 102,
-     "score": -0.097,
+     "score": -0.035,
      "cls": "中性",
      "expected": "偏股",
      "disagree": false
@@ -726,11 +726,11 @@
      "name": "建信中关村产业园REIT",
      "sector": "产业园",
      "strategy": "周期型",
-     "betaEq": -0.035,
-     "betaBond": 0.635,
-     "sens10y": 0.315,
+     "betaEq": -0.038,
+     "betaBond": 0.529,
+     "sens10y": 0.351,
      "n": 102,
-     "score": -0.02,
+     "score": 0.018,
      "cls": "中性",
      "expected": "偏股",
      "disagree": false
@@ -740,11 +740,11 @@
      "name": "红土创新盐田港仓储物流REIT",
      "sector": "仓储物流",
      "strategy": "周期型",
-     "betaEq": -0.091,
-     "betaBond": -1.482,
-     "sens10y": 1.463,
+     "betaEq": -0.097,
+     "betaBond": -1.457,
+     "sens10y": 1.469,
      "n": 102,
-     "score": 0.403,
+     "score": 0.355,
      "cls": "中性",
      "expected": "偏股",
      "disagree": false
@@ -755,11 +755,11 @@
      "sector": "仓储物流",
      "strategy": "周期型",
      "betaEq": 0.073,
-     "betaBond": 0.977,
-     "sens10y": 1.125,
+     "betaBond": 0.91,
+     "sens10y": 1.139,
      "n": 102,
-     "score": 0.746,
-     "cls": "中性",
+     "score": 0.79,
+     "cls": "偏股",
      "expected": "偏股",
      "disagree": false
     },
@@ -770,9 +770,9 @@
      "strategy": "周期型",
      "betaEq": 0.124,
      "betaBond": -0.629,
-     "sens10y": 0.815,
+     "sens10y": 0.813,
      "n": 102,
-     "score": 1.847,
+     "score": 1.868,
      "cls": "偏股",
      "expected": "偏股",
      "disagree": false
@@ -782,11 +782,11 @@
      "name": "南方顺丰仓储物流REIT",
      "sector": "仓储物流",
      "strategy": "周期型",
-     "betaEq": 0.105,
-     "betaBond": 0.902,
-     "sens10y": 0.117,
+     "betaEq": 0.109,
+     "betaBond": 0.684,
+     "sens10y": 0.166,
      "n": 83,
-     "score": 1.039,
+     "score": 1.19,
      "cls": "偏股",
      "expected": "偏股",
      "disagree": false
@@ -796,11 +796,11 @@
      "name": "华夏安博仓储物流REIT",
      "sector": "仓储物流",
      "strategy": "周期型",
-     "betaEq": 0.134,
-     "betaBond": -5.915,
-     "sens10y": 3.445,
+     "betaEq": 0.109,
+     "betaBond": -5.875,
+     "sens10y": 3.558,
      "n": 49,
-     "score": 4.156,
+     "score": 3.955,
      "cls": "偏股",
      "expected": "偏股",
      "disagree": false
@@ -810,11 +810,11 @@
      "name": "华安外高桥仓储物流REIT",
      "sector": "仓储物流",
      "strategy": "周期型",
-     "betaEq": -0.022,
-     "betaBond": 3.665,
-     "sens10y": -0.913,
+     "betaEq": -0.018,
+     "betaBond": 3.939,
+     "sens10y": -1.0,
      "n": 100,
-     "score": -1.185,
+     "score": -1.254,
      "cls": "偏债",
      "expected": "偏股",
      "disagree": true
@@ -824,11 +824,11 @@
      "name": "中金普洛斯仓储物流REIT",
      "sector": "仓储物流",
      "strategy": "周期型",
-     "betaEq": 0.075,
-     "betaBond": -0.715,
-     "sens10y": 0.71,
+     "betaEq": 0.078,
+     "betaBond": -0.528,
+     "sens10y": 0.644,
      "n": 102,
-     "score": 1.468,
+     "score": 1.439,
      "cls": "偏股",
      "expected": "偏股",
      "disagree": false
@@ -838,11 +838,11 @@
      "name": "中航易商仓储物流REIT",
      "sector": "仓储物流",
      "strategy": "周期型",
-     "betaEq": 0.023,
-     "betaBond": 0.83,
-     "sens10y": 0.251,
+     "betaEq": 0.024,
+     "betaBond": 0.909,
+     "sens10y": 0.224,
      "n": 96,
-     "score": 0.383,
+     "score": 0.376,
      "cls": "中性",
      "expected": "偏股",
      "disagree": false
@@ -852,11 +852,11 @@
      "name": "汇添富九州通医药REIT",
      "sector": "仓储物流",
      "strategy": "周期型",
-     "betaEq": -0.04,
-     "betaBond": 2.669,
-     "sens10y": -0.862,
+     "betaEq": -0.045,
+     "betaBond": 2.674,
+     "sens10y": -0.836,
      "n": 91,
-     "score": -0.914,
+     "score": -0.951,
      "cls": "偏债",
      "expected": "偏股",
      "disagree": true
@@ -866,11 +866,11 @@
      "name": "中银中外运仓储物流REIT",
      "sector": "仓储物流",
      "strategy": "周期型",
-     "betaEq": -0.01,
-     "betaBond": 0.375,
-     "sens10y": 0.495,
+     "betaEq": -0.002,
+     "betaBond": 0.612,
+     "sens10y": 0.352,
      "n": 69,
-     "score": 0.299,
+     "score": 0.28,
      "cls": "中性",
      "expected": "偏股",
      "disagree": false
@@ -881,10 +881,10 @@
      "sector": "仓储物流",
      "strategy": "周期型",
      "betaEq": -0.015,
-     "betaBond": 3.229,
-     "sens10y": -0.244,
+     "betaBond": 3.249,
+     "sens10y": -0.248,
      "n": 102,
-     "score": -0.945,
+     "score": -0.937,
      "cls": "偏债",
      "expected": "偏股",
      "disagree": true
@@ -894,11 +894,11 @@
      "name": "红土创新深圳安居保障性租赁住房REIT",
      "sector": "保租房",
      "strategy": "防御型",
-     "betaEq": -0.182,
-     "betaBond": 6.226,
-     "sens10y": -2.158,
+     "betaEq": -0.184,
+     "betaBond": 6.169,
+     "sens10y": -2.126,
      "n": 102,
-     "score": -3.606,
+     "score": -3.596,
      "cls": "偏债",
      "expected": "偏债",
      "disagree": false
@@ -908,11 +908,11 @@
      "name": "招商蛇口租赁住房REIT",
      "sector": "保租房",
      "strategy": "防御型",
-     "betaEq": -0.226,
-     "betaBond": 5.579,
-     "sens10y": -1.847,
+     "betaEq": -0.228,
+     "betaBond": 5.566,
+     "sens10y": -1.83,
      "n": 102,
-     "score": -3.704,
+     "score": -3.711,
      "cls": "偏债",
      "expected": "偏债",
      "disagree": false
@@ -937,10 +937,10 @@
      "sector": "保租房",
      "strategy": "防御型",
      "betaEq": -0.154,
-     "betaBond": 4.514,
-     "sens10y": -1.928,
+     "betaBond": 4.581,
+     "sens10y": -1.938,
      "n": 102,
-     "score": -2.653,
+     "score": -2.674,
      "cls": "偏债",
      "expected": "偏债",
      "disagree": false
@@ -950,11 +950,11 @@
      "name": "汇添富上海地产租赁住房REIT",
      "sector": "保租房",
      "strategy": "防御型",
-     "betaEq": -0.17,
-     "betaBond": 4.714,
-     "sens10y": -1.041,
+     "betaEq": -0.169,
+     "betaBond": 4.776,
+     "sens10y": -1.064,
      "n": 86,
-     "score": -2.871,
+     "score": -2.876,
      "cls": "偏债",
      "expected": "偏债",
      "disagree": false
@@ -965,10 +965,10 @@
      "sector": "保租房",
      "strategy": "防御型",
      "betaEq": -0.192,
-     "betaBond": 4.202,
-     "sens10y": -1.512,
+     "betaBond": 4.233,
+     "sens10y": -1.515,
      "n": 102,
-     "score": -2.836,
+     "score": -2.842,
      "cls": "偏债",
      "expected": "偏债",
      "disagree": false
@@ -978,11 +978,11 @@
      "name": "华夏北京保障房中心租赁住房REIT",
      "sector": "保租房",
      "strategy": "防御型",
-     "betaEq": -0.175,
-     "betaBond": 5.924,
-     "sens10y": -2.25,
+     "betaEq": -0.176,
+     "betaBond": 5.95,
+     "sens10y": -2.246,
      "n": 102,
-     "score": -3.422,
+     "score": -3.432,
      "cls": "偏债",
      "expected": "偏债",
      "disagree": false
@@ -992,11 +992,11 @@
      "name": "华夏基金华润有巢租赁住房REIT",
      "sector": "保租房",
      "strategy": "防御型",
-     "betaEq": -0.233,
-     "betaBond": 5.134,
-     "sens10y": -1.863,
+     "betaEq": -0.235,
+     "betaBond": 5.24,
+     "sens10y": -1.88,
      "n": 100,
-     "score": -3.578,
+     "score": -3.631,
      "cls": "偏债",
      "expected": "偏债",
      "disagree": false
@@ -1006,11 +1006,11 @@
      "name": "华泰紫金苏州恒泰租赁住房REIT",
      "sector": "保租房",
      "strategy": "防御型",
-     "betaEq": -0.067,
-     "betaBond": 5.804,
-     "sens10y": -1.109,
+     "betaEq": -0.068,
+     "betaBond": 5.861,
+     "sens10y": -1.111,
      "n": 79,
-     "score": -2.463,
+     "score": -2.489,
      "cls": "偏债",
      "expected": "偏债",
      "disagree": false
@@ -1076,11 +1076,11 @@
      "name": "银华绍兴原水水利REIT",
      "sector": "市政环保",
      "strategy": "防御型",
-     "betaEq": -0.164,
-     "betaBond": 3.751,
-     "sens10y": -1.196,
+     "betaEq": -0.168,
+     "betaBond": 3.808,
+     "sens10y": -1.193,
      "n": 102,
-     "score": -2.413,
+     "score": -2.465,
      "cls": "偏债",
      "expected": "偏债",
      "disagree": false
@@ -1092,9 +1092,9 @@
      "strategy": "防御型",
      "betaEq": -0.041,
      "betaBond": 1.835,
-     "sens10y": -0.681,
+     "sens10y": -0.68,
      "n": 102,
-     "score": -0.576,
+     "score": -0.558,
      "cls": "偏债",
      "expected": "偏债",
      "disagree": false
@@ -1104,11 +1104,11 @@
      "name": "富国首创水务REIT",
      "sector": "市政环保",
      "strategy": "防御型",
-     "betaEq": -0.087,
-     "betaBond": 0.804,
-     "sens10y": -0.449,
+     "betaEq": -0.089,
+     "betaBond": 0.738,
+     "sens10y": -0.423,
      "n": 102,
-     "score": -0.529,
+     "score": -0.504,
      "cls": "偏债",
      "expected": "偏债",
      "disagree": false
@@ -1118,11 +1118,11 @@
      "name": "国泰海通济南能源供热REIT",
      "sector": "市政环保",
      "strategy": "防御型",
-     "betaEq": 0.077,
-     "betaBond": 5.207,
-     "sens10y": -0.711,
+     "betaEq": 0.08,
+     "betaBond": 5.116,
+     "sens10y": -0.692,
      "n": 92,
-     "score": -1.006,
+     "score": -0.924,
      "cls": "偏债",
      "expected": "偏债",
      "disagree": false
@@ -1132,11 +1132,11 @@
      "name": "南方润泽科技数据中心REIT",
      "sector": "数据中心",
      "strategy": "扩张型",
-     "betaEq": 0.227,
-     "betaBond": -1.861,
-     "sens10y": 1.187,
+     "betaEq": 0.223,
+     "betaBond": -1.883,
+     "sens10y": 1.209,
      "n": 68,
-     "score": 3.228,
+     "score": 3.233,
      "cls": "偏股",
      "expected": "偏股",
      "disagree": false
@@ -1146,11 +1146,11 @@
      "name": "南方万国数据中心REIT",
      "sector": "数据中心",
      "strategy": "扩张型",
-     "betaEq": 0.222,
-     "betaBond": -0.347,
-     "sens10y": 0.383,
+     "betaEq": 0.226,
+     "betaBond": -0.262,
+     "sens10y": 0.325,
      "n": 68,
-     "score": 2.55,
+     "score": 2.576,
      "cls": "偏股",
      "expected": "偏股",
      "disagree": false
@@ -1160,11 +1160,11 @@
      "name": "华夏华润消费REIT",
      "sector": "消费",
      "strategy": "周期型",
-     "betaEq": -0.081,
-     "betaBond": 3.794,
-     "sens10y": -1.652,
+     "betaEq": -0.082,
+     "betaBond": 3.72,
+     "sens10y": -1.619,
      "n": 102,
-     "score": -1.732,
+     "score": -1.702,
      "cls": "偏债",
      "expected": "偏股",
      "disagree": true
@@ -1175,10 +1175,10 @@
      "sector": "消费",
      "strategy": "周期型",
      "betaEq": -0.123,
-     "betaBond": 3.229,
-     "sens10y": -1.008,
+     "betaBond": 3.148,
+     "sens10y": -0.981,
      "n": 102,
-     "score": -1.847,
+     "score": -1.804,
      "cls": "偏债",
      "expected": "偏股",
      "disagree": true
@@ -1188,11 +1188,11 @@
      "name": "华夏大悦城购物中心REIT",
      "sector": "消费",
      "strategy": "周期型",
-     "betaEq": -0.17,
-     "betaBond": 3.774,
-     "sens10y": -1.299,
+     "betaEq": -0.173,
+     "betaBond": 3.792,
+     "sens10y": -1.288,
      "n": 102,
-     "score": -2.473,
+     "score": -2.499,
      "cls": "偏债",
      "expected": "偏股",
      "disagree": true
@@ -1202,11 +1202,11 @@
      "name": "易方达华威农贸市场REIT",
      "sector": "消费",
      "strategy": "周期型",
-     "betaEq": 0.051,
-     "betaBond": 2.286,
-     "sens10y": -0.093,
+     "betaEq": 0.047,
+     "betaBond": 2.317,
+     "sens10y": -0.086,
      "n": 96,
-     "score": 0.003,
+     "score": -0.026,
      "cls": "中性",
      "expected": "偏股",
      "disagree": false
@@ -1216,11 +1216,11 @@
      "name": "中金中国绿发消费REIT",
      "sector": "消费",
      "strategy": "周期型",
-     "betaEq": 0.213,
-     "betaBond": 2.905,
-     "sens10y": -0.711,
+     "betaEq": 0.214,
+     "betaBond": 2.852,
+     "sens10y": -0.687,
      "n": 74,
-     "score": 1.103,
+     "score": 1.16,
      "cls": "偏股",
      "expected": "偏股",
      "disagree": false
@@ -1230,11 +1230,11 @@
      "name": "华夏中海消费REIT",
      "sector": "消费",
      "strategy": "周期型",
-     "betaEq": 0.183,
-     "betaBond": -3.476,
-     "sens10y": 2.186,
+     "betaEq": 0.181,
+     "betaBond": -3.237,
+     "sens10y": 2.072,
      "n": 56,
-     "score": 3.541,
+     "score": 3.452,
      "cls": "偏股",
      "expected": "偏股",
      "disagree": false
@@ -1244,11 +1244,11 @@
      "name": "华安百联消费REIT",
      "sector": "消费",
      "strategy": "周期型",
-     "betaEq": 0.025,
-     "betaBond": 0.215,
-     "sens10y": 0.525,
+     "betaEq": 0.019,
+     "betaBond": 0.173,
+     "sens10y": 0.551,
      "n": 102,
-     "score": 0.656,
+     "score": 0.649,
      "cls": "中性",
      "expected": "偏股",
      "disagree": false
@@ -1258,11 +1258,11 @@
      "name": "华夏首创奥特莱斯REIT",
      "sector": "消费",
      "strategy": "周期型",
-     "betaEq": -0.182,
-     "betaBond": 4.564,
-     "sens10y": -2.144,
+     "betaEq": -0.181,
+     "betaBond": 4.529,
+     "sens10y": -2.128,
      "n": 102,
-     "score": -2.904,
+     "score": -2.879,
      "cls": "偏债",
      "expected": "偏股",
      "disagree": true
@@ -1272,11 +1272,11 @@
      "name": "嘉实物美消费REIT",
      "sector": "消费",
      "strategy": "周期型",
-     "betaEq": -0.086,
-     "betaBond": 2.66,
-     "sens10y": -1.094,
+     "betaEq": -0.094,
+     "betaBond": 2.691,
+     "sens10y": -1.072,
      "n": 102,
-     "score": -1.3,
+     "score": -1.365,
      "cls": "偏债",
      "expected": "偏股",
      "disagree": true
@@ -1287,10 +1287,10 @@
      "sector": "消费",
      "strategy": "周期型",
      "betaEq": -0.054,
-     "betaBond": 0.926,
-     "sens10y": -0.82,
+     "betaBond": 0.81,
+     "sens10y": -0.786,
      "n": 102,
-     "score": -0.304,
+     "score": -0.238,
      "cls": "中性",
      "expected": "偏股",
      "disagree": false
@@ -1300,11 +1300,11 @@
      "name": "中金唯品会奥莱REIT",
      "sector": "消费",
      "strategy": "周期型",
-     "betaEq": 0.022,
-     "betaBond": 0.16,
-     "sens10y": 0.028,
+     "betaEq": 0.026,
+     "betaBond": -0.02,
+     "sens10y": 0.064,
      "n": 63,
-     "score": 0.656,
+     "score": 0.788,
      "cls": "中性",
      "expected": "偏股",
      "disagree": false
@@ -1314,11 +1314,11 @@
      "name": "华夏凯德消费REIT",
      "sector": "消费",
      "strategy": "周期型",
-     "betaEq": 0.078,
-     "betaBond": -1.819,
-     "sens10y": 0.957,
+     "betaEq": 0.067,
+     "betaBond": -1.693,
+     "sens10y": 0.98,
      "n": 60,
-     "score": 1.962,
+     "score": 1.84,
      "cls": "偏股",
      "expected": "偏股",
      "disagree": false
@@ -1328,11 +1328,11 @@
      "name": "鹏华深圳能源清洁能源REIT",
      "sector": "能源",
      "strategy": "防御型",
-     "betaEq": 0.057,
-     "betaBond": 0.672,
-     "sens10y": -0.252,
+     "betaEq": 0.058,
+     "betaBond": 0.636,
+     "sens10y": -0.242,
      "n": 102,
-     "score": 0.738,
+     "score": 0.776,
      "cls": "中性",
      "expected": "偏债",
      "disagree": false
@@ -1342,11 +1342,11 @@
      "name": "工银瑞信蒙能清洁能源REIT",
      "sector": "能源",
      "strategy": "防御型",
-     "betaEq": -0.181,
-     "betaBond": 1.5,
-     "sens10y": -1.31,
+     "betaEq": -0.183,
+     "betaBond": 1.477,
+     "sens10y": -1.294,
      "n": 102,
-     "score": -1.612,
+     "score": -1.604,
      "cls": "偏债",
      "expected": "偏债",
      "disagree": false
@@ -1357,10 +1357,10 @@
      "sector": "能源",
      "strategy": "防御型",
      "betaEq": 0.134,
-     "betaBond": -0.003,
-     "sens10y": 0.805,
+     "betaBond": -0.064,
+     "sens10y": 0.82,
      "n": 102,
-     "score": 1.666,
+     "score": 1.713,
      "cls": "偏股",
      "expected": "偏债",
      "disagree": true
@@ -1370,11 +1370,11 @@
      "name": "华夏华电清洁能源REIT",
      "sector": "能源",
      "strategy": "防御型",
-     "betaEq": 0.009,
-     "betaBond": 2.42,
-     "sens10y": -0.741,
+     "betaEq": 0.008,
+     "betaBond": 2.252,
+     "sens10y": -0.662,
      "n": 69,
-     "score": -0.399,
+     "score": -0.323,
      "cls": "中性",
      "expected": "偏债",
      "disagree": false
@@ -1384,11 +1384,11 @@
      "name": "嘉实中国电建清洁能源REIT",
      "sector": "能源",
      "strategy": "防御型",
-     "betaEq": -0.056,
-     "betaBond": 0.713,
-     "sens10y": -0.572,
+     "betaEq": -0.054,
+     "betaBond": 0.731,
+     "sens10y": -0.58,
      "n": 102,
-     "score": -0.229,
+     "score": -0.207,
      "cls": "中性",
      "expected": "偏债",
      "disagree": false
@@ -1398,11 +1398,11 @@
      "name": "中信建投国家电投新能源REIT",
      "sector": "能源",
      "strategy": "防御型",
-     "betaEq": -0.025,
-     "betaBond": 0.969,
-     "sens10y": 0.203,
+     "betaEq": -0.024,
+     "betaBond": 0.999,
+     "sens10y": 0.19,
      "n": 102,
-     "score": -0.076,
+     "score": -0.066,
      "cls": "中性",
      "expected": "偏债",
      "disagree": false
@@ -1426,11 +1426,11 @@
      "name": "华夏中核清洁能源REIT",
      "sector": "能源",
      "strategy": "防御型",
-     "betaEq": 0.045,
-     "betaBond": 0.877,
-     "sens10y": -0.578,
+     "betaEq": 0.044,
+     "betaBond": 0.838,
+     "sens10y": -0.544,
      "n": 42,
-     "score": 0.548,
+     "score": 0.575,
      "cls": "中性",
      "expected": "偏债",
      "disagree": false
@@ -1454,11 +1454,11 @@
      "name": "华夏特变电工新能源REIT",
      "sector": "能源",
      "strategy": "防御型",
-     "betaEq": -0.036,
-     "betaBond": 3.381,
-     "sens10y": -1.39,
+     "betaEq": -0.032,
+     "betaBond": 3.467,
+     "sens10y": -1.421,
      "n": 102,
-     "score": -1.183,
+     "score": -1.17,
      "cls": "偏债",
      "expected": "偏债",
      "disagree": false
@@ -1468,11 +1468,11 @@
      "name": "中航京能国际能源REIT",
      "sector": "能源",
      "strategy": "防御型",
-     "betaEq": -0.013,
-     "betaBond": 0.733,
-     "sens10y": 0.022,
+     "betaEq": -0.017,
+     "betaBond": 0.702,
+     "sens10y": 0.042,
      "n": 102,
-     "score": 0.121,
+     "score": 0.119,
      "cls": "中性",
      "expected": "偏债",
      "disagree": false
@@ -1482,11 +1482,11 @@
      "name": "平安广州交投广河高速公路REIT",
      "sector": "高速公路",
      "strategy": "周期型",
-     "betaEq": 0.057,
-     "betaBond": -0.971,
-     "sens10y": 0.799,
+     "betaEq": 0.047,
+     "betaBond": -0.939,
+     "sens10y": 0.82,
      "n": 102,
-     "score": 1.428,
+     "score": 1.352,
      "cls": "偏股",
      "expected": "偏股",
      "disagree": false
@@ -1496,11 +1496,11 @@
      "name": "华夏越秀高速公路REIT",
      "sector": "高速公路",
      "strategy": "周期型",
-     "betaEq": -0.024,
-     "betaBond": -1.091,
+     "betaEq": -0.038,
+     "betaBond": -0.927,
      "sens10y": 0.813,
      "n": 102,
-     "score": 0.798,
+     "score": 0.625,
      "cls": "中性",
      "expected": "偏股",
      "disagree": false
@@ -1510,11 +1510,11 @@
      "name": "招商高速公路REIT",
      "sector": "高速公路",
      "strategy": "周期型",
-     "betaEq": 0.07,
-     "betaBond": 0.114,
-     "sens10y": 1.354,
+     "betaEq": 0.065,
+     "betaBond": 0.161,
+     "sens10y": 1.352,
      "n": 102,
-     "score": 1.081,
+     "score": 1.038,
      "cls": "偏股",
      "expected": "偏股",
      "disagree": false
@@ -1524,11 +1524,11 @@
      "name": "浙商证券沪杭甬杭徽高速REIT",
      "sector": "高速公路",
      "strategy": "周期型",
-     "betaEq": -0.06,
-     "betaBond": 0.966,
-     "sens10y": 0.461,
+     "betaEq": -0.059,
+     "betaBond": 0.983,
+     "sens10y": 0.45,
      "n": 102,
-     "score": -0.373,
+     "score": -0.356,
      "cls": "中性",
      "expected": "偏股",
      "disagree": false
@@ -1538,11 +1538,11 @@
      "name": "中金山高集团高速公路REIT",
      "sector": "高速公路",
      "strategy": "周期型",
-     "betaEq": -0.02,
-     "betaBond": 1.628,
-     "sens10y": 0.687,
+     "betaEq": -0.008,
+     "betaBond": 1.57,
+     "sens10y": 0.66,
      "n": 102,
-     "score": -0.308,
+     "score": -0.171,
      "cls": "中性",
      "expected": "偏股",
      "disagree": false
@@ -1552,11 +1552,11 @@
      "name": "国金铁建重庆渝遂高速公路REIT",
      "sector": "高速公路",
      "strategy": "周期型",
-     "betaEq": 0.071,
-     "betaBond": -0.451,
-     "sens10y": 0.618,
+     "betaEq": 0.066,
+     "betaBond": -0.461,
+     "sens10y": 0.638,
      "n": 102,
-     "score": 1.329,
+     "score": 1.305,
      "cls": "偏股",
      "expected": "偏股",
      "disagree": false
@@ -1566,11 +1566,11 @@
      "name": "中金安徽交控高速公路REIT",
      "sector": "高速公路",
      "strategy": "周期型",
-     "betaEq": -0.149,
-     "betaBond": 1.459,
-     "sens10y": 0.194,
+     "betaEq": -0.148,
+     "betaBond": 1.536,
+     "sens10y": 0.165,
      "n": 102,
-     "score": -1.325,
+     "score": -1.335,
      "cls": "偏债",
      "expected": "偏股",
      "disagree": true
@@ -1580,11 +1580,11 @@
      "name": "华夏中国交建高速公路REIT",
      "sector": "高速公路",
      "strategy": "周期型",
-     "betaEq": 0.05,
-     "betaBond": 0.895,
-     "sens10y": 0.729,
+     "betaEq": 0.049,
+     "betaBond": 0.929,
+     "sens10y": 0.717,
      "n": 102,
-     "score": 0.58,
+     "score": 0.581,
      "cls": "中性",
      "expected": "偏股",
      "disagree": false
@@ -1608,11 +1608,11 @@
      "name": "易方达深高速高速公路REIT",
      "sector": "高速公路",
      "strategy": "周期型",
-     "betaEq": 0.076,
-     "betaBond": 0.251,
-     "sens10y": 0.212,
+     "betaEq": 0.068,
+     "betaBond": 0.24,
+     "sens10y": 0.242,
      "n": 102,
-     "score": 1.07,
+     "score": 1.026,
      "cls": "偏股",
      "expected": "偏股",
      "disagree": false
@@ -1622,11 +1622,11 @@
      "name": "平安宁波交投杭州湾跨海大桥REIT",
      "sector": "高速公路",
      "strategy": "周期型",
-     "betaEq": -0.209,
-     "betaBond": 2.052,
-     "sens10y": -0.22,
+     "betaEq": -0.21,
+     "betaBond": 2.094,
+     "sens10y": -0.229,
      "n": 100,
-     "score": -2.075,
+     "score": -2.094,
      "cls": "偏债",
      "expected": "偏股",
      "disagree": true
@@ -1637,10 +1637,10 @@
      "sector": "高速公路",
      "strategy": "周期型",
      "betaEq": 0.156,
-     "betaBond": 1.76,
-     "sens10y": 0.642,
+     "betaBond": 1.789,
+     "sens10y": 0.633,
      "n": 102,
-     "score": 1.113,
+     "score": 1.12,
      "cls": "偏股",
      "expected": "偏股",
      "disagree": false
@@ -1650,11 +1650,11 @@
      "name": "华夏南京交通高速公路REIT",
      "sector": "高速公路",
      "strategy": "周期型",
-     "betaEq": -0.136,
-     "betaBond": 1.094,
-     "sens10y": -0.817,
+     "betaEq": -0.137,
+     "betaBond": 1.028,
+     "sens10y": -0.793,
      "n": 102,
-     "score": -1.059,
+     "score": -1.028,
      "cls": "偏债",
      "expected": "偏股",
      "disagree": true
@@ -1665,10 +1665,10 @@
      "sector": "高速公路",
      "strategy": "周期型",
      "betaEq": 0.072,
-     "betaBond": -1.738,
-     "sens10y": 1.006,
+     "betaBond": -1.686,
+     "sens10y": 0.989,
      "n": 102,
-     "score": 1.875,
+     "score": 1.872,
      "cls": "偏股",
      "expected": "偏股",
      "disagree": false
@@ -1824,7 +1824,7 @@
        0.064,
        0.072,
        0.078,
-       0.078
+       0.076
       ],
       "betaBond": [
        2.233,
@@ -1883,7 +1883,7 @@
        -0.676,
        -0.901,
        -1.344,
-       -1.195
+       -1.184
       ]
      },
      "仓储物流": {
@@ -2003,7 +2003,7 @@
        -0.44,
        -0.971,
        -1.097,
-       -0.885
+       -0.734
       ]
      },
      "保租房": {
@@ -2064,7 +2064,7 @@
        -0.055,
        -0.033,
        -0.018,
-       -0.02
+       -0.019
       ],
       "betaBond": [
        7.592,
@@ -2123,7 +2123,7 @@
        3.904,
        3.373,
        2.857,
-       2.617
+       2.665
       ]
      },
      "商业不动产": {
@@ -2363,7 +2363,7 @@
        0.77,
        0.526,
        0.653,
-       0.54
+       0.472
       ]
      },
      "数据中心": {
@@ -2424,7 +2424,7 @@
        0.142,
        0.139,
        0.14,
-       0.137
+       0.138
       ],
       "betaBond": [
        null,
@@ -2483,7 +2483,7 @@
        -1.861,
        -1.682,
        -1.858,
-       -1.328
+       -1.272
       ]
      },
      "消费": {
@@ -2544,7 +2544,7 @@
        0.064,
        0.076,
        0.088,
-       0.091
+       0.088
       ],
       "betaBond": [
        4.822,
@@ -2603,7 +2603,7 @@
        0.619,
        0.295,
        -0.45,
-       -0.687
+       -0.753
       ]
      },
      "能源": {
@@ -2664,7 +2664,7 @@
        0.053,
        0.085,
        0.083,
-       0.086
+       0.084
       ],
       "betaBond": [
        3.229,
@@ -2723,7 +2723,7 @@
        0.228,
        -0.577,
        -0.551,
-       -0.762
+       -0.786
       ]
      },
      "高速公路": {
@@ -2784,7 +2784,7 @@
        -0.06,
        -0.048,
        -0.036,
-       -0.031
+       -0.034
       ],
       "betaBond": [
        0.415,
@@ -2843,7 +2843,7 @@
        1.717,
        1.401,
        0.722,
-       0.072
+       0.177
       ]
      }
     }
@@ -2855,11 +2855,11 @@
    "peers": [
     {
      "code": "180602.SZ",
-     "r": 0.68
+     "r": 0.66
     },
     {
      "code": "508048.SH",
-     "r": 0.64
+     "r": 0.65
     },
     {
      "code": "508078.SH",
@@ -2871,7 +2871,7 @@
     },
     {
      "code": "180101.SZ",
-     "r": 0.62
+     "r": 0.63
     }
    ]
   },
@@ -2891,7 +2891,7 @@
     },
     {
      "code": "180302.SZ",
-     "r": 0.59
+     "r": 0.58
     },
     {
      "code": "508009.SH",
@@ -2915,7 +2915,7 @@
     },
     {
      "code": "180602.SZ",
-     "r": 0.48
+     "r": 0.47
     },
     {
      "code": "508084.SH",
@@ -2935,14 +2935,14 @@
     },
     {
      "code": "180301.SZ",
-     "r": 0.59
+     "r": 0.58
     },
     {
      "code": "508031.SH",
-     "r": 0.57
+     "r": 0.56
     },
     {
-     "code": "508056.SH",
+     "code": "180601.SZ",
      "r": 0.54
     }
    ]
@@ -2975,7 +2975,7 @@
    "peers": [
     {
      "code": "180901.SZ",
-     "r": 0.42
+     "r": 0.41
     },
     {
      "code": "508088.SH",
@@ -3003,11 +3003,11 @@
     },
     {
      "code": "508022.SH",
-     "r": 0.61
+     "r": 0.6
     },
     {
      "code": "508029.SH",
-     "r": 0.59
+     "r": 0.6
     },
     {
      "code": "508021.SH",
@@ -3023,11 +3023,11 @@
    "peers": [
     {
      "code": "508056.SH",
-     "r": 0.62
+     "r": 0.63
     },
     {
      "code": "508048.SH",
-     "r": 0.6
+     "r": 0.61
     },
     {
      "code": "508078.SH",
@@ -3050,16 +3050,16 @@
      "r": 0.62
     },
     {
-     "code": "508019.SH",
-     "r": 0.59
-    },
-    {
      "code": "508003.SH",
      "r": 0.59
     },
     {
+     "code": "508019.SH",
+     "r": 0.58
+    },
+    {
      "code": "180103.SZ",
-     "r": 0.54
+     "r": 0.55
     },
     {
      "code": "180602.SZ",
@@ -3071,7 +3071,7 @@
    "peers": [
     {
      "code": "508019.SH",
-     "r": 0.63
+     "r": 0.64
     },
     {
      "code": "180105.SZ",
@@ -3086,7 +3086,7 @@
      "r": 0.55
     },
     {
-     "code": "508048.SH",
+     "code": "508029.SH",
      "r": 0.54
     }
    ]
@@ -3098,19 +3098,19 @@
      "r": 0.65
     },
     {
-     "code": "180105.SZ",
-     "r": 0.63
-    },
-    {
      "code": "508003.SH",
      "r": 0.63
     },
     {
-     "code": "508027.SH",
-     "r": 0.62
+     "code": "180105.SZ",
+     "r": 0.63
     },
     {
      "code": "180602.SZ",
+     "r": 0.62
+    },
+    {
+     "code": "508027.SH",
      "r": 0.62
     }
    ]
@@ -3171,7 +3171,7 @@
     },
     {
      "code": "508027.SH",
-     "r": 0.54
+     "r": 0.55
     },
     {
      "code": "508088.SH",
@@ -3195,11 +3195,11 @@
     },
     {
      "code": "508099.SH",
-     "r": 0.63
+     "r": 0.64
     },
     {
      "code": "508027.SH",
-     "r": 0.59
+     "r": 0.58
     },
     {
      "code": "180105.SZ",
@@ -3222,16 +3222,16 @@
      "r": 0.6
     },
     {
-     "code": "508048.SH",
-     "r": 0.58
-    },
-    {
      "code": "508019.SH",
      "r": 0.57
     },
     {
+     "code": "508048.SH",
+     "r": 0.57
+    },
+    {
      "code": "508603.SH",
-     "r": 0.55
+     "r": 0.54
     }
    ]
   },
@@ -3239,23 +3239,23 @@
    "peers": [
     {
      "code": "180901.SZ",
-     "r": 0.5
+     "r": 0.51
     },
     {
      "code": "508030.SH",
-     "r": 0.46
+     "r": 0.47
     },
     {
      "code": "508078.SH",
      "r": 0.46
     },
     {
-     "code": "180101.SZ",
+     "code": "508060.SH",
      "r": 0.46
     },
     {
-     "code": "508060.SH",
-     "r": 0.45
+     "code": "180101.SZ",
+     "r": 0.46
     }
    ]
   },
@@ -3278,8 +3278,8 @@
      "r": 0.47
     },
     {
-     "code": "180501.SZ",
-     "r": 0.46
+     "code": "508005.SH",
+     "r": 0.45
     }
    ]
   },
@@ -3287,7 +3287,7 @@
    "peers": [
     {
      "code": "508031.SH",
-     "r": 0.64
+     "r": 0.63
     },
     {
      "code": "508085.SH",
@@ -3295,7 +3295,7 @@
     },
     {
      "code": "508077.SH",
-     "r": 0.57
+     "r": 0.56
     },
     {
      "code": "180602.SZ",
@@ -3310,24 +3310,24 @@
   "180501.SZ": {
    "peers": [
     {
-     "code": "508085.SH",
+     "code": "180601.SZ",
      "r": 0.53
     },
     {
-     "code": "180601.SZ",
+     "code": "508085.SH",
      "r": 0.52
-    },
-    {
-     "code": "508077.SH",
-     "r": 0.51
-    },
-    {
-     "code": "508031.SH",
-     "r": 0.5
     },
     {
      "code": "508082.SH",
      "r": 0.5
+    },
+    {
+     "code": "508002.SH",
+     "r": 0.49
+    },
+    {
+     "code": "508077.SH",
+     "r": 0.49
     }
    ]
   },
@@ -3335,7 +3335,7 @@
    "peers": [
     {
      "code": "180603.SZ",
-     "r": 0.71
+     "r": 0.7
     },
     {
      "code": "508031.SH",
@@ -3363,7 +3363,7 @@
     },
     {
      "code": "508031.SH",
-     "r": 0.57
+     "r": 0.56
     },
     {
      "code": "180601.SZ",
@@ -3386,15 +3386,15 @@
      "r": 0.48
     },
     {
-     "code": "508005.SH",
-     "r": 0.45
-    },
-    {
      "code": "508077.SH",
-     "r": 0.45
+     "r": 0.46
     },
     {
      "code": "508085.SH",
+     "r": 0.45
+    },
+    {
+     "code": "508005.SH",
      "r": 0.45
     },
     {
@@ -3407,7 +3407,7 @@
    "peers": [
     {
      "code": "180601.SZ",
-     "r": 0.67
+     "r": 0.66
     },
     {
      "code": "508077.SH",
@@ -3415,11 +3415,11 @@
     },
     {
      "code": "508058.SH",
-     "r": 0.64
+     "r": 0.63
     },
     {
      "code": "508005.SH",
-     "r": 0.61
+     "r": 0.6
     },
     {
      "code": "508011.SH",
@@ -3431,7 +3431,7 @@
    "peers": [
     {
      "code": "180602.SZ",
-     "r": 0.63
+     "r": 0.62
     },
     {
      "code": "508077.SH",
@@ -3446,7 +3446,7 @@
      "r": 0.57
     },
     {
-     "code": "508048.SH",
+     "code": "508031.SH",
      "r": 0.56
     }
    ]
@@ -3455,7 +3455,7 @@
    "peers": [
     {
      "code": "508031.SH",
-     "r": 0.5
+     "r": 0.49
     },
     {
      "code": "508005.SH",
@@ -3482,15 +3482,15 @@
      "r": 0.75
     },
     {
-     "code": "508091.SH",
+     "code": "508005.SH",
      "r": 0.68
     },
     {
-     "code": "508005.SH",
+     "code": "508091.SH",
      "r": 0.67
     },
     {
-     "code": "508031.SH",
+     "code": "508082.SH",
      "r": 0.67
     },
     {
@@ -3503,7 +3503,7 @@
    "peers": [
     {
      "code": "508056.SH",
-     "r": 0.68
+     "r": 0.66
     },
     {
      "code": "180601.SZ",
@@ -3511,7 +3511,7 @@
     },
     {
      "code": "508091.SH",
-     "r": 0.66
+     "r": 0.65
     },
     {
      "code": "180603.SZ",
@@ -3526,11 +3526,11 @@
   "508011.SH": {
    "peers": [
     {
-     "code": "180601.SZ",
+     "code": "180603.SZ",
      "r": 0.67
     },
     {
-     "code": "180603.SZ",
+     "code": "180601.SZ",
      "r": 0.67
     },
     {
@@ -3559,7 +3559,7 @@
     },
     {
      "code": "508077.SH",
-     "r": 0.71
+     "r": 0.7
     },
     {
      "code": "508011.SH",
@@ -3583,7 +3583,7 @@
     },
     {
      "code": "180602.SZ",
-     "r": 0.54
+     "r": 0.53
     },
     {
      "code": "180603.SZ",
@@ -3606,16 +3606,16 @@
      "r": 0.63
     },
     {
-     "code": "508056.SH",
-     "r": 0.59
-    },
-    {
      "code": "508078.SH",
      "r": 0.59
     },
     {
-     "code": "180901.SZ",
+     "code": "508056.SH",
      "r": 0.59
+    },
+    {
+     "code": "180901.SZ",
+     "r": 0.58
     }
    ]
   },
@@ -3627,7 +3627,7 @@
     },
     {
      "code": "180602.SZ",
-     "r": 0.39
+     "r": 0.38
     },
     {
      "code": "508085.SH",
@@ -3647,7 +3647,7 @@
    "peers": [
     {
      "code": "508011.SH",
-     "r": 0.36
+     "r": 0.37
     },
     {
      "code": "508080.SH",
@@ -3663,7 +3663,7 @@
     },
     {
      "code": "180601.SZ",
-     "r": 0.34
+     "r": 0.33
     }
    ]
   },
@@ -3695,11 +3695,11 @@
    "peers": [
     {
      "code": "180601.SZ",
-     "r": 0.58
+     "r": 0.57
     },
     {
      "code": "508602.SH",
-     "r": 0.56
+     "r": 0.55
     },
     {
      "code": "508011.SH",
@@ -3731,11 +3731,11 @@
     },
     {
      "code": "508077.SH",
-     "r": 0.34
+     "r": 0.33
     },
     {
      "code": "180602.SZ",
-     "r": 0.32
+     "r": 0.33
     }
    ]
   },
@@ -3743,15 +3743,15 @@
    "peers": [
     {
      "code": "508091.SH",
-     "r": 0.53
+     "r": 0.54
     },
     {
      "code": "508011.SH",
-     "r": 0.52
+     "r": 0.53
     },
     {
      "code": "180602.SZ",
-     "r": 0.51
+     "r": 0.52
     },
     {
      "code": "180102.SZ",
@@ -3759,7 +3759,7 @@
     },
     {
      "code": "508085.SH",
-     "r": 0.45
+     "r": 0.46
     }
    ]
   },
@@ -3814,16 +3814,16 @@
   "508009.SH": {
    "peers": [
     {
-     "code": "180602.SZ",
-     "r": 0.58
-    },
-    {
      "code": "508011.SH",
      "r": 0.58
     },
     {
-     "code": "508602.SH",
+     "code": "180602.SZ",
      "r": 0.58
+    },
+    {
+     "code": "508602.SH",
+     "r": 0.57
     },
     {
      "code": "508048.SH",
@@ -3842,11 +3842,11 @@
      "r": 0.66
     },
     {
-     "code": "508011.SH",
+     "code": "180603.SZ",
      "r": 0.63
     },
     {
-     "code": "180603.SZ",
+     "code": "508011.SH",
      "r": 0.63
     },
     {
@@ -3867,7 +3867,7 @@
     },
     {
      "code": "508048.SH",
-     "r": 0.5
+     "r": 0.49
     },
     {
      "code": "508091.SH",
@@ -3886,16 +3886,16 @@
   "508030.SH": {
    "peers": [
     {
-     "code": "180401.SZ",
-     "r": 0.47
-    },
-    {
      "code": "508096.SH",
      "r": 0.47
     },
     {
+     "code": "180401.SZ",
+     "r": 0.47
+    },
+    {
      "code": "508069.SH",
-     "r": 0.46
+     "r": 0.47
     },
     {
      "code": "508084.SH",
@@ -3903,7 +3903,7 @@
     },
     {
      "code": "508088.SH",
-     "r": 0.42
+     "r": 0.43
     }
    ]
   },
@@ -3991,7 +3991,7 @@
     },
     {
      "code": "508022.SH",
-     "r": 0.49
+     "r": 0.48
     },
     {
      "code": "508078.SH",
@@ -4018,12 +4018,12 @@
      "r": 0.46
     },
     {
-     "code": "508048.SH",
+     "code": "508000.SH",
      "r": 0.44
     },
     {
-     "code": "508000.SH",
-     "r": 0.44
+     "code": "508048.SH",
+     "r": 0.43
     }
    ]
   },
@@ -4038,15 +4038,15 @@
      "r": 0.72
     },
     {
+     "code": "508082.SH",
+     "r": 0.62
+    },
+    {
      "code": "508011.SH",
      "r": 0.62
     },
     {
      "code": "180603.SZ",
-     "r": 0.62
-    },
-    {
-     "code": "508082.SH",
      "r": 0.62
     }
    ]
@@ -4055,7 +4055,7 @@
    "peers": [
     {
      "code": "508048.SH",
-     "r": 0.54
+     "r": 0.53
     },
     {
      "code": "180303.SZ",
@@ -4070,7 +4070,7 @@
      "r": 0.5
     },
     {
-     "code": "508090.SH",
+     "code": "508085.SH",
      "r": 0.5
     }
    ]
@@ -4078,11 +4078,11 @@
   "180306.SZ": {
    "peers": [
     {
-     "code": "180303.SZ",
+     "code": "180605.SZ",
      "r": 0.48
     },
     {
-     "code": "180605.SZ",
+     "code": "180303.SZ",
      "r": 0.48
     },
     {
@@ -4114,11 +4114,11 @@
      "r": 0.31
     },
     {
-     "code": "508091.SH",
+     "code": "508099.SH",
      "r": 0.3
     },
     {
-     "code": "508099.SH",
+     "code": "508091.SH",
      "r": 0.3
     }
    ]
@@ -4127,15 +4127,15 @@
    "peers": [
     {
      "code": "508080.SH",
-     "r": 0.6
-    },
-    {
-     "code": "508039.SH",
-     "r": 0.57
+     "r": 0.59
     },
     {
      "code": "508078.SH",
      "r": 0.57
+    },
+    {
+     "code": "508039.SH",
+     "r": 0.56
     },
     {
      "code": "508022.SH",
@@ -4159,11 +4159,11 @@
     },
     {
      "code": "508011.SH",
-     "r": 0.41
+     "r": 0.42
     },
     {
      "code": "508097.SH",
-     "r": 0.4
+     "r": 0.41
     },
     {
      "code": "508009.SH",
@@ -4174,12 +4174,12 @@
   "508080.SH": {
    "peers": [
     {
-     "code": "508010.SH",
+     "code": "180301.SZ",
      "r": 0.6
     },
     {
-     "code": "180301.SZ",
-     "r": 0.6
+     "code": "508010.SH",
+     "r": 0.59
     },
     {
      "code": "508022.SH",
@@ -4207,7 +4207,7 @@
     },
     {
      "code": "508000.SH",
-     "r": 0.59
+     "r": 0.6
     },
     {
      "code": "508019.SH",
@@ -4223,18 +4223,18 @@
    "peers": [
     {
      "code": "508097.SH",
-     "r": 0.47
+     "r": 0.46
     },
     {
      "code": "180602.SZ",
-     "r": 0.42
+     "r": 0.43
     },
     {
-     "code": "508091.SH",
+     "code": "180603.SZ",
      "r": 0.41
     },
     {
-     "code": "508090.SH",
+     "code": "508091.SH",
      "r": 0.41
     },
     {
@@ -4255,7 +4255,7 @@
     },
     {
      "code": "180603.SZ",
-     "r": 0.6
+     "r": 0.61
     },
     {
      "code": "508082.SH",
@@ -4263,7 +4263,7 @@
     },
     {
      "code": "180601.SZ",
-     "r": 0.58
+     "r": 0.57
     }
    ]
   },
@@ -4271,7 +4271,7 @@
    "peers": [
     {
      "code": "180601.SZ",
-     "r": 0.67
+     "r": 0.68
     },
     {
      "code": "508082.SH",
@@ -4298,12 +4298,12 @@
      "r": 0.45
     },
     {
-     "code": "508016.SH",
+     "code": "508098.SH",
      "r": 0.38
     },
     {
-     "code": "508098.SH",
-     "r": 0.38
+     "code": "508016.SH",
+     "r": 0.37
     },
     {
      "code": "508022.SH",
@@ -4327,7 +4327,7 @@
     },
     {
      "code": "508010.SH",
-     "r": 0.57
+     "r": 0.56
     },
     {
      "code": "508000.SH",
@@ -4375,14 +4375,14 @@
     },
     {
      "code": "180601.SZ",
-     "r": 0.44
+     "r": 0.45
     },
     {
      "code": "180302.SZ",
-     "r": 0.43
+     "r": 0.44
     },
     {
-     "code": "508087.SH",
+     "code": "180602.SZ",
      "r": 0.43
     }
    ]
@@ -4390,15 +4390,15 @@
   "180801.SZ": {
    "peers": [
     {
-     "code": "508056.SH",
-     "r": 0.42
-    },
-    {
      "code": "508018.SH",
-     "r": 0.42
+     "r": 0.41
     },
     {
      "code": "180602.SZ",
+     "r": 0.41
+    },
+    {
+     "code": "508056.SH",
      "r": 0.41
     },
     {
@@ -4414,24 +4414,24 @@
   "508059.SH": {
    "peers": [
     {
-     "code": "180202.SZ",
-     "r": 0.34
-    },
-    {
      "code": "180501.SZ",
-     "r": 0.33
-    },
-    {
-     "code": "180603.SZ",
-     "r": 0.23
-    },
-    {
-     "code": "180102.SZ",
-     "r": 0.23
+     "r": 0.4
     },
     {
      "code": "180602.SZ",
-     "r": 0.2
+     "r": 0.26
+    },
+    {
+     "code": "508016.SH",
+     "r": 0.24
+    },
+    {
+     "code": "180601.SZ",
+     "r": 0.24
+    },
+    {
+     "code": "180603.SZ",
+     "r": 0.21
     }
    ]
   },
@@ -4495,7 +4495,7 @@
     },
     {
      "code": "508000.SH",
-     "r": 0.61
+     "r": 0.6
     },
     {
      "code": "508039.SH",
@@ -4535,7 +4535,7 @@
    "peers": [
     {
      "code": "508056.SH",
-     "r": 0.64
+     "r": 0.65
     },
     {
      "code": "508011.SH",
@@ -4543,15 +4543,15 @@
     },
     {
      "code": "180101.SZ",
-     "r": 0.6
+     "r": 0.61
     },
     {
      "code": "180602.SZ",
-     "r": 0.59
+     "r": 0.57
     },
     {
      "code": "180105.SZ",
-     "r": 0.58
+     "r": 0.57
     }
    ]
   },
@@ -4562,11 +4562,11 @@
      "r": 0.72
     },
     {
-     "code": "508022.SH",
+     "code": "508029.SH",
      "r": 0.65
     },
     {
-     "code": "508029.SH",
+     "code": "508022.SH",
      "r": 0.65
     },
     {
@@ -4611,7 +4611,7 @@
     },
     {
      "code": "180701.SZ",
-     "r": 0.51
+     "r": 0.52
     },
     {
      "code": "180603.SZ",
@@ -4631,11 +4631,15 @@
    "peers": [
     {
      "code": "180603.SZ",
-     "r": 0.58
+     "r": 0.57
     },
     {
      "code": "180605.SZ",
      "r": 0.57
+    },
+    {
+     "code": "508048.SH",
+     "r": 0.56
     },
     {
      "code": "508078.SH",
@@ -4643,10 +4647,6 @@
     },
     {
      "code": "180303.SZ",
-     "r": 0.56
-    },
-    {
-     "code": "508098.SH",
      "r": 0.55
     }
    ]
@@ -4655,7 +4655,7 @@
    "peers": [
     {
      "code": "180601.SZ",
-     "r": 0.68
+     "r": 0.67
     },
     {
      "code": "180603.SZ",
@@ -4663,7 +4663,7 @@
     },
     {
      "code": "180602.SZ",
-     "r": 0.66
+     "r": 0.65
     },
     {
      "code": "508005.SH",
@@ -4687,15 +4687,15 @@
     },
     {
      "code": "508022.SH",
-     "r": 0.53
+     "r": 0.52
     },
     {
      "code": "180602.SZ",
      "r": 0.51
     },
     {
-     "code": "180102.SZ",
-     "r": 0.5
+     "code": "508000.SH",
+     "r": 0.51
     }
    ]
   },
@@ -4714,11 +4714,11 @@
      "r": 0.41
     },
     {
-     "code": "508009.SH",
+     "code": "180607.SZ",
      "r": 0.4
     },
     {
-     "code": "180607.SZ",
+     "code": "508009.SH",
      "r": 0.4
     }
    ]
@@ -4759,7 +4759,7 @@
     },
     {
      "code": "180601.SZ",
-     "r": 0.61
+     "r": 0.6
     },
     {
      "code": "508091.SH",
@@ -4767,7 +4767,7 @@
     },
     {
      "code": "508005.SH",
-     "r": 0.57
+     "r": 0.56
     }
    ]
   },
@@ -4778,16 +4778,16 @@
      "r": 0.53
     },
     {
-     "code": "508022.SH",
-     "r": 0.51
-    },
-    {
      "code": "508078.SH",
      "r": 0.51
     },
     {
+     "code": "508022.SH",
+     "r": 0.51
+    },
+    {
      "code": "508010.SH",
-     "r": 0.5
+     "r": 0.51
     },
     {
      "code": "508088.SH",
@@ -4835,7 +4835,7 @@
     },
     {
      "code": "508039.SH",
-     "r": 0.53
+     "r": 0.52
     },
     {
      "code": "508029.SH",
@@ -4858,11 +4858,11 @@
      "r": 0.56
     },
     {
-     "code": "180603.SZ",
+     "code": "180605.SZ",
      "r": 0.54
     },
     {
-     "code": "180605.SZ",
+     "code": "180603.SZ",
      "r": 0.54
     }
    ]
@@ -4871,19 +4871,19 @@
    "peers": [
     {
      "code": "508086.SH",
-     "r": 0.28
+     "r": 0.27
     },
     {
      "code": "508099.SH",
      "r": 0.27
     },
     {
-     "code": "508048.SH",
+     "code": "180105.SZ",
      "r": 0.26
     },
     {
-     "code": "180105.SZ",
-     "r": 0.26
+     "code": "508048.SH",
+     "r": 0.24
     },
     {
      "code": "508012.SH",
@@ -4906,23 +4906,23 @@
      "r": 0.5
     },
     {
-     "code": "180602.SZ",
+     "code": "508010.SH",
      "r": 0.49
     },
     {
-     "code": "508010.SH",
-     "r": 0.48
+     "code": "508027.SH",
+     "r": 0.49
     }
    ]
   },
   "508602.SH": {
    "peers": [
     {
-     "code": "508056.SH",
-     "r": 0.6
+     "code": "180601.SZ",
+     "r": 0.59
     },
     {
-     "code": "180601.SZ",
+     "code": "508056.SH",
      "r": 0.59
     },
     {
@@ -4935,7 +4935,7 @@
     },
     {
      "code": "508009.SH",
-     "r": 0.58
+     "r": 0.57
     }
    ]
   },
@@ -4951,7 +4951,7 @@
     },
     {
      "code": "180105.SZ",
-     "r": 0.55
+     "r": 0.54
     },
     {
      "code": "508085.SH",
@@ -4969,7 +4969,13 @@
    "code": "508056.SH",
    "name": "中金普洛斯仓储物流REIT",
    "date": "2026-12-11",
-   "quiet": true
+   "break20": true
+  },
+  {
+   "code": "180301.SZ",
+   "name": "红土创新盐田港仓储物流REIT",
+   "date": "2026-12-11",
+   "volumeSpike": true
   },
   {
    "code": "508098.SH",
@@ -4978,34 +4984,22 @@
    "quiet": true
   },
   {
-   "code": "180303.SZ",
-   "name": "华泰宝湾物流REIT",
-   "date": "2026-12-11",
-   "quiet": true
-  },
-  {
    "code": "508086.SH",
    "name": "工银瑞信河北高速集团高速公路REIT",
    "date": "2026-12-11",
-   "quiet": true
-  },
-  {
-   "code": "180101.SZ",
-   "name": "博时招商蛇口产业园REIT",
-   "date": "2026-12-11",
-   "quiet": true
-  },
-  {
-   "code": "508099.SH",
-   "name": "建信中关村产业园REIT",
-   "date": "2026-12-11",
-   "quiet": true
+   "volumeSpike": true
   },
   {
    "code": "508088.SH",
    "name": "国泰海通东久新经济产业园REIT",
    "date": "2026-12-11",
    "quiet": true
+  },
+  {
+   "code": "508019.SH",
+   "name": "中金湖北科投光谷产业园REIT",
+   "date": "2026-12-11",
+   "volumeSpike": true
   },
   {
    "code": "508069.SH",
@@ -5026,9 +5020,16 @@
    "quiet": true
   },
   {
+   "code": "180501.SZ",
+   "name": "红土创新深圳安居保障性租赁住房REIT",
+   "date": "2026-12-11",
+   "volumeSpike": true
+  },
+  {
    "code": "508077.SH",
    "name": "华夏基金华润有巢租赁住房REIT",
    "date": "2026-12-11",
+   "break20": true,
    "quiet": true
   },
   {
@@ -5041,6 +5042,7 @@
    "code": "508055.SH",
    "name": "汇添富上海地产租赁住房REIT",
    "date": "2026-12-11",
+   "break20": true,
    "quiet": true
   },
   {
@@ -5056,24 +5058,6 @@
    "quiet": true
   },
   {
-   "code": "180601.SZ",
-   "name": "华夏华润消费REIT",
-   "date": "2026-12-11",
-   "quiet": true
-  },
-  {
-   "code": "180602.SZ",
-   "name": "中金印力消费REIT",
-   "date": "2026-12-11",
-   "quiet": true
-  },
-  {
-   "code": "180603.SZ",
-   "name": "华夏大悦城购物中心REIT",
-   "date": "2026-12-11",
-   "quiet": true
-  },
-  {
    "code": "180606.SZ",
    "name": "中金中国绿发消费REIT",
    "date": "2026-12-11",
@@ -5083,7 +5067,7 @@
    "code": "180605.SZ",
    "name": "易方达华威农贸市场REIT",
    "date": "2026-12-11",
-   "quiet": true
+   "volumeSpike": true
   },
   {
    "code": "508066.SH",
@@ -5104,6 +5088,12 @@
    "quiet": true
   },
   {
+   "code": "180202.SZ",
+   "name": "华夏越秀高速公路REIT",
+   "date": "2026-12-11",
+   "volumeSpike": true
+  },
+  {
    "code": "180203.SZ",
    "name": "招商高速公路REIT",
    "date": "2026-12-11",
@@ -5113,13 +5103,7 @@
    "code": "508007.SH",
    "name": "中金山高集团高速公路REIT",
    "date": "2026-12-11",
-   "break20": true
-  },
-  {
-   "code": "508009.SH",
-   "name": "中金安徽交控高速公路REIT",
-   "date": "2026-12-11",
-   "quiet": true
+   "volumeSpike": true
   },
   {
    "code": "508017.SH",
@@ -5147,12 +5131,6 @@
    "quiet": true
   },
   {
-   "code": "508015.SH",
-   "name": "中信建投明阳智能新能源REIT",
-   "date": "2026-12-11",
-   "quiet": true
-  },
-  {
    "code": "508089.SH",
    "name": "华夏特变电工新能源REIT",
    "date": "2026-12-11",
@@ -5161,12 +5139,6 @@
   {
    "code": "180901.SZ",
    "name": "南方润泽科技数据中心REIT",
-   "date": "2026-12-11",
-   "quiet": true
-  },
-  {
-   "code": "180305.SZ",
-   "name": "南方顺丰仓储物流REIT",
    "date": "2026-12-11",
    "quiet": true
   },
@@ -5204,11 +5176,12 @@
    "code": "508028.SH",
    "name": "中信建投国家电投新能源REIT",
    "date": "2026-12-11",
+   "break20": true,
    "quiet": true
   },
   {
-   "code": "508006.SH",
-   "name": "富国首创水务REIT",
+   "code": "508050.SH",
+   "name": "华夏中核清洁能源REIT",
    "date": "2026-12-11",
    "quiet": true
   },
@@ -5225,20 +5198,8 @@
    "drop3": true
   },
   {
-   "code": "508060.SH",
-   "name": "南方万国数据中心REIT",
-   "date": "2026-12-11",
-   "quiet": true
-  },
-  {
    "code": "508003.SH",
    "name": "中金联东科技创新产业园REIT",
-   "date": "2026-12-11",
-   "quiet": true
-  },
-  {
-   "code": "508022.SH",
-   "name": "博时津开科工产业园REIT",
    "date": "2026-12-11",
    "quiet": true
   },
@@ -5255,20 +5216,8 @@
    "break20": true
   },
   {
-   "code": "508078.SH",
-   "name": "中航易商仓储物流REIT",
-   "date": "2026-12-11",
-   "quiet": true
-  },
-  {
    "code": "508082.SH",
    "name": "中金唯品会奥莱REIT",
-   "date": "2026-12-11",
-   "quiet": true
-  },
-  {
-   "code": "508087.SH",
-   "name": "国泰海通济南能源供热REIT",
    "date": "2026-12-11",
    "quiet": true
   },
@@ -5279,16 +5228,41 @@
    "break20": true
   },
   {
+   "code": "508091.SH",
+   "name": "华夏凯德消费REIT",
+   "date": "2026-12-11",
+   "volumeSpike": true
+  },
+  {
    "code": "508092.SH",
    "name": "华夏金隅智造工场REIT",
    "date": "2026-12-11",
    "quiet": true
   },
   {
+   "code": "508093.SH",
+   "name": "易方达广西北投高速REIT",
+   "date": "2026-12-11",
+   "volumeSpike": true
+  },
+  {
+   "code": "508097.SH",
+   "name": "华泰南京建邺REIT",
+   "date": "2026-12-11",
+   "volumeSpike": true
+  },
+  {
+   "code": "180607.SZ",
+   "name": "华夏中海消费REIT",
+   "date": "2026-12-11",
+   "volumeSpike": true
+  },
+  {
    "code": "508012.SH",
    "name": "招商科创孵化器REIT",
    "date": "2026-12-11",
-   "quiet": true
+   "quiet": true,
+   "goldenCross": true
   },
   {
    "code": "508084.SH",
@@ -5311,13 +5285,6 @@
   {
    "code": "508601.SH",
    "name": "中信建投首农商业REIT",
-   "date": "2026-12-11",
-   "break20": true,
-   "quiet": true
-  },
-  {
-   "code": "508602.SH",
-   "name": "国泰海通砂之船商业REIT",
    "date": "2026-12-11",
    "quiet": true
   },
@@ -6182,43 +6149,79 @@
    "name": "汇添富上海地产商业REIT",
    "date": "2026-12-08",
    "quiet": true
+  },
+  {
+   "code": "508056.SH",
+   "name": "中金普洛斯仓储物流REIT",
+   "date": "2026-12-07",
+   "quiet": true
+  },
+  {
+   "code": "508098.SH",
+   "name": "嘉实京东仓储物流REIT",
+   "date": "2026-12-07",
+   "quiet": true
+  },
+  {
+   "code": "508086.SH",
+   "name": "工银瑞信河北高速集团高速公路REIT",
+   "date": "2026-12-07",
+   "quiet": true
+  },
+  {
+   "code": "508019.SH",
+   "name": "中金湖北科投光谷产业园REIT",
+   "date": "2026-12-07",
+   "quiet": true
+  },
+  {
+   "code": "508069.SH",
+   "name": "华夏南京交通高速公路REIT",
+   "date": "2026-12-07",
+   "break20": true
+  },
+  {
+   "code": "508058.SH",
+   "name": "中金厦门安居保障性租赁住房REIT",
+   "date": "2026-12-07",
+   "quiet": true
   }
  ],
  "backtest": {
   "价稳量缩": {
    "d5": {
-    "n": 6385,
+    "n": 6383,
     "avg": -0.36,
-    "win": 42.0
+    "win": 42.1
    },
    "d20": {
-    "n": 6084,
+    "n": 6082,
     "avg": -1.35,
     "win": 34.7
    }
   },
   "成交异动": {
    "d5": {
-    "n": 5522,
-    "avg": -0.33,
-    "win": 44.1
+    "n": 5508,
+    "avg": -0.32,
+    "win": 44.2
    },
    "d20": {
-    "n": 5304,
+    "n": 5290,
     "avg": -1.46,
-    "win": 38.5
+    "win": 38.6
    }
   },
   "突破250日线": {
    "d5": {
-    "n": 2690,
-    "avg": -0.2,
-    "win": 44.5
+    "n": 2673,
+    "avg": -0.18,
+    "win": 44.8
    },
    "d20": {
-    "n": 2627,
+    "n": 2610,
     "avg": -0.92,
-    "win": 38.8
+    "win": 39.0
    }
   },
   "单日大跌": {
@@ -6247,14 +6250,14 @@
   },
   "MACD金叉": {
    "d5": {
-    "n": 1185,
-    "avg": -0.35,
-    "win": 43.7
+    "n": 1182,
+    "avg": -0.34,
+    "win": 43.8
    },
    "d20": {
-    "n": 1102,
+    "n": 1099,
     "avg": -1.2,
-    "win": 37.0
+    "win": 37.1
    }
   }
  },
@@ -27661,7 +27664,7 @@
    80.56,
    80.22,
    80.17,
-   80.06
+   80.11
   ],
   "bySector": {
    "产业园": [
@@ -27914,7 +27917,7 @@
     63.84,
     63.28,
     63.27,
-    63.18
+    63.22
    ],
    "仓储物流": [
     100.0,
@@ -28166,7 +28169,7 @@
     80.13,
     79.94,
     80.18,
-    80.38
+    80.6
    ],
    "保租房": [
     100.0,
@@ -28418,7 +28421,7 @@
     98.03,
     97.62,
     97.61,
-    97.38
+    97.56
    ],
    "商业不动产": [
     null,
@@ -28670,7 +28673,7 @@
     90.41,
     91.33,
     91.49,
-    91.53
+    91.29
    ],
    "市政环保": [
     100.0,
@@ -28922,7 +28925,7 @@
     91.0,
     90.55,
     90.79,
-    90.6
+    90.49
    ],
    "数据中心": [
     100.0,
@@ -29174,7 +29177,7 @@
     88.21,
     88.47,
     88.13,
-    87.71
+    87.8
    ],
    "消费": [
     100.0,
@@ -29426,7 +29429,7 @@
     86.63,
     86.29,
     86.06,
-    85.95
+    85.82
    ],
    "能源": [
     100.0,
@@ -29678,7 +29681,7 @@
     82.53,
     82.44,
     82.62,
-    82.5
+    82.42
    ],
    "高速公路": [
     100.0,
@@ -29930,7 +29933,7 @@
     84.64,
     84.35,
     84.01,
-    83.75
+    83.88
    ]
   },
   "byStrategy": {
@@ -30184,7 +30187,7 @@
     90.42,
     90.13,
     90.25,
-    90.07
+    90.09
    ],
    "周期型": [
     100.0,
@@ -30436,7 +30439,7 @@
     76.69,
     76.31,
     76.22,
-    76.14
+    76.2
    ],
    "扩张型": [
     100.0,
@@ -30688,7 +30691,7 @@
     88.21,
     88.47,
     88.13,
-    87.71
+    87.8
    ]
   },
   "byRight": {
@@ -30942,7 +30945,7 @@
     78.43,
     78.05,
     78.02,
-    77.95
+    78.01
    ],
    "经营权": [
     100.0,
@@ -31194,7 +31197,7 @@
     84.98,
     84.73,
     84.65,
-    84.45
+    84.47
    ]
   }
  },
@@ -31205,26 +31208,26 @@
    "sector": "仓储物流",
    "right": "产权",
    "strategy": "周期型",
-   "close": 2.25,
-   "pct": -0.18,
-   "volume": 163500,
-   "amount": 367875.0,
-   "ret5": 1.86,
-   "ret20": -0.44,
-   "ret60": -4.17,
+   "close": 2.276,
+   "pct": 0.98,
+   "volume": 1740000,
+   "amount": 3960240.0,
+   "ret5": 3.03,
+   "ret20": 0.71,
+   "ret60": -3.07,
    "macd": {
-    "dif": -0.0116,
-    "dea": -0.0186,
-    "hist": 0.0141,
+    "dif": -0.0095,
+    "dea": -0.0182,
+    "hist": 0.0174,
     "cross": null
    },
-   "rsi14": 52.1,
-   "pctRank": 5.0,
-   "devMA250": -17.32,
-   "amt5": 3057750.0,
-   "amt20": 4641889.0,
-   "amtRatio": 0.64,
-   "sinceIPO": -32.27,
+   "rsi14": 60.0,
+   "pctRank": 7.8,
+   "devMA250": -16.37,
+   "amt5": 3776223.0,
+   "amt20": 4821507.0,
+   "amtRatio": 0.66,
+   "sinceIPO": -31.4,
    "volAnn": 14.4,
    "histDates": [
     "2025-12-02",
@@ -31728,17 +31731,17 @@
     2.225,
     2.234,
     2.254,
-    2.25
+    2.276
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 1,
-    "sentiment": 0,
+    "sentiment": 2,
     "moneyflow": -2,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": -1,
+    "total": 1,
     "label": "中性"
    }
   },
@@ -31748,26 +31751,26 @@
    "sector": "仓储物流",
    "right": "产权",
    "strategy": "周期型",
-   "close": 1.81,
-   "pct": -0.33,
-   "volume": 1565000,
-   "amount": 2832650.0,
-   "ret5": -2.79,
-   "ret20": -8.17,
-   "ret60": -12.14,
+   "close": 1.813,
+   "pct": -0.17,
+   "volume": 3247700,
+   "amount": 5888080.1,
+   "ret5": -2.63,
+   "ret20": -8.02,
+   "ret60": -11.99,
    "macd": {
-    "dif": -0.0513,
-    "dea": -0.0509,
-    "hist": -0.0008,
+    "dif": -0.0511,
+    "dea": -0.0508,
+    "hist": -0.0005,
     "cross": null
    },
-   "rsi14": 21.5,
+   "rsi14": 21.9,
    "pctRank": 0.0,
-   "devMA250": -18.44,
-   "amt5": 4413645.0,
-   "amt20": 3228884.0,
-   "amtRatio": 1.13,
-   "sinceIPO": -9.5,
+   "devMA250": -18.31,
+   "amt5": 5024731.0,
+   "amt20": 3381656.0,
+   "amtRatio": 1.16,
+   "sinceIPO": -9.53,
    "volAnn": 14.2,
    "histDates": [
     "2025-12-02",
@@ -32271,9 +32274,9 @@
     1.836,
     1.834,
     1.816,
-    1.81
+    1.813
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 0,
     "sentiment": -2,
@@ -32291,26 +32294,26 @@
    "sector": "仓储物流",
    "right": "产权",
    "strategy": "周期型",
-   "close": 3.3,
-   "pct": 0.0,
-   "volume": 300,
-   "amount": 990.0,
-   "ret5": 0.43,
-   "ret20": 1.23,
-   "ret60": 0.92,
+   "close": 3.304,
+   "pct": 0.12,
+   "volume": 18400,
+   "amount": 60793.6,
+   "ret5": 0.55,
+   "ret20": 1.35,
+   "ret60": 1.04,
    "macd": {
-    "dif": -0.0026,
+    "dif": -0.0023,
     "dea": -0.0067,
-    "hist": 0.0082,
+    "hist": 0.0088,
     "cross": null
    },
-   "rsi14": 52.5,
-   "pctRank": 16.6,
-   "devMA250": -4.07,
-   "amt5": 692340.0,
-   "amt20": 2446387.0,
+   "rsi14": 53.5,
+   "pctRank": 18.6,
+   "devMA250": -3.95,
+   "amt5": 704301.0,
+   "amt20": 2449377.0,
    "amtRatio": 0.83,
-   "sinceIPO": 26.15,
+   "sinceIPO": 26.49,
    "volAnn": 14.7,
    "histDates": [
     "2025-12-02",
@@ -32814,9 +32817,9 @@
     3.286,
     3.289,
     3.3,
-    3.3
+    3.304
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": -1,
     "sentiment": 0,
@@ -32834,26 +32837,26 @@
    "sector": "仓储物流",
    "right": "产权",
    "strategy": "周期型",
-   "close": 2.601,
-   "pct": -0.46,
-   "volume": 125500,
-   "amount": 326425.5,
-   "ret5": -0.46,
-   "ret20": -1.85,
-   "ret60": -1.92,
+   "close": 2.59,
+   "pct": -0.88,
+   "volume": 138000,
+   "amount": 357420.0,
+   "ret5": -0.88,
+   "ret20": -2.26,
+   "ret60": -2.34,
    "macd": {
-    "dif": -0.0095,
-    "dea": -0.0177,
-    "hist": 0.0164,
+    "dif": -0.0104,
+    "dea": -0.0179,
+    "hist": 0.015,
     "cross": null
    },
-   "rsi14": 48.6,
-   "pctRank": 12.8,
-   "devMA250": -7.29,
-   "amt5": 1296949.0,
-   "amt20": 1680818.0,
+   "rsi14": 46.5,
+   "pctRank": 11.4,
+   "devMA250": -7.68,
+   "amt5": 1303148.0,
+   "amt20": 1682368.0,
    "amtRatio": 0.72,
-   "sinceIPO": 11.58,
+   "sinceIPO": 10.12,
    "volAnn": 16.8,
    "histDates": [
     "2025-12-02",
@@ -33357,9 +33360,9 @@
     2.605,
     2.61,
     2.613,
-    2.601
+    2.59
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": -2,
     "sentiment": 0,
@@ -33379,8 +33382,8 @@
    "strategy": "周期型",
    "close": 3.061,
    "pct": -0.03,
-   "volume": 133400,
-   "amount": 408337.4,
+   "volume": 708700,
+   "amount": 2169330.7,
    "ret5": -0.46,
    "ret20": -1.83,
    "ret60": -1.86,
@@ -33393,10 +33396,10 @@
    "rsi14": 40.8,
    "pctRank": 1.4,
    "devMA250": -17.28,
-   "amt5": 1402129.0,
-   "amt20": 1905998.0,
-   "amtRatio": 0.73,
-   "sinceIPO": -17.85,
+   "amt5": 1754328.0,
+   "amt20": 1994047.0,
+   "amtRatio": 0.76,
+   "sinceIPO": -18.31,
    "volAnn": 17.5,
    "histDates": [
     "2025-12-02",
@@ -33902,7 +33905,7 @@
     3.062,
     3.061
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": -2,
     "sentiment": -1,
@@ -33920,26 +33923,26 @@
    "sector": "高速公路",
    "right": "经营权",
    "strategy": "周期型",
-   "close": 4.006,
-   "pct": 0.05,
-   "volume": 17200,
-   "amount": 68903.2,
-   "ret5": -0.37,
-   "ret20": -0.35,
-   "ret60": -5.07,
+   "close": 4.019,
+   "pct": 0.37,
+   "volume": 586500,
+   "amount": 2357143.5,
+   "ret5": -0.05,
+   "ret20": -0.02,
+   "ret60": -4.76,
    "macd": {
-    "dif": -0.025,
-    "dea": -0.0283,
-    "hist": 0.0066,
+    "dif": -0.024,
+    "dea": -0.0281,
+    "hist": 0.0082,
     "cross": null
    },
-   "rsi14": 40.2,
-   "pctRank": 1.0,
-   "devMA250": -14.49,
-   "amt5": 153759.0,
-   "amt20": 877552.0,
-   "amtRatio": 0.85,
-   "sinceIPO": -26.27,
+   "rsi14": 43.2,
+   "pctRank": 1.8,
+   "devMA250": -14.21,
+   "amt5": 611407.0,
+   "amt20": 991964.0,
+   "amtRatio": 0.93,
+   "sinceIPO": -26.01,
    "volAnn": 10.3,
    "histDates": [
     "2025-12-02",
@@ -34443,17 +34446,17 @@
     4.025,
     4.016,
     4.004,
-    4.006
+    4.019
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": -2,
     "sentiment": -1,
-    "moneyflow": -1,
+    "moneyflow": 0,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": -4,
+    "total": -3,
     "label": "中性"
    }
   },
@@ -34463,27 +34466,27 @@
    "sector": "产业园",
    "right": "产权",
    "strategy": "周期型",
-   "close": 1.588,
-   "pct": -0.38,
-   "volume": 80800,
-   "amount": 128310.4,
-   "ret5": -1.12,
-   "ret20": -6.75,
-   "ret60": -14.35,
+   "close": 1.595,
+   "pct": 0.06,
+   "volume": 462800,
+   "amount": 738166.0,
+   "ret5": -0.68,
+   "ret20": -6.34,
+   "ret60": -13.97,
    "macd": {
-    "dif": -0.0391,
-    "dea": -0.0425,
-    "hist": 0.0067,
+    "dif": -0.0386,
+    "dea": -0.0423,
+    "hist": 0.0075,
     "cross": null
    },
-   "rsi14": 36.1,
-   "pctRank": 0.6,
-   "devMA250": -27.07,
-   "amt5": 1688251.0,
-   "amt20": 3978083.0,
-   "amtRatio": 1.21,
-   "sinceIPO": -37.53,
-   "volAnn": 16.4,
+   "rsi14": 37.3,
+   "pctRank": 1.0,
+   "devMA250": -26.75,
+   "amt5": 1810222.0,
+   "amt20": 4008576.0,
+   "amtRatio": 1.22,
+   "sinceIPO": -37.08,
+   "volAnn": 16.5,
    "histDates": [
     "2025-12-02",
     "2025-12-03",
@@ -34986,9 +34989,9 @@
     1.602,
     1.578,
     1.594,
-    1.588
+    1.595
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 1,
     "sentiment": -1,
@@ -35006,26 +35009,26 @@
    "sector": "产业园",
    "right": "产权",
    "strategy": "周期型",
-   "close": 1.395,
-   "pct": 0.0,
-   "volume": 72900,
-   "amount": 101695.5,
-   "ret5": -0.14,
-   "ret20": -1.9,
-   "ret60": -5.1,
+   "close": 1.405,
+   "pct": 0.72,
+   "volume": 627400,
+   "amount": 881497.0,
+   "ret5": 0.57,
+   "ret20": -1.2,
+   "ret60": -4.42,
    "macd": {
-    "dif": -0.0094,
-    "dea": -0.0118,
-    "hist": 0.0048,
+    "dif": -0.0086,
+    "dea": -0.0116,
+    "hist": 0.0061,
     "cross": null
    },
-   "rsi14": 45.2,
-   "pctRank": 4.0,
-   "devMA250": -17.1,
-   "amt5": 1023475.0,
-   "amt20": 1237354.0,
-   "amtRatio": 0.43,
-   "sinceIPO": -30.22,
+   "rsi14": 50.4,
+   "pctRank": 5.6,
+   "devMA250": -16.5,
+   "amt5": 1179436.0,
+   "amt20": 1276344.0,
+   "amtRatio": 0.45,
+   "sinceIPO": -29.71,
    "volAnn": 14.3,
    "histDates": [
     "2025-12-02",
@@ -35529,9 +35532,9 @@
     1.384,
     1.386,
     1.395,
-    1.395
+    1.405
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": -2,
     "sentiment": 0,
@@ -35549,26 +35552,26 @@
    "sector": "产业园",
    "right": "产权",
    "strategy": "周期型",
-   "close": 1.663,
-   "pct": -1.01,
-   "volume": 119900,
-   "amount": 199393.7,
-   "ret5": -4.97,
-   "ret20": -14.67,
-   "ret60": -31.68,
+   "close": 1.676,
+   "pct": -0.24,
+   "volume": 1393300,
+   "amount": 2335170.8,
+   "ret5": -4.23,
+   "ret20": -14.01,
+   "ret60": -31.14,
    "macd": {
-    "dif": -0.1037,
-    "dea": -0.1072,
-    "hist": 0.0069,
+    "dif": -0.1027,
+    "dea": -0.107,
+    "hist": 0.0086,
     "cross": null
    },
-   "rsi14": 7.5,
+   "rsi14": 7.9,
    "pctRank": 0.0,
-   "devMA250": -35.46,
-   "amt5": 3228584.0,
-   "amt20": 3714981.0,
-   "amtRatio": 0.98,
-   "sinceIPO": -50.15,
+   "devMA250": -34.95,
+   "amt5": 3655740.0,
+   "amt20": 3821770.0,
+   "amtRatio": 1.0,
+   "sinceIPO": -49.71,
    "volAnn": 13.7,
    "histDates": [
     "2025-12-02",
@@ -36072,9 +36075,9 @@
     1.721,
     1.698,
     1.68,
-    1.663
+    1.676
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 0,
     "sentiment": -2,
@@ -36092,26 +36095,26 @@
    "sector": "产业园",
    "right": "产权",
    "strategy": "周期型",
-   "close": 1.168,
-   "pct": 0.26,
-   "volume": 124500,
-   "amount": 145416.0,
-   "ret5": -2.1,
-   "ret20": -2.75,
-   "ret60": -6.78,
+   "close": 1.16,
+   "pct": -0.43,
+   "volume": 3863900,
+   "amount": 4482124.0,
+   "ret5": -2.77,
+   "ret20": -3.41,
+   "ret60": -7.42,
    "macd": {
-    "dif": -0.0131,
-    "dea": -0.0101,
-    "hist": -0.006,
+    "dif": -0.0137,
+    "dea": -0.0102,
+    "hist": -0.007,
     "cross": null
    },
-   "rsi14": 38.7,
-   "pctRank": 6.4,
-   "devMA250": -24.47,
-   "amt5": 5694732.0,
-   "amt20": 5536942.0,
-   "amtRatio": 0.98,
-   "sinceIPO": -45.04,
+   "rsi14": 36.2,
+   "pctRank": 5.4,
+   "devMA250": -24.98,
+   "amt5": 6562074.0,
+   "amt20": 5753778.0,
+   "amtRatio": 1.01,
+   "sinceIPO": -45.08,
    "volAnn": 18.4,
    "histDates": [
     "2025-12-02",
@@ -36615,9 +36618,9 @@
     1.186,
     1.172,
     1.165,
-    1.168
+    1.16
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 1,
     "sentiment": -1,
@@ -36635,26 +36638,26 @@
    "sector": "产业园",
    "right": "产权",
    "strategy": "周期型",
-   "close": 0.72,
-   "pct": -1.5,
-   "volume": 454700,
-   "amount": 327384.0,
-   "ret5": -3.87,
-   "ret20": -15.49,
-   "ret60": -28.64,
+   "close": 0.721,
+   "pct": -1.37,
+   "volume": 2824000,
+   "amount": 2036104.0,
+   "ret5": -3.74,
+   "ret20": -15.38,
+   "ret60": -28.54,
    "macd": {
-    "dif": -0.0447,
+    "dif": -0.0446,
     "dea": -0.0482,
-    "hist": 0.007,
+    "hist": 0.0072,
     "cross": null
    },
-   "rsi14": 15.0,
+   "rsi14": 15.1,
    "pctRank": 0.0,
-   "devMA250": -41.8,
-   "amt5": 1785948.0,
-   "amt20": 4550242.0,
-   "amtRatio": 1.17,
-   "sinceIPO": -61.31,
+   "devMA250": -41.72,
+   "amt5": 2127692.0,
+   "amt20": 4635678.0,
+   "amtRatio": 1.18,
+   "sinceIPO": -61.24,
    "volAnn": 18.8,
    "histDates": [
     "2025-12-02",
@@ -37158,9 +37161,9 @@
     0.743,
     0.74,
     0.731,
-    0.72
+    0.721
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 1,
     "sentiment": -2,
@@ -37178,26 +37181,26 @@
    "sector": "产业园",
    "right": "产权",
    "strategy": "周期型",
-   "close": 2.877,
-   "pct": 0.0,
-   "volume": 11800,
-   "amount": 33948.6,
-   "ret5": -3.2,
-   "ret20": -6.13,
-   "ret60": -13.53,
+   "close": 2.881,
+   "pct": 0.14,
+   "volume": 30400,
+   "amount": 87582.4,
+   "ret5": -3.06,
+   "ret20": -6.0,
+   "ret60": -13.41,
    "macd": {
-    "dif": -0.0605,
-    "dea": -0.0632,
-    "hist": 0.0053,
+    "dif": -0.0602,
+    "dea": -0.0631,
+    "hist": 0.0058,
     "cross": null
    },
-   "rsi14": 32.7,
-   "pctRank": 0.0,
-   "devMA250": -24.86,
-   "amt5": 2220370.0,
-   "amt20": 4196889.0,
+   "rsi14": 33.4,
+   "pctRank": 0.6,
+   "devMA250": -24.76,
+   "amt5": 2231096.0,
+   "amt20": 4199570.0,
    "amtRatio": 1.14,
-   "sinceIPO": -31.61,
+   "sinceIPO": -31.89,
    "volAnn": 17.2,
    "histDates": [
     "2025-12-02",
@@ -37701,9 +37704,9 @@
     2.946,
     2.911,
     2.877,
-    2.877
+    2.881
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 1,
     "sentiment": -1,
@@ -37721,27 +37724,27 @@
    "sector": "产业园",
    "right": "产权",
    "strategy": "周期型",
-   "close": 3.109,
-   "pct": 0.29,
-   "volume": 69000,
-   "amount": 214521.0,
-   "ret5": 1.07,
-   "ret20": 1.93,
-   "ret60": -7.74,
+   "close": 3.104,
+   "pct": 0.13,
+   "volume": 586800,
+   "amount": 1821427.2,
+   "ret5": 0.91,
+   "ret20": 1.77,
+   "ret60": -7.89,
    "macd": {
-    "dif": -0.0212,
-    "dea": -0.0334,
-    "hist": 0.0244,
+    "dif": -0.0216,
+    "dea": -0.0335,
+    "hist": 0.0238,
     "cross": null
    },
-   "rsi14": 50.0,
+   "rsi14": 49.4,
    "pctRank": 4.6,
-   "devMA250": -14.62,
-   "amt5": 2237333.0,
-   "amt20": 3215965.0,
-   "amtRatio": 1.03,
-   "sinceIPO": -4.84,
-   "volAnn": 16.5,
+   "devMA250": -14.76,
+   "amt5": 2558715.0,
+   "amt20": 3296310.0,
+   "amtRatio": 1.05,
+   "sinceIPO": -5.08,
+   "volAnn": 16.6,
    "histDates": [
     "2025-12-02",
     "2025-12-03",
@@ -38244,9 +38247,9 @@
     3.071,
     3.093,
     3.1,
-    3.109
+    3.104
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 0,
     "sentiment": 0,
@@ -38264,26 +38267,26 @@
    "sector": "产业园",
    "right": "产权",
    "strategy": "周期型",
-   "close": 1.111,
-   "pct": 0.18,
-   "volume": 194500,
-   "amount": 216089.5,
-   "ret5": -3.64,
-   "ret20": -13.54,
-   "ret60": -30.21,
+   "close": 1.11,
+   "pct": 0.09,
+   "volume": 441200,
+   "amount": 489732.0,
+   "ret5": -3.73,
+   "ret20": -13.62,
+   "ret60": -30.28,
    "macd": {
-    "dif": -0.0727,
+    "dif": -0.0728,
     "dea": -0.0784,
-    "hist": 0.0113,
+    "hist": 0.0112,
     "cross": null
    },
-   "rsi14": 20.2,
+   "rsi14": 19.8,
    "pctRank": 0.2,
-   "devMA250": -39.4,
-   "amt5": 1352953.0,
-   "amt20": 2422534.0,
+   "devMA250": -39.45,
+   "amt5": 1407682.0,
+   "amt20": 2436216.0,
    "amtRatio": 1.28,
-   "sinceIPO": -50.93,
+   "sinceIPO": -50.99,
    "volAnn": 16.2,
    "histDates": [
     "2025-12-02",
@@ -38787,9 +38790,9 @@
     1.142,
     1.125,
     1.109,
-    1.111
+    1.11
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": -1,
     "sentiment": -2,
@@ -38807,26 +38810,26 @@
    "sector": "产业园",
    "right": "产权",
    "strategy": "周期型",
-   "close": 0.861,
-   "pct": -1.15,
-   "volume": 2878100,
-   "amount": 2478044.1,
-   "ret5": -5.07,
-   "ret20": -8.4,
-   "ret60": -31.01,
+   "close": 0.858,
+   "pct": -1.49,
+   "volume": 8503700,
+   "amount": 7296174.6,
+   "ret5": -5.4,
+   "ret20": -8.72,
+   "ret60": -31.25,
    "macd": {
-    "dif": -0.0486,
-    "dea": -0.054,
-    "hist": 0.0107,
+    "dif": -0.0489,
+    "dea": -0.0541,
+    "hist": 0.0103,
     "cross": null
    },
-   "rsi14": 20.6,
+   "rsi14": 20.3,
    "pctRank": 0.0,
-   "devMA250": -41.89,
-   "amt5": 2289916.0,
-   "amt20": 3750504.0,
-   "amtRatio": 0.83,
-   "sinceIPO": -61.85,
+   "devMA250": -42.09,
+   "amt5": 3253542.0,
+   "amt20": 3991410.0,
+   "amtRatio": 0.87,
+   "sinceIPO": -62.02,
    "volAnn": 17.6,
    "histDates": [
     "2025-12-02",
@@ -39330,9 +39333,9 @@
     0.901,
     0.883,
     0.871,
-    0.861
+    0.858
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 0,
     "sentiment": -2,
@@ -39350,26 +39353,26 @@
    "sector": "产业园",
    "right": "产权",
    "strategy": "周期型",
-   "close": 0.832,
-   "pct": -1.19,
-   "volume": 31200,
-   "amount": 25958.4,
-   "ret5": -1.65,
-   "ret20": -8.57,
-   "ret60": -29.61,
+   "close": 0.831,
+   "pct": -1.31,
+   "volume": 838600,
+   "amount": 696876.6,
+   "ret5": -1.77,
+   "ret20": -8.68,
+   "ret60": -29.7,
    "macd": {
-    "dif": -0.0385,
+    "dif": -0.0386,
     "dea": -0.044,
-    "hist": 0.011,
+    "hist": 0.0109,
     "cross": null
    },
-   "rsi14": 24.6,
+   "rsi14": 24.4,
    "pctRank": 0.0,
-   "devMA250": -43.21,
-   "amt5": 810806.0,
-   "amt20": 1798343.0,
-   "amtRatio": 1.15,
-   "sinceIPO": -64.7,
+   "devMA250": -43.28,
+   "amt5": 944989.0,
+   "amt20": 1831889.0,
+   "amtRatio": 1.17,
+   "sinceIPO": -64.68,
    "volAnn": 16.0,
    "histDates": [
     "2025-12-02",
@@ -39873,9 +39876,9 @@
     0.849,
     0.836,
     0.842,
-    0.832
+    0.831
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": -2,
     "sentiment": -2,
@@ -39893,26 +39896,26 @@
    "sector": "高速公路",
    "right": "经营权",
    "strategy": "周期型",
-   "close": 5.041,
-   "pct": 0.44,
-   "volume": 63800,
-   "amount": 321615.8,
-   "ret5": -0.57,
-   "ret20": 0.08,
-   "ret60": -7.08,
+   "close": 5.02,
+   "pct": 0.02,
+   "volume": 80900,
+   "amount": 406118.0,
+   "ret5": -0.99,
+   "ret20": -0.34,
+   "ret60": -7.47,
    "macd": {
-    "dif": -0.0262,
-    "dea": -0.0384,
-    "hist": 0.0243,
+    "dif": -0.0279,
+    "dea": -0.0387,
+    "hist": 0.0216,
     "cross": null
    },
-   "rsi14": 46.0,
-   "pctRank": 3.2,
-   "devMA250": -13.19,
-   "amt5": 1126110.0,
-   "amt20": 1130683.0,
-   "amtRatio": 1.01,
-   "sinceIPO": -11.55,
+   "rsi14": 42.8,
+   "pctRank": 1.8,
+   "devMA250": -13.55,
+   "amt5": 1143010.0,
+   "amt20": 1134908.0,
+   "amtRatio": 1.02,
+   "sinceIPO": -12.24,
    "volAnn": 15.8,
    "histDates": [
     "2025-12-02",
@@ -40416,17 +40419,17 @@
     5.082,
     5.022,
     5.019,
-    5.041
+    5.02
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": -2,
-    "sentiment": 0,
+    "sentiment": -1,
     "moneyflow": 0,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": -2,
+    "total": -3,
     "label": "中性"
    }
   },
@@ -40436,27 +40439,27 @@
    "sector": "保租房",
    "right": "产权",
    "strategy": "防御型",
-   "close": 4.235,
-   "pct": -0.14,
-   "volume": 184900,
-   "amount": 783051.5,
-   "ret5": 0.4,
-   "ret20": 3.17,
-   "ret60": 7.08,
+   "close": 4.242,
+   "pct": 0.02,
+   "volume": 458400,
+   "amount": 1944532.8,
+   "ret5": 0.57,
+   "ret20": 3.34,
+   "ret60": 7.26,
    "macd": {
-    "dif": 0.0261,
-    "dea": 0.0269,
-    "hist": -0.0015,
+    "dif": 0.0267,
+    "dea": 0.027,
+    "hist": -0.0006,
     "cross": null
    },
-   "rsi14": 60.5,
-   "pctRank": 84.0,
-   "devMA250": 4.91,
-   "amt5": 6666995.0,
-   "amt20": 7637034.0,
+   "rsi14": 62.3,
+   "pctRank": 85.2,
+   "devMA250": 5.08,
+   "amt5": 6899292.0,
+   "amt20": 7695108.0,
    "amtRatio": 1.4,
-   "sinceIPO": 33.47,
-   "volAnn": 13.7,
+   "sinceIPO": 34.16,
+   "volAnn": 13.8,
    "histDates": [
     "2025-12-02",
     "2025-12-03",
@@ -40959,9 +40962,9 @@
     4.239,
     4.221,
     4.241,
-    4.235
+    4.242
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 2,
     "sentiment": 2,
@@ -40979,27 +40982,27 @@
    "sector": "保租房",
    "right": "产权",
    "strategy": "防御型",
-   "close": 4.084,
-   "pct": -0.58,
-   "volume": 17100,
-   "amount": 69836.4,
-   "ret5": 0.62,
-   "ret20": 1.92,
-   "ret60": 6.24,
+   "close": 4.092,
+   "pct": -0.39,
+   "volume": 109600,
+   "amount": 448483.2,
+   "ret5": 0.81,
+   "ret20": 2.12,
+   "ret60": 6.45,
    "macd": {
-    "dif": 0.0173,
-    "dea": 0.0146,
-    "hist": 0.0053,
+    "dif": 0.0179,
+    "dea": 0.0147,
+    "hist": 0.0064,
     "cross": null
    },
-   "rsi14": 53.8,
-   "pctRank": 54.1,
-   "devMA250": 1.14,
-   "amt5": 4032316.0,
-   "amt20": 7694271.0,
+   "rsi14": 55.5,
+   "pctRank": 55.4,
+   "devMA250": 1.34,
+   "amt5": 4108045.0,
+   "amt20": 7713203.0,
    "amtRatio": 1.23,
-   "sinceIPO": 26.83,
-   "volAnn": 14.4,
+   "sinceIPO": 27.32,
+   "volAnn": 14.5,
    "histDates": [
     "2025-12-01",
     "2025-12-02",
@@ -41502,17 +41505,17 @@
     4.15,
     4.108,
     4.108,
-    4.084
+    4.092
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 2,
-    "sentiment": 0,
+    "sentiment": 2,
     "moneyflow": 1,
     "performance": 0,
     "spread": 0,
     "stockbond": -1,
-    "total": 2,
+    "total": 4,
     "label": "中性"
    }
   },
@@ -41522,27 +41525,27 @@
    "sector": "保租房",
    "right": "产权",
    "strategy": "防御型",
-   "close": 3.307,
-   "pct": -0.99,
-   "volume": 737300,
-   "amount": 2438251.1,
-   "ret5": -0.9,
-   "ret20": 0.58,
-   "ret60": 3.96,
+   "close": 3.295,
+   "pct": -1.35,
+   "volume": 1818100,
+   "amount": 5990639.5,
+   "ret5": -1.26,
+   "ret20": 0.21,
+   "ret60": 3.58,
    "macd": {
-    "dif": 0.009,
-    "dea": 0.013,
-    "hist": -0.008,
+    "dif": 0.0081,
+    "dea": 0.0129,
+    "hist": -0.0095,
     "cross": null
    },
-   "rsi14": 45.3,
-   "pctRank": 21.0,
-   "devMA250": -1.76,
-   "amt5": 4851578.0,
-   "amt20": 2478353.0,
-   "amtRatio": 1.01,
-   "sinceIPO": 16.86,
-   "volAnn": 15.0,
+   "rsi14": 42.3,
+   "pctRank": 17.2,
+   "devMA250": -2.11,
+   "amt5": 5562056.0,
+   "amt20": 2655972.0,
+   "amtRatio": 1.06,
+   "sinceIPO": 16.6,
+   "volAnn": 15.1,
    "histDates": [
     "2025-12-02",
     "2025-12-03",
@@ -42045,17 +42048,17 @@
     3.35,
     3.343,
     3.34,
-    3.307
+    3.295
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": -1,
-    "sentiment": 0,
+    "sentiment": -1,
     "moneyflow": 0,
     "performance": 0,
     "spread": 0,
     "stockbond": -1,
-    "total": -2,
+    "total": -3,
     "label": "中性"
    }
   },
@@ -42065,26 +42068,26 @@
    "sector": "保租房",
    "right": "产权",
    "strategy": "防御型",
-   "close": 2.713,
-   "pct": -0.26,
-   "volume": 203800,
-   "amount": 552909.4,
-   "ret5": 0.22,
-   "ret20": 2.22,
-   "ret60": 3.16,
+   "close": 2.731,
+   "pct": 0.4,
+   "volume": 1338000,
+   "amount": 3654078.0,
+   "ret5": 0.89,
+   "ret20": 2.9,
+   "ret60": 3.84,
    "macd": {
-    "dif": 0.0068,
-    "dea": 0.0043,
-    "hist": 0.005,
+    "dif": 0.0083,
+    "dea": 0.0046,
+    "hist": 0.0073,
     "cross": null
    },
-   "rsi14": 54.5,
-   "pctRank": 25.9,
-   "devMA250": -1.64,
-   "amt5": 4691496.0,
-   "amt20": 6783443.0,
-   "amtRatio": 1.05,
-   "sinceIPO": 3.31,
+   "rsi14": 60.5,
+   "pctRank": 31.8,
+   "devMA250": -0.99,
+   "amt5": 5311730.0,
+   "amt20": 6938502.0,
+   "amtRatio": 1.07,
+   "sinceIPO": 4.12,
    "volAnn": 16.8,
    "histDates": [
     "2025-11-21",
@@ -42588,17 +42591,17 @@
     2.72,
     2.722,
     2.72,
-    2.713
+    2.731
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 2,
-    "sentiment": 0,
+    "sentiment": 2,
     "moneyflow": 0,
     "performance": 0,
     "spread": 0,
     "stockbond": -1,
-    "total": 1,
+    "total": 3,
     "label": "中性"
    }
   },
@@ -42608,27 +42611,27 @@
    "sector": "保租房",
    "right": "产权",
    "strategy": "防御型",
-   "close": 3.703,
-   "pct": -0.27,
-   "volume": 29300,
-   "amount": 108497.9,
-   "ret5": -0.4,
-   "ret20": 3.73,
-   "ret60": 7.74,
+   "close": 3.7,
+   "pct": -0.35,
+   "volume": 710600,
+   "amount": 2629220.0,
+   "ret5": -0.48,
+   "ret20": 3.64,
+   "ret60": 7.65,
    "macd": {
-    "dif": 0.0196,
+    "dif": 0.0194,
     "dea": 0.0205,
-    "hist": -0.0018,
+    "hist": -0.0021,
     "cross": "death"
    },
-   "rsi14": 54.9,
-   "pctRank": 67.3,
-   "devMA250": 4.02,
-   "amt5": 3004136.0,
-   "amt20": 4369319.0,
-   "amtRatio": 0.89,
-   "sinceIPO": 22.53,
-   "volAnn": 15.6,
+   "rsi14": 54.3,
+   "pctRank": 65.6,
+   "devMA250": 3.94,
+   "amt5": 3508280.0,
+   "amt20": 4495356.0,
+   "amtRatio": 0.91,
+   "sinceIPO": 22.11,
+   "volAnn": 15.7,
    "histDates": [
     "2025-12-02",
     "2025-12-03",
@@ -43131,17 +43134,17 @@
     3.727,
     3.7,
     3.713,
-    3.703
+    3.7
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 1,
     "sentiment": 0,
-    "moneyflow": -1,
+    "moneyflow": 0,
     "performance": 0,
     "spread": 0,
     "stockbond": -1,
-    "total": -1,
+    "total": 0,
     "label": "中性"
    }
   },
@@ -43151,26 +43154,26 @@
    "sector": "保租房",
    "right": "产权",
    "strategy": "防御型",
-   "close": 3.459,
-   "pct": 0.26,
-   "volume": 3100,
-   "amount": 10722.9,
-   "ret5": 1.05,
-   "ret20": 1.62,
-   "ret60": 7.49,
+   "close": 3.468,
+   "pct": 0.52,
+   "volume": 95800,
+   "amount": 332234.4,
+   "ret5": 1.31,
+   "ret20": 1.88,
+   "ret60": 7.77,
    "macd": {
-    "dif": 0.0089,
-    "dea": 0.0078,
-    "hist": 0.0024,
+    "dif": 0.0097,
+    "dea": 0.0079,
+    "hist": 0.0035,
     "cross": null
    },
-   "rsi14": 59.0,
-   "pctRank": 34.0,
-   "devMA250": 1.06,
-   "amt5": 1115102.0,
-   "amt20": 2780968.0,
+   "rsi14": 61.2,
+   "pctRank": 35.7,
+   "devMA250": 1.32,
+   "amt5": 1179404.0,
+   "amt20": 2797044.0,
    "amtRatio": 1.04,
-   "sinceIPO": -2.32,
+   "sinceIPO": -2.06,
    "volAnn": 12.9,
    "histDates": [
     "2025-12-02",
@@ -43674,7 +43677,7 @@
     3.45,
     3.453,
     3.45,
-    3.459
+    3.468
    ],
    "listDays": 415,
    "signals": {
@@ -43694,26 +43697,26 @@
    "sector": "保租房",
    "right": "产权",
    "strategy": "防御型",
-   "close": 3.832,
-   "pct": 0.26,
-   "volume": 74000,
-   "amount": 283568.0,
-   "ret5": 0.55,
-   "ret20": 1.7,
-   "ret60": -0.05,
+   "close": 3.848,
+   "pct": 0.68,
+   "volume": 411900,
+   "amount": 1584991.2,
+   "ret5": 0.97,
+   "ret20": 2.12,
+   "ret60": 0.37,
    "macd": {
-    "dif": 0.0033,
-    "dea": 0.0009,
-    "hist": 0.0046,
+    "dif": 0.0045,
+    "dea": 0.0012,
+    "hist": 0.0067,
     "cross": null
    },
-   "rsi14": 51.0,
-   "pctRank": 34.1,
-   "devMA250": 0.16,
-   "amt5": 2389972.0,
-   "amt20": 6371270.0,
-   "amtRatio": 1.09,
-   "sinceIPO": 12.64,
+   "rsi14": 53.9,
+   "pctRank": 39.6,
+   "devMA250": 0.58,
+   "amt5": 2650257.0,
+   "amt20": 6436341.0,
+   "amtRatio": 1.1,
+   "sinceIPO": 14.08,
    "volAnn": 13.0,
    "histDates": [
     "2025-12-02",
@@ -44217,17 +44220,17 @@
     3.87,
     3.845,
     3.822,
-    3.832
+    3.848
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 2,
     "sentiment": 0,
-    "moneyflow": 0,
+    "moneyflow": 1,
     "performance": 0,
     "spread": 0,
     "stockbond": -1,
-    "total": 1,
+    "total": 2,
     "label": "中性"
    }
   },
@@ -44237,26 +44240,26 @@
    "sector": "保租房",
    "right": "产权",
    "strategy": "防御型",
-   "close": 3.705,
-   "pct": -0.19,
-   "volume": 53100,
-   "amount": 196735.5,
-   "ret5": -0.35,
-   "ret20": 1.53,
-   "ret60": 9.07,
+   "close": 3.713,
+   "pct": 0.03,
+   "volume": 67900,
+   "amount": 252112.7,
+   "ret5": -0.13,
+   "ret20": 1.75,
+   "ret60": 9.3,
    "macd": {
-    "dif": 0.0279,
-    "dea": 0.0327,
-    "hist": -0.0096,
+    "dif": 0.0286,
+    "dea": 0.0329,
+    "hist": -0.0085,
     "cross": null
    },
-   "rsi14": 55.4,
-   "pctRank": 52.4,
-   "devMA250": 3.56,
-   "amt5": 626296.0,
-   "amt20": 1725278.0,
-   "amtRatio": 0.88,
-   "sinceIPO": 4.25,
+   "rsi14": 57.1,
+   "pctRank": 53.1,
+   "devMA250": 3.78,
+   "amt5": 637371.0,
+   "amt20": 1728047.0,
+   "amtRatio": 0.89,
+   "sinceIPO": 4.47,
    "volAnn": 16.7,
    "histDates": [
     "2025-12-02",
@@ -44760,7 +44763,7 @@
     3.73,
     3.716,
     3.712,
-    3.705
+    3.713
    ],
    "listDays": 382,
    "signals": {
@@ -44780,27 +44783,27 @@
    "sector": "保租房",
    "right": "产权",
    "strategy": "防御型",
-   "close": 3.026,
-   "pct": 0.67,
-   "volume": 245600,
-   "amount": 743185.6,
-   "ret5": 0.97,
-   "ret20": 2.16,
-   "ret60": 5.11,
+   "close": 3.006,
+   "pct": 0.0,
+   "volume": 685900,
+   "amount": 2061815.4,
+   "ret5": 0.3,
+   "ret20": 1.49,
+   "ret60": 4.41,
    "macd": {
-    "dif": 0.0175,
-    "dea": 0.0237,
-    "hist": -0.0124,
+    "dif": 0.0159,
+    "dea": 0.0234,
+    "hist": -0.015,
     "cross": null
    },
-   "rsi14": 53.9,
-   "pctRank": 94.1,
+   "rsi14": 50.7,
+   "pctRank": 92.8,
    "devMA250": null,
-   "amt5": 1945364.0,
-   "amt20": 1968263.0,
-   "amtRatio": 1.22,
-   "sinceIPO": 8.85,
-   "volAnn": 14.4,
+   "amt5": 2209090.0,
+   "amt20": 2034194.0,
+   "amtRatio": 1.24,
+   "sinceIPO": 8.13,
+   "volAnn": 14.3,
    "histDates": [
     "2026-04-29",
     "2026-04-30",
@@ -45109,7 +45112,7 @@
     3.05,
     3.009,
     3.006,
-    3.026
+    3.006
    ],
    "listDays": 153,
    "signals": {
@@ -45129,26 +45132,26 @@
    "sector": "消费",
    "right": "产权",
    "strategy": "周期型",
-   "close": 9.361,
-   "pct": -0.26,
-   "volume": 273600,
-   "amount": 2561169.6,
-   "ret5": -0.66,
-   "ret20": 0.47,
-   "ret60": 1.63,
+   "close": 9.317,
+   "pct": -0.72,
+   "volume": 1641500,
+   "amount": 15293855.5,
+   "ret5": -1.12,
+   "ret20": 0.0,
+   "ret60": 1.15,
    "macd": {
-    "dif": 0.0071,
-    "dea": 0.0104,
-    "hist": -0.0066,
+    "dif": 0.0035,
+    "dea": 0.0097,
+    "hist": -0.0123,
     "cross": null
    },
-   "rsi14": 48.3,
-   "pctRank": 28.5,
-   "devMA250": -3.63,
-   "amt5": 14314175.0,
-   "amt20": 10547736.0,
-   "amtRatio": 0.68,
-   "sinceIPO": 26.6,
+   "rsi14": 44.2,
+   "pctRank": 25.4,
+   "devMA250": -4.08,
+   "amt5": 16860712.0,
+   "amt20": 11184370.0,
+   "amtRatio": 0.71,
+   "sinceIPO": 26.83,
    "volAnn": 12.6,
    "histDates": [
     "2025-12-02",
@@ -45652,13 +45655,13 @@
     9.38,
     9.401,
     9.385,
-    9.361
+    9.317
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 2,
-    "sentiment": 0,
-    "moneyflow": -2,
+    "sentiment": -1,
+    "moneyflow": -1,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
@@ -45672,26 +45675,26 @@
    "sector": "消费",
    "right": "产权",
    "strategy": "周期型",
-   "close": 3.71,
-   "pct": -0.75,
-   "volume": 133800,
-   "amount": 496398.0,
-   "ret5": -0.05,
-   "ret20": -0.93,
-   "ret60": -0.22,
+   "close": 3.691,
+   "pct": -1.26,
+   "volume": 1115000,
+   "amount": 4115465.0,
+   "ret5": -0.57,
+   "ret20": -1.44,
+   "ret60": -0.73,
    "macd": {
-    "dif": -0.0122,
-    "dea": -0.0237,
-    "hist": 0.023,
+    "dif": -0.0137,
+    "dea": -0.024,
+    "hist": 0.0206,
     "cross": null
    },
-   "rsi14": 47.8,
-   "pctRank": 14.2,
-   "devMA250": -7.04,
-   "amt5": 2292756.0,
-   "amt20": 3503872.0,
-   "amtRatio": 1.15,
-   "sinceIPO": 15.94,
+   "rsi14": 44.7,
+   "pctRank": 13.0,
+   "devMA250": -7.51,
+   "amt5": 3016569.0,
+   "amt20": 3684825.0,
+   "amtRatio": 1.18,
+   "sinceIPO": 15.16,
    "volAnn": 14.8,
    "histDates": [
     "2025-12-02",
@@ -46195,17 +46198,17 @@
     3.73,
     3.735,
     3.738,
-    3.71
+    3.691
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 0,
-    "sentiment": 0,
+    "sentiment": -1,
     "moneyflow": 1,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": 1,
+    "total": 0,
     "label": "中性"
    }
   },
@@ -46215,26 +46218,26 @@
    "sector": "消费",
    "right": "产权",
    "strategy": "周期型",
-   "close": 2.992,
-   "pct": 0.17,
-   "volume": 51600,
-   "amount": 154387.2,
-   "ret5": -3.2,
-   "ret20": 1.22,
-   "ret60": -6.56,
+   "close": 2.998,
+   "pct": 0.37,
+   "volume": 235100,
+   "amount": 704829.8,
+   "ret5": -3.01,
+   "ret20": 1.42,
+   "ret60": -6.37,
    "macd": {
-    "dif": -0.025,
-    "dea": -0.0218,
-    "hist": -0.0064,
+    "dif": -0.0245,
+    "dea": -0.0217,
+    "hist": -0.0056,
     "cross": null
    },
-   "rsi14": 37.7,
-   "pctRank": 7.4,
-   "devMA250": -20.22,
-   "amt5": 2432588.0,
-   "amt20": 4406224.0,
-   "amtRatio": 1.16,
-   "sinceIPO": 10.81,
+   "rsi14": 38.7,
+   "pctRank": 7.2,
+   "devMA250": -20.06,
+   "amt5": 2542676.0,
+   "amt20": 4433746.0,
+   "amtRatio": 1.17,
+   "sinceIPO": 10.95,
    "volAnn": 17.8,
    "histDates": [
     "2025-12-02",
@@ -46738,9 +46741,9 @@
     3.08,
     3.026,
     2.987,
-    2.992
+    2.998
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 1,
     "sentiment": -1,
@@ -46758,27 +46761,27 @@
    "sector": "消费",
    "right": "产权",
    "strategy": "周期型",
-   "close": 4.326,
-   "pct": -0.85,
-   "volume": 201000,
-   "amount": 869526.0,
-   "ret5": -0.87,
-   "ret20": 0.39,
-   "ret60": 1.69,
+   "close": 4.331,
+   "pct": -0.73,
+   "volume": 1636100,
+   "amount": 7085949.1,
+   "ret5": -0.76,
+   "ret20": 0.51,
+   "ret60": 1.81,
    "macd": {
-    "dif": 0.0063,
-    "dea": 0.0067,
-    "hist": -0.0009,
+    "dif": 0.0067,
+    "dea": 0.0068,
+    "hist": -0.0003,
     "cross": "death"
    },
-   "rsi14": 46.3,
-   "pctRank": 22.8,
-   "devMA250": -4.87,
-   "amt5": 6325373.0,
-   "amt20": 7368685.0,
-   "amtRatio": 0.84,
-   "sinceIPO": 27.42,
-   "volAnn": 16.0,
+   "rsi14": 47.3,
+   "pctRank": 23.2,
+   "devMA250": -4.76,
+   "amt5": 7568657.0,
+   "amt20": 7679506.0,
+   "amtRatio": 0.86,
+   "sinceIPO": 27.23,
+   "volAnn": 16.1,
    "histDates": [
     "2025-12-02",
     "2025-12-03",
@@ -47281,9 +47284,9 @@
     4.363,
     4.363,
     4.363,
-    4.326
+    4.331
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 2,
     "sentiment": 0,
@@ -47301,26 +47304,26 @@
    "sector": "消费",
    "right": "产权",
    "strategy": "周期型",
-   "close": 3.657,
-   "pct": 0.16,
-   "volume": 400,
-   "amount": 1462.8,
-   "ret5": -0.05,
-   "ret20": 3.48,
-   "ret60": 1.53,
+   "close": 3.65,
+   "pct": -0.03,
+   "volume": 110400,
+   "amount": 402960.0,
+   "ret5": -0.25,
+   "ret20": 3.28,
+   "ret60": 1.33,
    "macd": {
-    "dif": 0.0101,
-    "dea": 0.0124,
-    "hist": -0.0047,
+    "dif": 0.0095,
+    "dea": 0.0123,
+    "hist": -0.0056,
     "cross": null
    },
-   "rsi14": 53.4,
-   "pctRank": 19.7,
-   "devMA250": -5.87,
-   "amt5": 979215.0,
-   "amt20": 1845516.0,
-   "amtRatio": 0.45,
-   "sinceIPO": -10.98,
+   "rsi14": 51.8,
+   "pctRank": 16.6,
+   "devMA250": -6.05,
+   "amt5": 1059514.0,
+   "amt20": 1865591.0,
+   "amtRatio": 0.46,
+   "sinceIPO": -11.15,
    "volAnn": 14.8,
    "histDates": [
     "2025-12-02",
@@ -47824,7 +47827,7 @@
     3.648,
     3.64,
     3.651,
-    3.657
+    3.65
    ],
    "listDays": 356,
    "signals": {
@@ -47844,26 +47847,26 @@
    "sector": "消费",
    "right": "产权",
    "strategy": "周期型",
-   "close": 4.02,
-   "pct": -0.37,
-   "volume": 337900,
-   "amount": 1358358.0,
-   "ret5": -1.57,
-   "ret20": -2.45,
-   "ret60": -1.18,
+   "close": 4.027,
+   "pct": -0.2,
+   "volume": 1470400,
+   "amount": 5921300.8,
+   "ret5": -1.4,
+   "ret20": -2.28,
+   "ret60": -1.01,
    "macd": {
-    "dif": -0.0203,
-    "dea": -0.0194,
-    "hist": -0.0017,
+    "dif": -0.0198,
+    "dea": -0.0193,
+    "hist": -0.0008,
     "cross": "death"
    },
-   "rsi14": 39.1,
+   "rsi14": 39.9,
    "pctRank": 0.9,
-   "devMA250": -12.83,
-   "amt5": 4394650.0,
-   "amt20": 3465533.0,
-   "amtRatio": 0.82,
-   "sinceIPO": 2.16,
+   "devMA250": -12.68,
+   "amt5": 5307238.0,
+   "amt20": 3693680.0,
+   "amtRatio": 0.86,
+   "sinceIPO": 2.34,
    "volAnn": 16.5,
    "histDates": [
     "2025-12-02",
@@ -48367,7 +48370,7 @@
     4.098,
     4.083,
     4.035,
-    4.02
+    4.027
    ],
    "listDays": 454,
    "signals": {
@@ -48387,27 +48390,27 @@
    "sector": "高速公路",
    "right": "经营权",
    "strategy": "周期型",
-   "close": 5.365,
-   "pct": -0.5,
-   "volume": 9900,
-   "amount": 53113.5,
-   "ret5": -0.28,
-   "ret20": -0.15,
-   "ret60": 0.0,
+   "close": 5.375,
+   "pct": -0.32,
+   "volume": 21400,
+   "amount": 115025.0,
+   "ret5": -0.09,
+   "ret20": 0.04,
+   "ret60": 0.19,
    "macd": {
-    "dif": -0.0068,
-    "dea": -0.0146,
-    "hist": 0.0155,
+    "dif": -0.006,
+    "dea": -0.0144,
+    "hist": 0.0168,
     "cross": null
    },
-   "rsi14": 47.2,
-   "pctRank": 2.4,
-   "devMA250": -7.61,
-   "amt5": 2298795.0,
-   "amt20": 4237667.0,
+   "rsi14": 48.8,
+   "pctRank": 3.6,
+   "devMA250": -7.44,
+   "amt5": 2311177.0,
+   "amt20": 4240763.0,
    "amtRatio": 1.01,
-   "sinceIPO": -10.3,
-   "volAnn": 15.2,
+   "sinceIPO": -10.34,
+   "volAnn": 15.3,
    "histDates": [
     "2025-12-02",
     "2025-12-03",
@@ -48910,9 +48913,9 @@
     5.403,
     5.38,
     5.392,
-    5.365
+    5.375
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 1,
     "sentiment": 0,
@@ -48930,26 +48933,26 @@
    "sector": "高速公路",
    "right": "经营权",
    "strategy": "周期型",
-   "close": 6.576,
-   "pct": 0.23,
-   "volume": 1408100,
-   "amount": 9259665.6,
-   "ret5": -4.86,
-   "ret20": -4.47,
-   "ret60": -3.51,
+   "close": 6.59,
+   "pct": 0.44,
+   "volume": 1847000,
+   "amount": 12171730.0,
+   "ret5": -4.66,
+   "ret20": -4.27,
+   "ret60": -3.3,
    "macd": {
-    "dif": -0.0678,
-    "dea": -0.032,
-    "hist": -0.0715,
+    "dif": -0.0666,
+    "dea": -0.0318,
+    "hist": -0.0697,
     "cross": null
    },
-   "rsi14": 24.0,
+   "rsi14": 26.0,
    "pctRank": 0.2,
-   "devMA250": -14.23,
-   "amt5": 12746337.0,
-   "amt20": 12762081.0,
+   "devMA250": -14.05,
+   "amt5": 13328750.0,
+   "amt20": 12907685.0,
    "amtRatio": 1.06,
-   "sinceIPO": -29.44,
+   "sinceIPO": -28.8,
    "volAnn": 10.5,
    "histDates": [
     "2025-12-02",
@@ -49453,9 +49456,9 @@
     6.657,
     6.607,
     6.561,
-    6.576
+    6.59
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 2,
     "sentiment": -2,
@@ -49473,26 +49476,26 @@
    "sector": "高速公路",
    "right": "经营权",
    "strategy": "周期型",
-   "close": 4.762,
-   "pct": -0.23,
-   "volume": 92400,
-   "amount": 440008.8,
-   "ret5": 0.34,
-   "ret20": -0.48,
-   "ret60": 0.89,
+   "close": 4.767,
+   "pct": -0.13,
+   "volume": 208500,
+   "amount": 993919.5,
+   "ret5": 0.44,
+   "ret20": -0.38,
+   "ret60": 1.0,
    "macd": {
-    "dif": -0.0017,
-    "dea": -0.0032,
-    "hist": 0.0031,
+    "dif": -0.0013,
+    "dea": -0.0031,
+    "hist": 0.0037,
     "cross": null
    },
-   "rsi14": 49.4,
-   "pctRank": 9.6,
-   "devMA250": -10.16,
-   "amt5": 1427007.0,
-   "amt20": 2575197.0,
-   "amtRatio": 0.82,
-   "sinceIPO": -33.35,
+   "rsi14": 50.9,
+   "pctRank": 10.6,
+   "devMA250": -10.07,
+   "amt5": 1537790.0,
+   "amt20": 2602892.0,
+   "amtRatio": 0.83,
+   "sinceIPO": -33.27,
    "volAnn": 16.6,
    "histDates": [
     "2025-12-02",
@@ -49996,9 +49999,9 @@
     4.764,
     4.766,
     4.773,
-    4.762
+    4.767
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": -1,
     "sentiment": 0,
@@ -50016,26 +50019,26 @@
    "sector": "高速公路",
    "right": "经营权",
    "strategy": "周期型",
-   "close": 5.544,
-   "pct": -0.2,
-   "volume": 22300,
-   "amount": 123631.2,
-   "ret5": 0.07,
-   "ret20": -0.91,
-   "ret60": -4.0,
+   "close": 5.556,
+   "pct": 0.02,
+   "volume": 543300,
+   "amount": 3018574.8,
+   "ret5": 0.29,
+   "ret20": -0.7,
+   "ret60": -3.79,
    "macd": {
-    "dif": -0.0376,
-    "dea": -0.0395,
-    "hist": 0.0037,
+    "dif": -0.0367,
+    "dea": -0.0393,
+    "hist": 0.0052,
     "cross": null
    },
-   "rsi14": 39.4,
-   "pctRank": 49.1,
-   "devMA250": -2.17,
-   "amt5": 5038915.0,
-   "amt20": 7496976.0,
-   "amtRatio": 1.11,
-   "sinceIPO": 11.01,
+   "rsi14": 41.1,
+   "pctRank": 51.4,
+   "devMA250": -1.96,
+   "amt5": 5617904.0,
+   "amt20": 7641724.0,
+   "amtRatio": 1.12,
+   "sinceIPO": 11.34,
    "volAnn": 11.1,
    "histDates": [
     "2025-12-02",
@@ -50539,9 +50542,9 @@
     5.565,
     5.55,
     5.555,
-    5.544
+    5.556
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 2,
     "sentiment": -1,
@@ -50559,26 +50562,26 @@
    "sector": "高速公路",
    "right": "经营权",
    "strategy": "周期型",
-   "close": 6.393,
-   "pct": -0.88,
-   "volume": 174000,
-   "amount": 1112382.0,
-   "ret5": -3.14,
-   "ret20": -4.77,
-   "ret60": -13.86,
+   "close": 6.389,
+   "pct": -0.95,
+   "volume": 580700,
+   "amount": 3710092.3,
+   "ret5": -3.2,
+   "ret20": -4.83,
+   "ret60": -13.92,
    "macd": {
-    "dif": -0.118,
-    "dea": -0.1149,
-    "hist": -0.0063,
+    "dif": -0.1183,
+    "dea": -0.115,
+    "hist": -0.0068,
     "cross": "death"
    },
-   "rsi14": 14.3,
+   "rsi14": 14.2,
    "pctRank": 0.0,
-   "devMA250": -16.73,
-   "amt5": 3613582.0,
-   "amt20": 3237370.0,
-   "amtRatio": 0.71,
-   "sinceIPO": -23.37,
+   "devMA250": -16.78,
+   "amt5": 4133125.0,
+   "amt20": 3367256.0,
+   "amtRatio": 0.73,
+   "sinceIPO": -23.68,
    "volAnn": 12.8,
    "histDates": [
     "2025-12-02",
@@ -51082,9 +51085,9 @@
     6.531,
     6.488,
     6.45,
-    6.393
+    6.389
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 0,
     "sentiment": -2,
@@ -51102,26 +51105,26 @@
    "sector": "高速公路",
    "right": "经营权",
    "strategy": "周期型",
-   "close": 4.089,
-   "pct": -1.94,
-   "volume": 662200,
-   "amount": 2707735.8,
-   "ret5": -6.43,
-   "ret20": -9.17,
-   "ret60": -12.48,
+   "close": 4.134,
+   "pct": -0.86,
+   "volume": 2317500,
+   "amount": 9580545.0,
+   "ret5": -5.4,
+   "ret20": -8.17,
+   "ret60": -11.52,
    "macd": {
-    "dif": -0.0786,
-    "dea": -0.057,
-    "hist": -0.0432,
+    "dif": -0.0751,
+    "dea": -0.0563,
+    "hist": -0.0375,
     "cross": null
    },
-   "rsi14": 10.7,
+   "rsi14": 12.1,
    "pctRank": 0.0,
-   "devMA250": -18.57,
-   "amt5": 4416340.0,
-   "amt20": 2943822.0,
-   "amtRatio": 1.11,
-   "sinceIPO": -35.2,
+   "devMA250": -17.68,
+   "amt5": 5790902.0,
+   "amt20": 3287463.0,
+   "amtRatio": 1.19,
+   "sinceIPO": -34.56,
    "volAnn": 9.3,
    "histDates": [
     "2025-12-02",
@@ -51625,17 +51628,17 @@
     4.344,
     4.28,
     4.17,
-    4.089
+    4.134
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
-    "liquidity": -1,
+    "liquidity": 0,
     "sentiment": -2,
     "moneyflow": 1,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": -2,
+    "total": -1,
     "label": "中性"
    }
   },
@@ -51645,26 +51648,26 @@
    "sector": "高速公路",
    "right": "经营权",
    "strategy": "周期型",
-   "close": 7.009,
-   "pct": -0.3,
-   "volume": 23599,
-   "amount": 165412.4,
-   "ret5": -2.2,
-   "ret20": -2.04,
-   "ret60": -2.1,
+   "close": 7.03,
+   "pct": 0.0,
+   "volume": 97500,
+   "amount": 685425.0,
+   "ret5": -1.91,
+   "ret20": -1.75,
+   "ret60": -1.8,
    "macd": {
-    "dif": -0.024,
-    "dea": -0.0124,
-    "hist": -0.0232,
+    "dif": -0.0223,
+    "dea": -0.0121,
+    "hist": -0.0205,
     "cross": null
    },
-   "rsi14": 37.8,
-   "pctRank": 22.4,
-   "devMA250": -2.0,
-   "amt5": 4396957.0,
-   "amt20": 3601713.0,
-   "amtRatio": 1.07,
-   "sinceIPO": 0.42,
+   "rsi14": 39.1,
+   "pctRank": 23.8,
+   "devMA250": -1.71,
+   "amt5": 4500959.0,
+   "amt20": 3627714.0,
+   "amtRatio": 1.08,
+   "sinceIPO": 0.72,
    "volAnn": 15.9,
    "histDates": [
     "2025-12-02",
@@ -52168,7 +52171,7 @@
     7.201,
     7.185,
     7.03,
-    7.009
+    7.03
    ],
    "listDays": 500,
    "signals": {
@@ -52188,26 +52191,26 @@
    "sector": "高速公路",
    "right": "经营权",
    "strategy": "周期型",
-   "close": 8.334,
-   "pct": 0.31,
-   "volume": 158000,
-   "amount": 1316772.0,
-   "ret5": 5.32,
-   "ret20": 5.8,
-   "ret60": 4.67,
+   "close": 8.305,
+   "pct": -0.04,
+   "volume": 2201400,
+   "amount": 18282627.0,
+   "ret5": 4.95,
+   "ret20": 5.43,
+   "ret60": 4.31,
    "macd": {
-    "dif": 0.0922,
-    "dea": 0.0405,
-    "hist": 0.1034,
+    "dif": 0.0899,
+    "dea": 0.0401,
+    "hist": 0.0997,
     "cross": null
    },
-   "rsi14": 88.0,
-   "pctRank": 79.6,
-   "devMA250": 9.42,
-   "amt5": 4129424.0,
-   "amt20": 2976639.0,
-   "amtRatio": 0.41,
-   "sinceIPO": 9.89,
+   "rsi14": 86.8,
+   "pctRank": 76.8,
+   "devMA250": 9.04,
+   "amt5": 7522595.0,
+   "amt20": 3824932.0,
+   "amtRatio": 0.51,
+   "sinceIPO": 10.07,
    "volAnn": 13.9,
    "histDates": [
     "2025-12-02",
@@ -52711,17 +52714,17 @@
     8.135,
     8.215,
     8.308,
-    8.334
+    8.305
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
-    "liquidity": -1,
+    "liquidity": 0,
     "sentiment": 1,
     "moneyflow": -2,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": -2,
+    "total": -1,
     "label": "中性"
    }
   },
@@ -52731,26 +52734,26 @@
    "sector": "高速公路",
    "right": "经营权",
    "strategy": "周期型",
-   "close": 5.791,
-   "pct": -0.31,
-   "volume": 400,
-   "amount": 2316.4,
-   "ret5": 1.06,
-   "ret20": -1.36,
-   "ret60": -1.68,
+   "close": 5.819,
+   "pct": 0.17,
+   "volume": 528200,
+   "amount": 3073595.8,
+   "ret5": 1.55,
+   "ret20": -0.89,
+   "ret60": -1.21,
    "macd": {
-    "dif": -0.032,
-    "dea": -0.0425,
-    "hist": 0.0211,
+    "dif": -0.0297,
+    "dea": -0.0421,
+    "hist": 0.0246,
     "cross": null
    },
-   "rsi14": 47.0,
-   "pctRank": 10.2,
-   "devMA250": -5.63,
-   "amt5": 2734813.0,
-   "amt20": 4322782.0,
-   "amtRatio": 0.81,
-   "sinceIPO": -16.12,
+   "rsi14": 50.9,
+   "pctRank": 11.8,
+   "devMA250": -5.17,
+   "amt5": 3349069.0,
+   "amt20": 4476346.0,
+   "amtRatio": 0.83,
+   "sinceIPO": -15.64,
    "volAnn": 13.4,
    "histDates": [
     "2025-12-02",
@@ -53254,9 +53257,9 @@
     5.768,
     5.768,
     5.809,
-    5.791
+    5.819
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 1,
     "sentiment": 0,
@@ -53274,26 +53277,26 @@
    "sector": "消费",
    "right": "产权",
    "strategy": "周期型",
-   "close": 3.68,
-   "pct": 0.27,
-   "volume": 600,
-   "amount": 2208.0,
-   "ret5": 0.08,
-   "ret20": -1.21,
-   "ret60": 1.13,
+   "close": 3.653,
+   "pct": -0.46,
+   "volume": 3500,
+   "amount": 12785.5,
+   "ret5": -0.65,
+   "ret20": -1.93,
+   "ret60": 0.38,
    "macd": {
-    "dif": -0.0048,
-    "dea": 0.0052,
-    "hist": -0.0199,
+    "dif": -0.0069,
+    "dea": 0.0048,
+    "hist": -0.0234,
     "cross": null
    },
-   "rsi14": 46.5,
-   "pctRank": 44.9,
-   "devMA250": -3.04,
-   "amt5": 1975974.0,
-   "amt20": 2069090.0,
+   "rsi14": 41.3,
+   "pctRank": 39.2,
+   "devMA250": -3.75,
+   "amt5": 1978090.0,
+   "amt20": 2069619.0,
    "amtRatio": 0.71,
-   "sinceIPO": 41.98,
+   "sinceIPO": 40.02,
    "volAnn": 18.1,
    "histDates": [
     "2025-12-02",
@@ -53797,17 +53800,17 @@
     3.678,
     3.66,
     3.67,
-    3.68
+    3.653
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": -2,
-    "sentiment": 0,
+    "sentiment": -1,
     "moneyflow": -1,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": -3,
+    "total": -4,
     "label": "中性"
    }
   },
@@ -53817,26 +53820,26 @@
    "sector": "能源",
    "right": "经营权",
    "strategy": "防御型",
-   "close": 8.199,
-   "pct": -0.07,
-   "volume": 5900,
-   "amount": 48374.1,
-   "ret5": -2.0,
-   "ret20": -6.31,
-   "ret60": -8.8,
+   "close": 8.183,
+   "pct": -0.27,
+   "volume": 28000,
+   "amount": 229124.0,
+   "ret5": -2.19,
+   "ret20": -6.49,
+   "ret60": -8.98,
    "macd": {
-    "dif": -0.1549,
-    "dea": -0.1429,
-    "hist": -0.0239,
+    "dif": -0.1562,
+    "dea": -0.1432,
+    "hist": -0.026,
     "cross": null
    },
-   "rsi14": 19.4,
+   "rsi14": 18.8,
    "pctRank": 0.0,
-   "devMA250": -13.85,
-   "amt5": 3434631.0,
-   "amt20": 5818133.0,
+   "devMA250": -14.02,
+   "amt5": 3470781.0,
+   "amt20": 5827170.0,
    "amtRatio": 1.02,
-   "sinceIPO": -17.78,
+   "sinceIPO": -18.13,
    "volAnn": 13.0,
    "histDates": [
     "2025-12-01",
@@ -54340,9 +54343,9 @@
     8.26,
     8.203,
     8.205,
-    8.199
+    8.183
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 2,
     "sentiment": -2,
@@ -54360,26 +54363,26 @@
    "sector": "能源",
    "right": "经营权",
    "strategy": "防御型",
-   "close": 6.597,
-   "pct": -0.2,
-   "volume": 100,
-   "amount": 659.7,
-   "ret5": 0.21,
-   "ret20": 2.65,
-   "ret60": 0.92,
+   "close": 6.624,
+   "pct": 0.21,
+   "volume": 292900,
+   "amount": 1940169.6,
+   "ret5": 0.62,
+   "ret20": 3.07,
+   "ret60": 1.33,
    "macd": {
-    "dif": 0.0289,
-    "dea": 0.0158,
-    "hist": 0.0263,
+    "dif": 0.0311,
+    "dea": 0.0162,
+    "hist": 0.0298,
     "cross": null
    },
-   "rsi14": 58.3,
-   "pctRank": 78.5,
+   "rsi14": 61.3,
+   "pctRank": 91.4,
    "devMA250": null,
-   "amt5": 1569604.0,
-   "amt20": 2420020.0,
-   "amtRatio": 1.44,
-   "sinceIPO": 5.84,
+   "amt5": 1957506.0,
+   "amt20": 2516996.0,
+   "amtRatio": 1.47,
+   "sinceIPO": 6.27,
    "volAnn": 10.1,
    "histDates": [
     "2026-07-28",
@@ -54569,7 +54572,7 @@
     6.546,
     6.591,
     6.61,
-    6.597
+    6.624
    ],
    "listDays": 93,
    "signals": {
@@ -54589,26 +54592,26 @@
    "sector": "能源",
    "right": "经营权",
    "strategy": "防御型",
-   "close": 4.82,
-   "pct": -0.12,
-   "volume": 12700,
-   "amount": 61214.0,
-   "ret5": -0.68,
-   "ret20": -1.29,
-   "ret60": 6.68,
+   "close": 4.813,
+   "pct": -0.27,
+   "volume": 59299,
+   "amount": 285410.9,
+   "ret5": -0.82,
+   "ret20": -1.43,
+   "ret60": 6.53,
    "macd": {
-    "dif": -0.0027,
-    "dea": -0.0008,
-    "hist": -0.0039,
+    "dif": -0.0032,
+    "dea": -0.0009,
+    "hist": -0.0047,
     "cross": null
    },
-   "rsi14": 48.7,
-   "pctRank": 8.6,
-   "devMA250": -19.84,
-   "amt5": 560840.0,
-   "amt20": 1098111.0,
+   "rsi14": 47.8,
+   "pctRank": 7.6,
+   "devMA250": -19.96,
+   "amt5": 605679.0,
+   "amt20": 1109321.0,
    "amtRatio": 0.69,
-   "sinceIPO": -24.15,
+   "sinceIPO": -24.26,
    "volAnn": 20.4,
    "histDates": [
     "2025-12-02",
@@ -55112,7 +55115,7 @@
     4.82,
     4.815,
     4.826,
-    4.82
+    4.813
    ],
    "listDays": 486,
    "signals": {
@@ -55132,26 +55135,26 @@
    "sector": "能源",
    "right": "经营权",
    "strategy": "防御型",
-   "close": 3.675,
-   "pct": 0.08,
-   "volume": 400,
-   "amount": 1470.0,
-   "ret5": 0.96,
-   "ret20": 2.23,
-   "ret60": -2.55,
+   "close": 3.679,
+   "pct": 0.19,
+   "volume": 13400,
+   "amount": 49298.6,
+   "ret5": 1.07,
+   "ret20": 2.34,
+   "ret60": -2.44,
    "macd": {
-    "dif": 0.0011,
-    "dea": -0.0111,
-    "hist": 0.0243,
+    "dif": 0.0014,
+    "dea": -0.011,
+    "hist": 0.0248,
     "cross": null
    },
-   "rsi14": 59.0,
+   "rsi14": 59.7,
    "pctRank": 10.8,
-   "devMA250": -6.5,
-   "amt5": 1534819.0,
-   "amt20": 2593915.0,
+   "devMA250": -6.4,
+   "amt5": 1544385.0,
+   "amt20": 2596306.0,
    "amtRatio": 0.89,
-   "sinceIPO": 4.31,
+   "sinceIPO": 3.52,
    "volAnn": 15.1,
    "histDates": [
     "2025-12-02",
@@ -55655,9 +55658,9 @@
     3.64,
     3.639,
     3.672,
-    3.675
+    3.679
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": -1,
     "sentiment": 2,
@@ -55675,26 +55678,26 @@
    "sector": "能源",
    "right": "经营权",
    "strategy": "防御型",
-   "close": 5.15,
-   "pct": -0.17,
-   "volume": 91700,
-   "amount": 472255.0,
-   "ret5": -0.96,
-   "ret20": 0.19,
-   "ret60": -3.9,
+   "close": 5.13,
+   "pct": -0.56,
+   "volume": 868100,
+   "amount": 4453353.0,
+   "ret5": -1.35,
+   "ret20": -0.19,
+   "ret60": -4.27,
    "macd": {
-    "dif": -0.0077,
-    "dea": -0.0229,
-    "hist": 0.0303,
+    "dif": -0.0093,
+    "dea": -0.0232,
+    "hist": 0.0278,
     "cross": null
    },
-   "rsi14": 48.9,
-   "pctRank": 3.4,
-   "devMA250": -13.99,
-   "amt5": 5389198.0,
-   "amt20": 4399019.0,
-   "amtRatio": 1.37,
-   "sinceIPO": -32.17,
+   "rsi14": 46.5,
+   "pctRank": 2.8,
+   "devMA250": -14.32,
+   "amt5": 6185418.0,
+   "amt20": 4598074.0,
+   "amtRatio": 1.4,
+   "sinceIPO": -32.62,
    "volAnn": 15.9,
    "histDates": [
     "2025-12-02",
@@ -56198,9 +56201,9 @@
     5.16,
     5.174,
     5.159,
-    5.15
+    5.13
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 1,
     "sentiment": 0,
@@ -56218,26 +56221,26 @@
    "sector": "能源",
    "right": "经营权",
    "strategy": "防御型",
-   "close": 3.793,
-   "pct": 0.08,
-   "volume": 720900,
-   "amount": 2734373.7,
-   "ret5": 2.1,
-   "ret20": 0.13,
-   "ret60": -6.58,
+   "close": 3.813,
+   "pct": 0.61,
+   "volume": 1333800,
+   "amount": 5085779.4,
+   "ret5": 2.64,
+   "ret20": 0.66,
+   "ret60": -6.08,
    "macd": {
-    "dif": -0.0231,
-    "dea": -0.0559,
-    "hist": 0.0657,
+    "dif": -0.0215,
+    "dea": -0.0556,
+    "hist": 0.0682,
     "cross": null
    },
-   "rsi14": 54.2,
-   "pctRank": 4.0,
-   "devMA250": -17.48,
-   "amt5": 4650223.0,
-   "amt20": 5026473.0,
-   "amtRatio": 0.99,
-   "sinceIPO": -21.89,
+   "rsi14": 56.5,
+   "pctRank": 4.2,
+   "devMA250": -17.04,
+   "amt5": 5120504.0,
+   "amt20": 5144043.0,
+   "amtRatio": 1.01,
+   "sinceIPO": -21.72,
    "volAnn": 16.4,
    "histDates": [
     "2025-12-02",
@@ -56741,17 +56744,17 @@
     3.771,
     3.78,
     3.79,
-    3.793
+    3.813
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 1,
-    "sentiment": 0,
+    "sentiment": 2,
     "moneyflow": 0,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": 1,
+    "total": 3,
     "label": "中性"
    }
   },
@@ -56761,26 +56764,26 @@
    "sector": "能源",
    "right": "经营权",
    "strategy": "防御型",
-   "close": 5.262,
-   "pct": -0.3,
-   "volume": 14300,
-   "amount": 75246.6,
-   "ret5": -0.11,
-   "ret20": -2.66,
-   "ret60": -4.98,
+   "close": 5.25,
+   "pct": -0.53,
+   "volume": 277800,
+   "amount": 1458450.0,
+   "ret5": -0.34,
+   "ret20": -2.89,
+   "ret60": -5.2,
    "macd": {
-    "dif": -0.0424,
-    "dea": -0.0321,
-    "hist": -0.0205,
+    "dif": -0.0433,
+    "dea": -0.0323,
+    "hist": -0.022,
     "cross": null
    },
-   "rsi14": 37.4,
-   "pctRank": 1.0,
-   "devMA250": -4.78,
-   "amt5": 2750222.0,
-   "amt20": 3762740.0,
-   "amtRatio": 0.81,
-   "sinceIPO": -12.81,
+   "rsi14": 36.3,
+   "pctRank": 0.8,
+   "devMA250": -4.99,
+   "amt5": 3026862.0,
+   "amt20": 3831900.0,
+   "amtRatio": 0.82,
+   "sinceIPO": -12.95,
    "volAnn": 10.8,
    "histDates": [
     "2025-12-02",
@@ -57284,9 +57287,9 @@
     5.239,
     5.244,
     5.278,
-    5.262
+    5.25
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 0,
     "sentiment": -1,
@@ -57304,26 +57307,26 @@
    "sector": "数据中心",
    "right": "产权",
    "strategy": "扩张型",
-   "close": 5.467,
-   "pct": -0.69,
-   "volume": 135700,
-   "amount": 741871.9,
-   "ret5": -1.71,
-   "ret20": -1.88,
-   "ret60": 1.6,
+   "close": 5.463,
+   "pct": -0.76,
+   "volume": 2193500,
+   "amount": 11983090.5,
+   "ret5": -1.78,
+   "ret20": -1.96,
+   "ret60": 1.52,
    "macd": {
-    "dif": -0.0319,
+    "dif": -0.0322,
     "dea": -0.0295,
-    "hist": -0.0048,
+    "hist": -0.0053,
     "cross": "death"
    },
-   "rsi14": 38.3,
-   "pctRank": 8.3,
-   "devMA250": -13.08,
-   "amt5": 15575999.0,
-   "amt20": 16721441.0,
-   "amtRatio": 1.12,
-   "sinceIPO": -6.55,
+   "rsi14": 38.0,
+   "pctRank": 8.0,
+   "devMA250": -13.14,
+   "amt5": 17824243.0,
+   "amt20": 17283502.0,
+   "amtRatio": 1.15,
+   "sinceIPO": -6.62,
    "volAnn": 14.9,
    "histDates": [
     "2025-12-02",
@@ -57827,7 +57830,7 @@
     5.525,
     5.548,
     5.505,
-    5.467
+    5.463
    ],
    "listDays": 326,
    "signals": {
@@ -57847,26 +57850,26 @@
    "sector": "仓储物流",
    "right": "产权",
    "strategy": "周期型",
-   "close": 3.206,
-   "pct": 1.01,
-   "volume": 361900,
-   "amount": 1160251.4,
-   "ret5": 0.82,
-   "ret20": 1.62,
-   "ret60": -3.9,
+   "close": 3.179,
+   "pct": 0.16,
+   "volume": 2651200,
+   "amount": 8428164.8,
+   "ret5": -0.03,
+   "ret20": 0.76,
+   "ret60": -4.71,
    "macd": {
-    "dif": -0.0111,
-    "dea": -0.0245,
-    "hist": 0.0268,
+    "dif": -0.0132,
+    "dea": -0.0249,
+    "hist": 0.0234,
     "cross": null
    },
-   "rsi14": 51.7,
-   "pctRank": 5.0,
-   "devMA250": -11.68,
-   "amt5": 5822255.0,
-   "amt20": 8542934.0,
-   "amtRatio": 1.06,
-   "sinceIPO": -14.16,
+   "rsi14": 47.9,
+   "pctRank": 3.7,
+   "devMA250": -12.43,
+   "amt5": 7275838.0,
+   "amt20": 8906330.0,
+   "amtRatio": 1.09,
+   "sinceIPO": -14.89,
    "volAnn": 14.1,
    "histDates": [
     "2025-12-02",
@@ -58370,7 +58373,7 @@
     3.23,
     3.195,
     3.174,
-    3.206
+    3.179
    ],
    "listDays": 401,
    "signals": {
@@ -58390,26 +58393,26 @@
    "sector": "仓储物流",
    "right": "产权",
    "strategy": "周期型",
-   "close": 3.752,
-   "pct": 0.0,
-   "volume": 652200,
-   "amount": 2447054.4,
-   "ret5": -6.5,
-   "ret20": -16.99,
-   "ret60": -17.17,
+   "close": 3.755,
+   "pct": 0.08,
+   "volume": 870300,
+   "amount": 3267976.5,
+   "ret5": -6.43,
+   "ret20": -16.92,
+   "ret60": -17.11,
    "macd": {
-    "dif": -0.1867,
-    "dea": -0.1565,
-    "hist": -0.0604,
+    "dif": -0.1865,
+    "dea": -0.1564,
+    "hist": -0.06,
     "cross": null
    },
-   "rsi14": 7.8,
-   "pctRank": 0.0,
+   "rsi14": 8.4,
+   "pctRank": 0.4,
    "devMA250": null,
-   "amt5": 5891050.0,
-   "amt20": 4477583.0,
+   "amt5": 6055234.0,
+   "amt20": 4518629.0,
    "amtRatio": 1.09,
-   "sinceIPO": -31.77,
+   "sinceIPO": -31.71,
    "volAnn": 15.7,
    "histDates": [
     "2025-12-19",
@@ -58887,7 +58890,7 @@
     3.916,
     3.81,
     3.752,
-    3.752
+    3.755
    ],
    "listDays": 237,
    "signals": {
@@ -58907,26 +58910,26 @@
    "sector": "高速公路",
    "right": "经营权",
    "strategy": "周期型",
-   "close": 5.484,
-   "pct": -0.74,
-   "volume": 252000,
-   "amount": 1381968.0,
-   "ret5": -4.08,
-   "ret20": -6.45,
-   "ret60": -8.63,
+   "close": 5.48,
+   "pct": -0.81,
+   "volume": 707200,
+   "amount": 3875456.0,
+   "ret5": -4.15,
+   "ret20": -6.52,
+   "ret60": -8.7,
    "macd": {
-    "dif": -0.1044,
-    "dea": -0.0652,
-    "hist": -0.0783,
+    "dif": -0.1047,
+    "dea": -0.0653,
+    "hist": -0.0788,
     "cross": null
    },
-   "rsi14": 21.8,
+   "rsi14": 21.7,
    "pctRank": 0.0,
-   "devMA250": -11.98,
-   "amt5": 3428879.0,
-   "amt20": 3733411.0,
-   "amtRatio": 0.88,
-   "sinceIPO": -15.12,
+   "devMA250": -12.04,
+   "amt5": 3927577.0,
+   "amt20": 3858086.0,
+   "amtRatio": 0.9,
+   "sinceIPO": -14.97,
    "volAnn": 12.2,
    "histDates": [
     "2025-12-02",
@@ -59430,17 +59433,17 @@
     5.641,
     5.599,
     5.525,
-    5.484
+    5.48
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 0,
     "sentiment": -2,
-    "moneyflow": -1,
+    "moneyflow": 0,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": -3,
+    "total": -2,
     "label": "中性"
    }
   },
@@ -59450,26 +59453,26 @@
    "sector": "产业园",
    "right": "产权",
    "strategy": "周期型",
-   "close": 2.191,
-   "pct": 0.41,
-   "volume": 90000,
-   "amount": 197190.0,
-   "ret5": 1.76,
-   "ret20": -1.66,
-   "ret60": -7.75,
+   "close": 2.225,
+   "pct": 1.97,
+   "volume": 838400,
+   "amount": 1865440.0,
+   "ret5": 3.34,
+   "ret20": -0.13,
+   "ret60": -6.32,
    "macd": {
-    "dif": -0.0469,
-    "dea": -0.051,
-    "hist": 0.0082,
+    "dif": -0.0442,
+    "dea": -0.0505,
+    "hist": 0.0125,
     "cross": null
    },
-   "rsi14": 44.1,
-   "pctRank": 7.4,
-   "devMA250": -14.7,
-   "amt5": 776819.0,
-   "amt20": 2071540.0,
-   "amtRatio": 1.09,
-   "sinceIPO": -14.11,
+   "rsi14": 48.6,
+   "pctRank": 9.7,
+   "devMA250": -13.38,
+   "amt5": 1110469.0,
+   "amt20": 2154952.0,
+   "amtRatio": 1.12,
+   "sinceIPO": -12.78,
    "volAnn": 22.6,
    "histDates": [
     "2025-12-02",
@@ -59973,17 +59976,17 @@
     2.158,
     2.144,
     2.182,
-    2.191
+    2.225
    ],
    "listDays": 486,
    "signals": {
     "liquidity": -2,
-    "sentiment": -1,
-    "moneyflow": 0,
+    "sentiment": 0,
+    "moneyflow": 1,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": -3,
+    "total": -1,
     "label": "中性"
    }
   },
@@ -59993,26 +59996,26 @@
    "sector": "高速公路",
    "right": "经营权",
    "strategy": "周期型",
-   "close": 7.182,
-   "pct": -0.24,
-   "volume": 15300,
-   "amount": 109884.6,
-   "ret5": -0.25,
-   "ret20": 0.1,
-   "ret60": -7.16,
+   "close": 7.2,
+   "pct": 0.01,
+   "volume": 226300,
+   "amount": 1629360.0,
+   "ret5": 0.0,
+   "ret20": 0.35,
+   "ret60": -6.93,
    "macd": {
-    "dif": -0.0217,
-    "dea": -0.0304,
-    "hist": 0.0175,
+    "dif": -0.0202,
+    "dea": -0.0301,
+    "hist": 0.0198,
     "cross": null
    },
-   "rsi14": 42.6,
-   "pctRank": 1.9,
-   "devMA250": -11.44,
-   "amt5": 2354559.0,
-   "amt20": 2764137.0,
-   "amtRatio": 0.85,
-   "sinceIPO": -16.54,
+   "rsi14": 45.5,
+   "pctRank": 3.8,
+   "devMA250": -11.22,
+   "amt5": 2658454.0,
+   "amt20": 2840111.0,
+   "amtRatio": 0.86,
+   "sinceIPO": -16.33,
    "volAnn": 13.4,
    "histDates": [
     "2025-12-02",
@@ -60516,17 +60519,17 @@
     7.215,
     7.196,
     7.199,
-    7.182
+    7.2
    ],
    "listDays": 475,
    "signals": {
     "liquidity": -1,
-    "sentiment": -1,
+    "sentiment": 0,
     "moneyflow": -1,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": -3,
+    "total": -2,
     "label": "中性"
    }
   },
@@ -60536,26 +60539,26 @@
    "sector": "产业园",
    "right": "产权",
    "strategy": "周期型",
-   "close": 2.196,
-   "pct": -0.23,
-   "volume": 6900,
-   "amount": 15152.4,
-   "ret5": -3.51,
-   "ret20": -6.27,
-   "ret60": -18.42,
+   "close": 2.184,
+   "pct": -0.77,
+   "volume": 239600,
+   "amount": 523286.4,
+   "ret5": -4.04,
+   "ret20": -6.79,
+   "ret60": -18.87,
    "macd": {
-    "dif": -0.0641,
-    "dea": -0.0608,
-    "hist": -0.0065,
+    "dif": -0.0651,
+    "dea": -0.061,
+    "hist": -0.008,
     "cross": null
    },
-   "rsi14": 32.7,
-   "pctRank": 0.6,
-   "devMA250": -30.74,
-   "amt5": 901104.0,
-   "amt20": 1798720.0,
-   "amtRatio": 0.85,
-   "sinceIPO": -37.9,
+   "rsi14": 31.7,
+   "pctRank": 0.0,
+   "devMA250": -31.12,
+   "amt5": 1002731.0,
+   "amt20": 1824127.0,
+   "amtRatio": 0.86,
+   "sinceIPO": -38.24,
    "volAnn": 20.9,
    "histDates": [
     "2025-12-02",
@@ -61059,7 +61062,7 @@
     2.229,
     2.189,
     2.201,
-    2.196
+    2.184
    ],
    "listDays": 357,
    "signals": {
@@ -61079,26 +61082,26 @@
    "sector": "产业园",
    "right": "产权",
    "strategy": "周期型",
-   "close": 2.228,
-   "pct": -0.27,
-   "volume": 6000,
-   "amount": 13368.0,
-   "ret5": 1.41,
-   "ret20": 2.77,
-   "ret60": -11.52,
+   "close": 2.236,
+   "pct": 0.09,
+   "volume": 65100,
+   "amount": 145563.6,
+   "ret5": 1.78,
+   "ret20": 3.14,
+   "ret60": -11.2,
    "macd": {
-    "dif": -0.0318,
-    "dea": -0.0474,
-    "hist": 0.0311,
+    "dif": -0.0312,
+    "dea": -0.0472,
+    "hist": 0.0321,
     "cross": null
    },
-   "rsi14": 45.6,
-   "pctRank": 5.6,
-   "devMA250": -28.48,
-   "amt5": 2621562.0,
-   "amt20": 4748597.0,
+   "rsi14": 46.7,
+   "pctRank": 6.0,
+   "devMA250": -28.23,
+   "amt5": 2648001.0,
+   "amt20": 4755206.0,
    "amtRatio": 1.25,
-   "sinceIPO": -39.13,
+   "sinceIPO": -38.91,
    "volAnn": 20.4,
    "histDates": [
     "2025-12-02",
@@ -61602,7 +61605,7 @@
     2.243,
     2.236,
     2.234,
-    2.228
+    2.236
    ],
    "listDays": 268,
    "signals": {
@@ -61622,26 +61625,26 @@
    "sector": "能源",
    "right": "经营权",
    "strategy": "防御型",
-   "close": 4.248,
-   "pct": -0.54,
-   "volume": 60500,
-   "amount": 257004.0,
-   "ret5": -0.86,
-   "ret20": 1.0,
-   "ret60": 0.26,
+   "close": 4.224,
+   "pct": -1.1,
+   "volume": 451300,
+   "amount": 1906291.2,
+   "ret5": -1.42,
+   "ret20": 0.43,
+   "ret60": -0.31,
    "macd": {
-    "dif": 0.0106,
-    "dea": 0.0128,
-    "hist": -0.0043,
+    "dif": 0.0087,
+    "dea": 0.0124,
+    "hist": -0.0074,
     "cross": "death"
    },
-   "rsi14": 46.7,
-   "pctRank": 32.9,
-   "devMA250": -0.46,
-   "amt5": 3998802.0,
-   "amt20": 3453012.0,
-   "amtRatio": 1.06,
-   "sinceIPO": -12.05,
+   "rsi14": 42.5,
+   "pctRank": 25.7,
+   "devMA250": -1.02,
+   "amt5": 4328659.0,
+   "amt20": 3535477.0,
+   "amtRatio": 1.07,
+   "sinceIPO": -12.55,
    "volAnn": 10.6,
    "histDates": [
     "2025-12-02",
@@ -62145,17 +62148,17 @@
     4.308,
     4.286,
     4.271,
-    4.248
+    4.224
    ],
    "listDays": 331,
    "signals": {
     "liquidity": 0,
-    "sentiment": 0,
+    "sentiment": -1,
     "moneyflow": 0,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": 0,
+    "total": -1,
     "label": "中性"
    }
   },
@@ -62165,26 +62168,26 @@
    "sector": "消费",
    "right": "产权",
    "strategy": "周期型",
-   "close": 2.208,
-   "pct": 0.82,
-   "volume": 248700,
-   "amount": 549129.6,
-   "ret5": -2.52,
-   "ret20": -6.2,
-   "ret60": -14.62,
+   "close": 2.202,
+   "pct": 0.55,
+   "volume": 378500,
+   "amount": 833457.0,
+   "ret5": -2.78,
+   "ret20": -6.46,
+   "ret60": -14.85,
    "macd": {
-    "dif": -0.0586,
-    "dea": -0.055,
-    "hist": -0.0072,
+    "dif": -0.0591,
+    "dea": -0.0551,
+    "hist": -0.0079,
     "cross": null
    },
-   "rsi14": 32.0,
-   "pctRank": 1.6,
-   "devMA250": -23.62,
-   "amt5": 3404774.0,
-   "amt20": 3803398.0,
-   "amtRatio": 0.92,
-   "sinceIPO": -0.81,
+   "rsi14": 30.7,
+   "pctRank": 0.8,
+   "devMA250": -23.83,
+   "amt5": 3461639.0,
+   "amt20": 3817615.0,
+   "amtRatio": 0.93,
+   "sinceIPO": -1.03,
    "volAnn": 19.7,
    "histDates": [
     "2025-12-02",
@@ -62688,9 +62691,9 @@
     2.217,
     2.194,
     2.19,
-    2.208
+    2.202
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 0,
     "sentiment": -1,
@@ -62708,26 +62711,26 @@
    "sector": "消费",
    "right": "产权",
    "strategy": "周期型",
-   "close": 4.141,
-   "pct": -0.46,
-   "volume": 59500,
-   "amount": 246389.5,
-   "ret5": 0.78,
-   "ret20": 3.58,
-   "ret60": 3.37,
+   "close": 4.132,
+   "pct": -0.67,
+   "volume": 266400,
+   "amount": 1100764.8,
+   "ret5": 0.56,
+   "ret20": 3.35,
+   "ret60": 3.15,
    "macd": {
-    "dif": 0.0215,
-    "dea": 0.0153,
-    "hist": 0.0124,
+    "dif": 0.0208,
+    "dea": 0.0152,
+    "hist": 0.0112,
     "cross": null
    },
-   "rsi14": 60.0,
-   "pctRank": 68.1,
-   "devMA250": 1.08,
-   "amt5": 2716130.0,
-   "amt20": 4201141.0,
-   "amtRatio": 0.83,
-   "sinceIPO": 52.86,
+   "rsi14": 57.4,
+   "pctRank": 66.6,
+   "devMA250": 0.87,
+   "amt5": 2887005.0,
+   "amt20": 4243860.0,
+   "amtRatio": 0.84,
+   "sinceIPO": 53.04,
    "volAnn": 16.5,
    "histDates": [
     "2025-12-02",
@@ -63231,9 +63234,9 @@
     4.168,
     4.163,
     4.16,
-    4.141
+    4.132
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 1,
     "sentiment": 2,
@@ -63251,26 +63254,26 @@
    "sector": "能源",
    "right": "经营权",
    "strategy": "防御型",
-   "close": 9.86,
-   "pct": -0.02,
-   "volume": 6000,
-   "amount": 59160.0,
-   "ret5": 0.51,
-   "ret20": 1.34,
-   "ret60": 2.46,
+   "close": 9.879,
+   "pct": 0.17,
+   "volume": 256900,
+   "amount": 2537915.1,
+   "ret5": 0.7,
+   "ret20": 1.53,
+   "ret60": 2.66,
    "macd": {
-    "dif": 0.0224,
-    "dea": 0.0172,
-    "hist": 0.0104,
+    "dif": 0.0239,
+    "dea": 0.0175,
+    "hist": 0.0128,
     "cross": null
    },
-   "rsi14": 62.1,
-   "pctRank": 24.2,
-   "devMA250": -1.86,
-   "amt5": 4174058.0,
-   "amt20": 5637551.0,
-   "amtRatio": 0.83,
-   "sinceIPO": -2.11,
+   "rsi14": 64.8,
+   "pctRank": 25.4,
+   "devMA250": -1.67,
+   "amt5": 4669809.0,
+   "amt20": 5761489.0,
+   "amtRatio": 0.85,
+   "sinceIPO": -1.73,
    "volAnn": 10.5,
    "histDates": [
     "2025-12-02",
@@ -63774,9 +63777,9 @@
     9.845,
     9.834,
     9.862,
-    9.86
+    9.879
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 1,
     "sentiment": 2,
@@ -63794,26 +63797,26 @@
    "sector": "产业园",
    "right": "产权",
    "strategy": "周期型",
-   "close": 2.753,
-   "pct": 0.07,
-   "volume": 1600,
-   "amount": 4404.8,
-   "ret5": -2.13,
-   "ret20": -7.86,
-   "ret60": -22.56,
+   "close": 2.715,
+   "pct": -1.31,
+   "volume": 717400,
+   "amount": 1947741.0,
+   "ret5": -3.48,
+   "ret20": -9.14,
+   "ret60": -23.63,
    "macd": {
-    "dif": -0.1013,
-    "dea": -0.111,
-    "hist": 0.0195,
+    "dif": -0.1043,
+    "dea": -0.1116,
+    "hist": 0.0146,
     "cross": null
    },
-   "rsi14": 26.3,
-   "pctRank": 0.6,
-   "devMA250": -32.98,
-   "amt5": 984680.0,
-   "amt20": 6193812.0,
-   "amtRatio": 1.37,
-   "sinceIPO": -41.85,
+   "rsi14": 23.7,
+   "pctRank": 0.0,
+   "devMA250": -33.9,
+   "amt5": 1373347.0,
+   "amt20": 6290979.0,
+   "amtRatio": 1.38,
+   "sinceIPO": -42.65,
    "volAnn": 19.3,
    "histDates": [
     "2025-12-02",
@@ -64317,7 +64320,7 @@
     2.845,
     2.745,
     2.751,
-    2.753
+    2.715
    ],
    "listDays": 336,
    "signals": {
@@ -64337,27 +64340,27 @@
    "sector": "能源",
    "right": "经营权",
    "strategy": "防御型",
-   "close": 6.242,
-   "pct": -0.08,
-   "volume": 6300,
-   "amount": 39324.6,
-   "ret5": -0.24,
-   "ret20": -0.95,
-   "ret60": -3.28,
+   "close": 6.238,
+   "pct": -0.06,
+   "volume": 10200,
+   "amount": 63627.6,
+   "ret5": -0.3,
+   "ret20": -0.98,
+   "ret60": -2.67,
    "macd": {
-    "dif": -0.013,
-    "dea": -0.0107,
-    "hist": -0.0045,
+    "dif": -0.0138,
+    "dea": -0.0113,
+    "hist": -0.0049,
     "cross": null
    },
-   "rsi14": 40.2,
+   "rsi14": 39.3,
    "pctRank": 1.4,
    "devMA250": null,
-   "amt5": 943144.0,
-   "amt20": 1904197.0,
-   "amtRatio": 1.56,
-   "sinceIPO": -2.88,
-   "volAnn": 7.8,
+   "amt5": 832732.0,
+   "amt20": 1894558.0,
+   "amtRatio": 1.65,
+   "sinceIPO": -2.94,
+   "volAnn": 7.7,
    "histDates": [
     "2026-02-02",
     "2026-02-03",
@@ -64565,7 +64568,8 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "histClose": [
     6.427,
@@ -64774,9 +64778,10 @@
     6.25,
     6.255,
     6.247,
-    6.242
+    6.242,
+    6.238
    ],
-   "listDays": 207,
+   "listDays": 208,
    "signals": {
     "liquidity": -2,
     "sentiment": -1,
@@ -64794,26 +64799,26 @@
    "sector": "市政环保",
    "right": "经营权",
    "strategy": "防御型",
-   "close": 3.29,
-   "pct": 0.09,
-   "volume": 526800,
-   "amount": 1733172.0,
-   "ret5": -1.26,
-   "ret20": -0.36,
-   "ret60": -0.36,
+   "close": 3.276,
+   "pct": -0.33,
+   "volume": 1215700,
+   "amount": 3982633.2,
+   "ret5": -1.68,
+   "ret20": -0.79,
+   "ret60": -0.79,
    "macd": {
-    "dif": -0.01,
-    "dea": -0.0053,
-    "hist": -0.0094,
+    "dif": -0.0111,
+    "dea": -0.0055,
+    "hist": -0.0112,
     "cross": null
    },
-   "rsi14": 34.2,
-   "pctRank": 1.2,
-   "devMA250": -7.09,
-   "amt5": 6741257.0,
-   "amt20": 4401628.0,
-   "amtRatio": 1.44,
-   "sinceIPO": -10.4,
+   "rsi14": 29.5,
+   "pctRank": 0.6,
+   "devMA250": -7.48,
+   "amt5": 7191149.0,
+   "amt20": 4514101.0,
+   "amtRatio": 1.46,
+   "sinceIPO": -11.96,
    "volAnn": 10.8,
    "histDates": [
     "2025-12-02",
@@ -65317,17 +65322,17 @@
     3.311,
     3.293,
     3.287,
-    3.29
+    3.276
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 1,
-    "sentiment": -1,
+    "sentiment": -2,
     "moneyflow": 1,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": 1,
+    "total": 0,
     "label": "中性"
    }
   },
@@ -65339,8 +65344,8 @@
    "strategy": "防御型",
    "close": 11.338,
    "pct": -0.4,
-   "volume": 2600,
-   "amount": 29478.8,
+   "volume": 19300,
+   "amount": 218823.4,
    "ret5": 0.13,
    "ret20": 1.41,
    "ret60": -0.26,
@@ -65353,10 +65358,10 @@
    "rsi14": 49.9,
    "pctRank": 4.8,
    "devMA250": -3.19,
-   "amt5": 1794963.0,
-   "amt20": 2873293.0,
+   "amt5": 1832832.0,
+   "amt20": 2882760.0,
    "amtRatio": 0.81,
-   "sinceIPO": -9.2,
+   "sinceIPO": -9.38,
    "volAnn": 8.1,
    "histDates": [
     "2025-12-02",
@@ -65862,7 +65867,7 @@
     11.383,
     11.338
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": -1,
     "sentiment": 0,
@@ -65880,27 +65885,27 @@
    "sector": "能源",
    "right": "经营权",
    "strategy": "防御型",
-   "close": 7.475,
-   "pct": -9.01,
-   "volume": 79000,
-   "amount": 590525.0,
-   "ret5": -7.73,
-   "ret20": -8.14,
-   "ret60": -7.8,
+   "close": 7.46,
+   "pct": -9.19,
+   "volume": 868000,
+   "amount": 6475280.0,
+   "ret5": -7.91,
+   "ret20": -8.32,
+   "ret60": -7.98,
    "macd": {
-    "dif": -0.0398,
-    "dea": -0.0084,
-    "hist": -0.0628,
+    "dif": -0.041,
+    "dea": -0.0086,
+    "hist": -0.0647,
     "cross": "death"
    },
-   "rsi14": 16.6,
+   "rsi14": 16.3,
    "pctRank": 0.0,
    "devMA250": null,
-   "amt5": 7958588.0,
-   "amt20": 10264259.0,
-   "amtRatio": 1.26,
-   "sinceIPO": -6.77,
-   "volAnn": 16.1,
+   "amt5": 9135539.0,
+   "amt20": 10558496.0,
+   "amtRatio": 1.28,
+   "sinceIPO": -6.96,
+   "volAnn": 16.4,
    "histDates": [
     "2026-08-07",
     "2026-08-10",
@@ -66073,7 +66078,7 @@
     8.211,
     8.213,
     8.215,
-    7.475
+    7.46
    ],
    "listDays": 85,
    "signals": {
@@ -66093,26 +66098,26 @@
    "sector": "数据中心",
    "right": "产权",
    "strategy": "扩张型",
-   "close": 3.935,
-   "pct": -0.28,
-   "volume": 28100,
-   "amount": 110573.5,
-   "ret5": 1.29,
-   "ret20": 0.49,
-   "ret60": 3.01,
+   "close": 3.946,
+   "pct": 0.0,
+   "volume": 3016000,
+   "amount": 11901136.0,
+   "ret5": 1.57,
+   "ret20": 0.77,
+   "ret60": 3.3,
    "macd": {
-    "dif": -0.0066,
-    "dea": -0.0134,
-    "hist": 0.0136,
+    "dif": -0.0057,
+    "dea": -0.0133,
+    "hist": 0.015,
     "cross": null
    },
-   "rsi14": 50.8,
-   "pctRank": 17.5,
-   "devMA250": -7.52,
-   "amt5": 7923199.0,
-   "amt20": 10773693.0,
-   "amtRatio": 1.02,
-   "sinceIPO": 0.9,
+   "rsi14": 52.6,
+   "pctRank": 17.8,
+   "devMA250": -7.26,
+   "amt5": 10281312.0,
+   "amt20": 11363221.0,
+   "amtRatio": 1.05,
+   "sinceIPO": 1.18,
    "volAnn": 15.4,
    "histDates": [
     "2025-12-02",
@@ -66616,7 +66621,7 @@
     3.939,
     3.946,
     3.946,
-    3.935
+    3.946
    ],
    "listDays": 326,
    "signals": {
@@ -66636,26 +66641,26 @@
    "sector": "产业园",
    "right": "产权",
    "strategy": "周期型",
-   "close": 2.532,
-   "pct": 0.08,
-   "volume": 700,
-   "amount": 1772.4,
-   "ret5": -0.55,
-   "ret20": -9.28,
-   "ret60": -19.87,
+   "close": 2.527,
+   "pct": -0.12,
+   "volume": 137100,
+   "amount": 346451.7,
+   "ret5": -0.75,
+   "ret20": -9.46,
+   "ret60": -20.03,
    "macd": {
-    "dif": -0.0885,
-    "dea": -0.0984,
-    "hist": 0.0199,
+    "dif": -0.0889,
+    "dea": -0.0985,
+    "hist": 0.0193,
     "cross": null
    },
-   "rsi14": 31.1,
-   "pctRank": 0.2,
-   "devMA250": -28.59,
-   "amt5": 720805.0,
-   "amt20": 3147939.0,
+   "rsi14": 30.5,
+   "pctRank": 0.0,
+   "devMA250": -28.73,
+   "amt5": 789741.0,
+   "amt20": 3165173.0,
    "amtRatio": 0.92,
-   "sinceIPO": -21.71,
+   "sinceIPO": -21.81,
    "volAnn": 17.9,
    "histDates": [
     "2025-12-02",
@@ -67159,17 +67164,17 @@
     2.578,
     2.545,
     2.53,
-    2.532
+    2.527
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
-    "liquidity": 0,
+    "liquidity": -1,
     "sentiment": -1,
     "moneyflow": 0,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": -1,
+    "total": -2,
     "label": "中性"
    }
   },
@@ -67179,26 +67184,26 @@
    "sector": "产业园",
    "right": "产权",
    "strategy": "周期型",
-   "close": 2.326,
-   "pct": -0.39,
-   "volume": 131100,
-   "amount": 304938.6,
-   "ret5": -0.81,
-   "ret20": 0.0,
-   "ret60": -5.45,
+   "close": 2.314,
+   "pct": -0.9,
+   "volume": 1115200,
+   "amount": 2580572.8,
+   "ret5": -1.32,
+   "ret20": -0.52,
+   "ret60": -5.93,
    "macd": {
-    "dif": -0.0147,
-    "dea": -0.0208,
-    "hist": 0.0121,
+    "dif": -0.0157,
+    "dea": -0.021,
+    "hist": 0.0105,
     "cross": null
    },
-   "rsi14": 45.3,
-   "pctRank": 1.4,
-   "devMA250": -22.56,
-   "amt5": 1901956.0,
-   "amt20": 2303991.0,
-   "amtRatio": 0.62,
-   "sinceIPO": -4.44,
+   "rsi14": 43.7,
+   "pctRank": 1.2,
+   "devMA250": -22.96,
+   "amt5": 2357083.0,
+   "amt20": 2417773.0,
+   "amtRatio": 0.65,
+   "sinceIPO": -6.24,
    "volAnn": 19.4,
    "histDates": [
     "2025-12-02",
@@ -67702,17 +67707,17 @@
     2.379,
     2.328,
     2.335,
-    2.326
+    2.314
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": -1,
-    "sentiment": 0,
+    "sentiment": -1,
     "moneyflow": -2,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": -3,
+    "total": -4,
     "label": "中性"
    }
   },
@@ -67722,27 +67727,27 @@
    "sector": "高速公路",
    "right": "经营权",
    "strategy": "周期型",
-   "close": 4.623,
-   "pct": -0.32,
-   "volume": 177800,
-   "amount": 821969.4,
-   "ret5": 0.06,
-   "ret20": 0.06,
-   "ret60": -10.34,
+   "close": 4.642,
+   "pct": 0.09,
+   "volume": 242900,
+   "amount": 1127541.8,
+   "ret5": 0.48,
+   "ret20": 0.48,
+   "ret60": -9.97,
    "macd": {
-    "dif": -0.0172,
-    "dea": -0.0232,
-    "hist": 0.0121,
+    "dif": -0.0157,
+    "dea": -0.0229,
+    "hist": 0.0145,
     "cross": null
    },
-   "rsi14": 42.2,
-   "pctRank": 6.3,
+   "rsi14": 46.2,
+   "pctRank": 16.5,
    "devMA250": null,
-   "amt5": 3194344.0,
-   "amt20": 3830585.0,
+   "amt5": 3255459.0,
+   "amt20": 3845864.0,
    "amtRatio": 0.63,
-   "sinceIPO": -10.23,
-   "volAnn": 15.2,
+   "sinceIPO": -9.86,
+   "volAnn": 15.1,
    "histDates": [
     "2026-04-22",
     "2026-04-23",
@@ -68061,17 +68066,17 @@
     4.64,
     4.648,
     4.638,
-    4.623
+    4.642
    ],
    "listDays": 158,
    "signals": {
     "liquidity": 0,
-    "sentiment": -1,
+    "sentiment": 0,
     "moneyflow": -2,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": -3,
+    "total": -2,
     "label": "中性"
    }
   },
@@ -68081,27 +68086,27 @@
    "sector": "仓储物流",
    "right": "产权",
    "strategy": "周期型",
-   "close": 2.945,
-   "pct": 1.06,
-   "volume": 45300,
-   "amount": 133408.5,
-   "ret5": 2.79,
-   "ret20": 1.94,
-   "ret60": -0.03,
+   "close": 2.992,
+   "pct": 2.68,
+   "volume": 757700,
+   "amount": 2267038.4,
+   "ret5": 4.43,
+   "ret20": 3.57,
+   "ret60": 1.56,
    "macd": {
-    "dif": -0.0025,
-    "dea": -0.0172,
-    "hist": 0.0294,
+    "dif": 0.0012,
+    "dea": -0.0165,
+    "hist": 0.0354,
     "cross": null
    },
-   "rsi14": 58.6,
-   "pctRank": 10.9,
-   "devMA250": -10.57,
-   "amt5": 1057140.0,
-   "amt20": 1930285.0,
-   "amtRatio": 0.69,
-   "sinceIPO": -2.42,
-   "volAnn": 19.5,
+   "rsi14": 63.1,
+   "pctRank": 16.6,
+   "devMA250": -9.14,
+   "amt5": 1483866.0,
+   "amt20": 2036967.0,
+   "amtRatio": 0.72,
+   "sinceIPO": -0.86,
+   "volAnn": 19.6,
    "histDates": [
     "2025-12-02",
     "2025-12-03",
@@ -68604,17 +68609,17 @@
     2.875,
     2.886,
     2.914,
-    2.945
+    2.992
    ],
    "listDays": 476,
    "signals": {
     "liquidity": -2,
     "sentiment": 2,
-    "moneyflow": -2,
+    "moneyflow": -1,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": -2,
+    "total": -1,
     "label": "中性"
    }
   },
@@ -68624,26 +68629,26 @@
    "sector": "仓储物流",
    "right": "产权",
    "strategy": "周期型",
-   "close": 1.856,
-   "pct": 0.05,
-   "volume": 1700,
-   "amount": 3155.2,
-   "ret5": 0.22,
-   "ret20": 0.76,
-   "ret60": -0.27,
+   "close": 1.864,
+   "pct": 0.49,
+   "volume": 1901300,
+   "amount": 3544023.2,
+   "ret5": 0.65,
+   "ret20": 1.19,
+   "ret60": 0.16,
    "macd": {
-    "dif": -0.017,
-    "dea": -0.0217,
-    "hist": 0.0094,
+    "dif": -0.0164,
+    "dea": -0.0216,
+    "hist": 0.0104,
     "cross": null
    },
-   "rsi14": 45.3,
-   "pctRank": 5.5,
-   "devMA250": -23.27,
-   "amt5": 1273232.0,
-   "amt20": 2930298.0,
-   "amtRatio": 0.68,
-   "sinceIPO": -38.75,
+   "rsi14": 47.2,
+   "pctRank": 6.4,
+   "devMA250": -22.94,
+   "amt5": 1981406.0,
+   "amt20": 3107342.0,
+   "amtRatio": 0.71,
+   "sinceIPO": -38.48,
    "volAnn": 17.9,
    "histDates": [
     "2025-12-02",
@@ -69147,17 +69152,17 @@
     1.856,
     1.843,
     1.855,
-    1.856
+    1.864
    ],
    "listDays": 455,
    "signals": {
     "liquidity": -1,
     "sentiment": 0,
-    "moneyflow": -2,
+    "moneyflow": -1,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": -3,
+    "total": -2,
     "label": "中性"
    }
   },
@@ -69167,26 +69172,26 @@
    "sector": "消费",
    "right": "产权",
    "strategy": "周期型",
-   "close": 4.01,
-   "pct": 0.2,
-   "volume": 100,
-   "amount": 401.0,
-   "ret5": 0.98,
-   "ret20": -0.5,
-   "ret60": 3.72,
+   "close": 3.99,
+   "pct": -0.3,
+   "volume": 96500,
+   "amount": 385035.0,
+   "ret5": 0.48,
+   "ret20": -0.99,
+   "ret60": 3.21,
    "macd": {
-    "dif": -0.0041,
-    "dea": -0.006,
-    "hist": 0.0038,
+    "dif": -0.0057,
+    "dea": -0.0064,
+    "hist": 0.0012,
     "cross": null
    },
-   "rsi14": 51.7,
-   "pctRank": 20.9,
-   "devMA250": -4.79,
-   "amt5": 2039268.0,
-   "amt20": 3273200.0,
+   "rsi14": 48.5,
+   "pctRank": 16.6,
+   "devMA250": -5.26,
+   "amt5": 2116195.0,
+   "amt20": 3292432.0,
    "amtRatio": 0.48,
-   "sinceIPO": -9.13,
+   "sinceIPO": -9.59,
    "volAnn": 13.2,
    "histDates": [
     "2025-12-02",
@@ -69690,7 +69695,7 @@
     4.027,
     3.995,
     4.002,
-    4.01
+    3.99
    ],
    "listDays": 301,
    "signals": {
@@ -69710,26 +69715,26 @@
    "sector": "市政环保",
    "right": "经营权",
    "strategy": "防御型",
-   "close": 10.462,
-   "pct": 0.07,
-   "volume": 100,
-   "amount": 1046.2,
-   "ret5": 0.95,
-   "ret20": 0.66,
-   "ret60": -2.22,
+   "close": 10.415,
+   "pct": -0.38,
+   "volume": 211100,
+   "amount": 2198606.5,
+   "ret5": 0.49,
+   "ret20": 0.21,
+   "ret60": -2.66,
    "macd": {
-    "dif": 0.0023,
-    "dea": -0.0073,
-    "hist": 0.0192,
+    "dif": -0.0014,
+    "dea": -0.008,
+    "hist": 0.0132,
     "cross": null
    },
-   "rsi14": 54.9,
-   "pctRank": 9.7,
-   "devMA250": -4.18,
-   "amt5": 1738291.0,
-   "amt20": 2549704.0,
-   "amtRatio": 0.86,
-   "sinceIPO": 7.59,
+   "rsi14": 50.1,
+   "pctRank": 7.2,
+   "devMA250": -4.61,
+   "amt5": 2177803.0,
+   "amt20": 2659582.0,
+   "amtRatio": 0.88,
+   "sinceIPO": 7.11,
    "volAnn": 16.3,
    "histDates": [
     "2025-12-02",
@@ -70233,7 +70238,7 @@
     10.445,
     10.425,
     10.455,
-    10.462
+    10.415
    ],
    "listDays": 444,
    "signals": {
@@ -70253,26 +70258,26 @@
    "sector": "仓储物流",
    "right": "产权",
    "strategy": "周期型",
-   "close": 3.5,
-   "pct": 1.19,
-   "volume": 383100,
-   "amount": 1340850.0,
-   "ret5": 2.91,
-   "ret20": 4.88,
-   "ret60": 7.36,
+   "close": 3.527,
+   "pct": 1.97,
+   "volume": 1755100,
+   "amount": 6190237.7,
+   "ret5": 3.7,
+   "ret20": 5.69,
+   "ret60": 8.19,
    "macd": {
-    "dif": 0.0255,
-    "dea": 0.008,
-    "hist": 0.0351,
+    "dif": 0.0277,
+    "dea": 0.0084,
+    "hist": 0.0385,
     "cross": null
    },
-   "rsi14": 67.7,
-   "pctRank": 27.5,
-   "devMA250": -7.61,
-   "amt5": 7762626.0,
-   "amt20": 6446891.0,
-   "amtRatio": 1.42,
-   "sinceIPO": -10.92,
+   "rsi14": 70.0,
+   "pctRank": 29.0,
+   "devMA250": -6.9,
+   "amt5": 8732504.0,
+   "amt20": 6689360.0,
+   "amtRatio": 1.45,
+   "sinceIPO": -10.23,
    "volAnn": 15.9,
    "histDates": [
     "2025-12-02",
@@ -70776,17 +70781,17 @@
     3.429,
     3.41,
     3.459,
-    3.5
+    3.527
    ],
    "listDays": 334,
    "signals": {
     "liquidity": 2,
-    "sentiment": 2,
+    "sentiment": 1,
     "moneyflow": 1,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": 5,
+    "total": 4,
     "label": "中性"
    }
   },
@@ -70796,26 +70801,26 @@
    "sector": "消费",
    "right": "产权",
    "strategy": "周期型",
-   "close": 4.73,
-   "pct": -0.42,
-   "volume": 12700,
-   "amount": 60071.0,
-   "ret5": -3.49,
-   "ret20": -8.81,
-   "ret60": -10.79,
+   "close": 4.746,
+   "pct": -0.08,
+   "volume": 4771800,
+   "amount": 22646962.8,
+   "ret5": -3.16,
+   "ret20": -8.5,
+   "ret60": -10.49,
    "macd": {
-    "dif": -0.102,
-    "dea": -0.0859,
-    "hist": -0.0323,
+    "dif": -0.1007,
+    "dea": -0.0856,
+    "hist": -0.0303,
     "cross": null
    },
-   "rsi14": 18.8,
+   "rsi14": 19.5,
    "pctRank": 0.0,
-   "devMA250": -21.32,
-   "amt5": 4112608.0,
-   "amt20": 4241816.0,
-   "amtRatio": 0.89,
-   "sinceIPO": -26.55,
+   "devMA250": -21.06,
+   "amt5": 8629986.0,
+   "amt20": 5371161.0,
+   "amtRatio": 1.04,
+   "sinceIPO": -26.3,
    "volAnn": 12.5,
    "histDates": [
     "2025-12-02",
@@ -71319,17 +71324,17 @@
     4.879,
     4.85,
     4.75,
-    4.73
+    4.746
    ],
    "listDays": 290,
    "signals": {
     "liquidity": 1,
     "sentiment": -2,
-    "moneyflow": -1,
+    "moneyflow": 0,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": -2,
+    "total": -1,
     "label": "中性"
    }
   },
@@ -71341,8 +71346,8 @@
    "strategy": "周期型",
    "close": 2.663,
    "pct": 0.3,
-   "volume": 112800,
-   "amount": 300386.4,
+   "volume": 184600,
+   "amount": 491589.8,
    "ret5": 0.91,
    "ret20": -2.45,
    "ret60": -7.47,
@@ -71355,8 +71360,8 @@
    "rsi14": 42.0,
    "pctRank": 2.7,
    "devMA250": -22.85,
-   "amt5": 1259005.0,
-   "amt20": 2266698.0,
+   "amt5": 1297246.0,
+   "amt20": 2276259.0,
    "amtRatio": 1.1,
    "sinceIPO": -27.85,
    "volAnn": 15.8,
@@ -71882,27 +71887,27 @@
    "sector": "高速公路",
    "right": "经营权",
    "strategy": "周期型",
-   "close": 8.336,
-   "pct": -0.54,
-   "volume": 205800,
-   "amount": 1715548.8,
-   "ret5": -0.17,
-   "ret20": -0.97,
-   "ret60": 0.68,
+   "close": 8.37,
+   "pct": -0.13,
+   "volume": 641400,
+   "amount": 5368518.0,
+   "ret5": 0.24,
+   "ret20": -0.57,
+   "ret60": 1.09,
    "macd": {
-    "dif": 0.0064,
-    "dea": 0.0117,
-    "hist": -0.0108,
+    "dif": 0.0091,
+    "dea": 0.0123,
+    "hist": -0.0064,
     "cross": null
    },
-   "rsi14": 48.4,
-   "pctRank": 54.0,
+   "rsi14": 51.6,
+   "pctRank": 59.9,
    "devMA250": null,
-   "amt5": 2343441.0,
-   "amt20": 2315248.0,
-   "amtRatio": 1.6,
-   "sinceIPO": -1.43,
-   "volAnn": 10.1,
+   "amt5": 3074035.0,
+   "amt20": 2497896.0,
+   "amtRatio": 1.66,
+   "sinceIPO": -1.03,
+   "volAnn": 10.0,
    "histDates": [
     "2026-05-26",
     "2026-05-27",
@@ -72179,7 +72184,7 @@
     8.362,
     8.373,
     8.381,
-    8.336
+    8.37
    ],
    "listDays": 137,
    "signals": {
@@ -72199,27 +72204,27 @@
    "sector": "产业园",
    "right": "产权",
    "strategy": "周期型",
-   "close": 1.962,
-   "pct": 0.31,
-   "volume": 600,
-   "amount": 1177.2,
-   "ret5": 0.51,
-   "ret20": -0.91,
-   "ret60": -7.45,
+   "close": 1.955,
+   "pct": -0.05,
+   "volume": 2813900,
+   "amount": 5501174.5,
+   "ret5": 0.15,
+   "ret20": -1.26,
+   "ret60": -7.78,
    "macd": {
-    "dif": -0.0254,
-    "dea": -0.0237,
-    "hist": -0.0034,
+    "dif": -0.026,
+    "dea": -0.0238,
+    "hist": -0.0043,
     "cross": null
    },
-   "rsi14": 41.5,
-   "pctRank": 5.1,
-   "devMA250": -19.62,
-   "amt5": 2572198.0,
-   "amt20": 2259660.0,
-   "amtRatio": 0.99,
-   "sinceIPO": -24.39,
-   "volAnn": 23.0,
+   "rsi14": 39.8,
+   "pctRank": 4.5,
+   "devMA250": -19.91,
+   "amt5": 3672198.0,
+   "amt20": 2534660.0,
+   "amtRatio": 1.07,
+   "sinceIPO": -24.66,
+   "volAnn": 22.9,
    "histDates": [
     "2025-12-02",
     "2025-12-03",
@@ -72722,7 +72727,7 @@
     1.935,
     1.953,
     1.956,
-    1.962
+    1.955
    ],
    "listDays": 492,
    "signals": {
@@ -72742,27 +72747,27 @@
    "sector": "消费",
    "right": "产权",
    "strategy": "周期型",
-   "close": 4.949,
-   "pct": 0.08,
-   "volume": 400,
-   "amount": 1979.6,
-   "ret5": -0.68,
-   "ret20": 0.96,
-   "ret60": -2.0,
+   "close": 4.977,
+   "pct": 0.65,
+   "volume": 360600,
+   "amount": 1794706.2,
+   "ret5": -0.12,
+   "ret20": 1.53,
+   "ret60": -1.45,
    "macd": {
-    "dif": -0.023,
-    "dea": -0.0199,
-    "hist": -0.0061,
+    "dif": -0.0207,
+    "dea": -0.0195,
+    "hist": -0.0025,
     "cross": null
    },
-   "rsi14": 43.9,
-   "pctRank": 4.0,
-   "devMA250": -10.0,
-   "amt5": 375946.0,
-   "amt20": 1132771.0,
-   "amtRatio": 1.02,
-   "sinceIPO": -9.28,
-   "volAnn": 15.5,
+   "rsi14": 47.6,
+   "pctRank": 4.8,
+   "devMA250": -9.49,
+   "amt5": 734492.0,
+   "amt20": 1222407.0,
+   "amtRatio": 1.07,
+   "sinceIPO": -8.76,
+   "volAnn": 15.6,
    "histDates": [
     "2025-12-02",
     "2025-12-03",
@@ -73265,17 +73270,17 @@
     4.937,
     4.933,
     4.945,
-    4.949
+    4.977
    ],
    "listDays": 272,
    "signals": {
     "liquidity": -2,
-    "sentiment": -1,
+    "sentiment": 0,
     "moneyflow": 0,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": -3,
+    "total": -2,
     "label": "中性"
    }
   },
@@ -73285,26 +73290,26 @@
    "sector": "产业园",
    "right": "产权",
    "strategy": "周期型",
-   "close": 1.721,
-   "pct": 0.17,
-   "volume": 100,
-   "amount": 172.1,
-   "ret5": -0.06,
-   "ret20": -0.64,
-   "ret60": -3.53,
+   "close": 1.726,
+   "pct": 0.47,
+   "volume": 65800,
+   "amount": 113570.8,
+   "ret5": 0.23,
+   "ret20": -0.35,
+   "ret60": -3.25,
    "macd": {
-    "dif": -0.0163,
+    "dif": -0.0159,
     "dea": -0.016,
-    "hist": -0.0005,
-    "cross": null
+    "hist": 0.0001,
+    "cross": "golden"
    },
-   "rsi14": 42.5,
-   "pctRank": 4.7,
-   "devMA250": -27.87,
-   "amt5": 1236240.0,
-   "amt20": 1427396.0,
+   "rsi14": 44.1,
+   "pctRank": 5.7,
+   "devMA250": -27.66,
+   "amt5": 1258920.0,
+   "amt20": 1433066.0,
    "amtRatio": 0.75,
-   "sinceIPO": -46.6,
+   "sinceIPO": -46.45,
    "volAnn": 16.3,
    "histDates": [
     "2025-12-02",
@@ -73808,7 +73813,7 @@
     1.72,
     1.72,
     1.718,
-    1.721
+    1.726
    ],
    "listDays": 472,
    "signals": {
@@ -73828,26 +73833,26 @@
    "sector": "仓储物流",
    "right": "产权",
    "strategy": "周期型",
-   "close": 3.842,
-   "pct": 0.18,
-   "volume": 100,
-   "amount": 384.2,
-   "ret5": -2.09,
-   "ret20": 0.95,
-   "ret60": 1.91,
+   "close": 3.843,
+   "pct": 0.21,
+   "volume": 241600,
+   "amount": 928468.8,
+   "ret5": -2.06,
+   "ret20": 0.97,
+   "ret60": 1.94,
    "macd": {
     "dif": 0.0087,
     "dea": 0.0111,
-    "hist": -0.0049,
+    "hist": -0.0047,
     "cross": null
    },
-   "rsi14": 50.0,
+   "rsi14": 50.2,
    "pctRank": 24.9,
-   "devMA250": -3.8,
-   "amt5": 1742740.0,
-   "amt20": 2118879.0,
-   "amtRatio": 0.7,
-   "sinceIPO": 3.5,
+   "devMA250": -3.78,
+   "amt5": 1928357.0,
+   "amt20": 2165283.0,
+   "amtRatio": 0.72,
+   "sinceIPO": 3.53,
    "volAnn": 13.7,
    "histDates": [
     "2025-12-02",
@@ -74351,7 +74356,7 @@
     3.838,
     3.828,
     3.835,
-    3.842
+    3.843
    ],
    "listDays": 437,
    "signals": {
@@ -74371,26 +74376,26 @@
    "sector": "产业园",
    "right": "产权",
    "strategy": "周期型",
-   "close": 2.703,
-   "pct": -0.07,
-   "volume": 30800,
-   "amount": 83252.4,
-   "ret5": 0.6,
-   "ret20": 6.67,
-   "ret60": 9.88,
+   "close": 2.712,
+   "pct": 0.26,
+   "volume": 41100,
+   "amount": 111463.2,
+   "ret5": 0.93,
+   "ret20": 7.02,
+   "ret60": 10.24,
    "macd": {
-    "dif": 0.0451,
-    "dea": 0.0442,
-    "hist": 0.0017,
+    "dif": 0.0458,
+    "dea": 0.0444,
+    "hist": 0.0029,
     "cross": null
    },
-   "rsi14": 66.5,
-   "pctRank": 20.4,
-   "devMA250": -7.47,
-   "amt5": 608027.0,
-   "amt20": 2310605.0,
+   "rsi14": 68.1,
+   "pctRank": 20.8,
+   "devMA250": -7.16,
+   "amt5": 613669.0,
+   "amt20": 2312015.0,
    "amtRatio": 0.82,
-   "sinceIPO": -20.48,
+   "sinceIPO": -20.21,
    "volAnn": 16.5,
    "histDates": [
     "2025-12-02",
@@ -74894,7 +74899,7 @@
     2.717,
     2.7,
     2.705,
-    2.703
+    2.712
    ],
    "listDays": 480,
    "signals": {
@@ -74914,26 +74919,26 @@
    "sector": "市政环保",
    "right": "经营权",
    "strategy": "防御型",
-   "close": 3.861,
-   "pct": -0.57,
-   "volume": 64500,
-   "amount": 249034.5,
-   "ret5": -1.48,
-   "ret20": -1.2,
-   "ret60": -0.39,
+   "close": 3.875,
+   "pct": -0.21,
+   "volume": 497400,
+   "amount": 1927425.0,
+   "ret5": -1.12,
+   "ret20": -0.84,
+   "ret60": -0.03,
    "macd": {
-    "dif": -0.0017,
-    "dea": 0.0011,
-    "hist": -0.0055,
+    "dif": -0.0006,
+    "dea": 0.0013,
+    "hist": -0.0037,
     "cross": null
    },
-   "rsi14": 45.2,
-   "pctRank": 16.6,
-   "devMA250": -2.29,
-   "amt5": 3659926.0,
-   "amt20": 3254590.0,
-   "amtRatio": 0.97,
-   "sinceIPO": 12.96,
+   "rsi14": 47.5,
+   "pctRank": 19.4,
+   "devMA250": -1.94,
+   "amt5": 3995604.0,
+   "amt20": 3338509.0,
+   "amtRatio": 0.98,
+   "sinceIPO": 13.57,
    "volAnn": 15.6,
    "histDates": [
     "2025-12-02",
@@ -75437,9 +75442,9 @@
     3.888,
     3.857,
     3.883,
-    3.861
+    3.875
    ],
-   "listDays": 501,
+   "listDays": 500,
    "signals": {
     "liquidity": 0,
     "sentiment": 0,
@@ -75457,26 +75462,26 @@
    "sector": "商业不动产",
    "right": "产权",
    "strategy": "周期型",
-   "close": 3.131,
-   "pct": -1.07,
-   "volume": 95400,
-   "amount": 298697.4,
-   "ret5": -0.29,
-   "ret20": -0.89,
-   "ret60": -12.05,
+   "close": 3.117,
+   "pct": -1.52,
+   "volume": 511100,
+   "amount": 1593098.7,
+   "ret5": -0.73,
+   "ret20": -1.33,
+   "ret60": -12.44,
    "macd": {
-    "dif": -0.0439,
-    "dea": -0.0536,
-    "hist": 0.0194,
+    "dif": -0.045,
+    "dea": -0.0538,
+    "hist": 0.0176,
     "cross": null
    },
-   "rsi14": 38.6,
+   "rsi14": 37.3,
    "pctRank": 1.7,
    "devMA250": null,
-   "amt5": 3680521.0,
-   "amt20": 5787506.0,
-   "amtRatio": 1.7,
-   "sinceIPO": -23.5,
+   "amt5": 3939401.0,
+   "amt20": 5852226.0,
+   "amtRatio": 1.71,
+   "sinceIPO": -23.85,
    "volAnn": 12.8,
    "histDates": [
     "2026-06-18",
@@ -75720,7 +75725,7 @@
     3.104,
     3.248,
     3.165,
-    3.131
+    3.117
    ],
    "listDays": 120,
    "signals": {
@@ -75740,27 +75745,27 @@
    "sector": "商业不动产",
    "right": "产权",
    "strategy": "周期型",
-   "close": 2.7,
-   "pct": 0.97,
-   "volume": 216900,
-   "amount": 585630.0,
-   "ret5": 1.09,
-   "ret20": 0.56,
-   "ret60": -8.72,
+   "close": 2.696,
+   "pct": 0.82,
+   "volume": 530600,
+   "amount": 1430497.6,
+   "ret5": 0.94,
+   "ret20": 0.41,
+   "ret60": -8.86,
    "macd": {
-    "dif": -0.0217,
-    "dea": -0.0312,
-    "hist": 0.019,
+    "dif": -0.022,
+    "dea": -0.0313,
+    "hist": 0.0184,
     "cross": null
    },
-   "rsi14": 50.8,
+   "rsi14": 49.9,
    "pctRank": 20.0,
    "devMA250": null,
-   "amt5": 2651957.0,
-   "amt20": 3078058.0,
-   "amtRatio": 0.66,
-   "sinceIPO": -11.65,
-   "volAnn": 10.6,
+   "amt5": 2820930.0,
+   "amt20": 3120301.0,
+   "amtRatio": 0.67,
+   "sinceIPO": -11.78,
+   "volAnn": 10.5,
    "histDates": [
     "2026-06-18",
     "2026-06-22",
@@ -76003,17 +76008,17 @@
     2.664,
     2.65,
     2.674,
-    2.7
+    2.696
    ],
    "listDays": 120,
    "signals": {
-    "liquidity": 0,
+    "liquidity": -1,
     "sentiment": 0,
     "moneyflow": -2,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": -2,
+    "total": -3,
     "label": "中性"
    }
   },
@@ -76023,26 +76028,26 @@
    "sector": "商业不动产",
    "right": "产权",
    "strategy": "周期型",
-   "close": 6.309,
-   "pct": 0.0,
-   "volume": 100,
-   "amount": 630.9,
-   "ret5": 1.66,
-   "ret20": 0.14,
-   "ret60": -1.41,
+   "close": 6.275,
+   "pct": -0.54,
+   "volume": 999300,
+   "amount": 6270607.5,
+   "ret5": 1.11,
+   "ret20": -0.4,
+   "ret60": -1.94,
    "macd": {
-    "dif": -0.0265,
-    "dea": -0.0418,
-    "hist": 0.0306,
+    "dif": -0.0292,
+    "dea": -0.0423,
+    "hist": 0.0263,
     "cross": null
    },
-   "rsi14": 55.3,
-   "pctRank": 21.7,
+   "rsi14": 50.6,
+   "pctRank": 14.2,
    "devMA250": null,
-   "amt5": 4563921.0,
-   "amt20": 5656722.0,
-   "amtRatio": 1.31,
-   "sinceIPO": 2.69,
+   "amt5": 5817916.0,
+   "amt20": 5970221.0,
+   "amtRatio": 1.35,
+   "sinceIPO": 2.13,
    "volAnn": 10.6,
    "histDates": [
     "2026-06-18",
@@ -76286,17 +76291,17 @@
     6.19,
     6.22,
     6.309,
-    6.309
+    6.275
    ],
    "listDays": 120,
    "signals": {
     "liquidity": 2,
-    "sentiment": 2,
+    "sentiment": 0,
     "moneyflow": 1,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": 5,
+    "total": 3,
     "label": "中性"
    }
   },
@@ -76306,26 +76311,26 @@
    "sector": "商业不动产",
    "right": "产权",
    "strategy": "周期型",
-   "close": 3.833,
-   "pct": 0.16,
-   "volume": 25200,
-   "amount": 96591.6,
-   "ret5": 1.11,
-   "ret20": 1.08,
-   "ret60": -0.93,
+   "close": 3.835,
+   "pct": 0.21,
+   "volume": 792300,
+   "amount": 3038470.5,
+   "ret5": 1.16,
+   "ret20": 1.13,
+   "ret60": -0.88,
    "macd": {
-    "dif": -0.0013,
-    "dea": -0.0078,
-    "hist": 0.0129,
+    "dif": -0.0012,
+    "dea": -0.0077,
+    "hist": 0.0132,
     "cross": null
    },
-   "rsi14": 56.7,
+   "rsi14": 57.1,
    "pctRank": 25.8,
    "devMA250": null,
-   "amt5": 5463490.0,
-   "amt20": 5251827.0,
-   "amtRatio": 1.09,
-   "sinceIPO": -1.41,
+   "amt5": 6051866.0,
+   "amt20": 5398921.0,
+   "amtRatio": 1.11,
+   "sinceIPO": -1.36,
    "volAnn": 7.5,
    "histDates": [
     "2026-06-18",
@@ -76569,17 +76574,17 @@
     3.806,
     3.811,
     3.827,
-    3.833
+    3.835
    ],
    "listDays": 120,
    "signals": {
     "liquidity": 1,
     "sentiment": 2,
-    "moneyflow": 0,
+    "moneyflow": 1,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": 3,
+    "total": 4,
     "label": "中性"
    }
   }

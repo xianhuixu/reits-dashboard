@@ -2444,12 +2444,12 @@
       "n": 53
     },
     {
-      "date": "2026-12-10",
-      "ttmYield": 5.25,
-      "y10": 1.524,
-      "spread": 3.7258,
-      "pctile": 0.9986,
-      "pctileFull": 0.9991,
+      "date": "2026-12-11",
+      "ttmYield": 5.259,
+      "y10": 1.517,
+      "spread": 3.7413,
+      "pctile": 1.0,
+      "pctileFull": 1.0,
       "n": 53
     }
   ],
@@ -2991,7 +2991,7 @@
     ]
   },
   "propertySpread": {
-    "asOf": "2026-12-10",
+    "asOf": "2026-12-11",
     "coverage": {
       "included": 53,
       "mcapWeighted": 53,
@@ -3017,40 +3017,40 @@
       ]
     },
     "latest": {
-      "ttmYieldMcap": 5.25,
-      "ttmYieldMedian": 5.044,
-      "y10": 1.524,
-      "spreadBp": 372.6,
-      "spreadMedianBp": 352.0,
-      "pctRolling3y": 99.9,
-      "pctFull": 99.9,
-      "pctSinceN10": 99.9,
-      "pctRolling3yMedian": 98.9,
-      "pctFullMedian": 99.3,
+      "ttmYieldMcap": 5.259,
+      "ttmYieldMedian": 5.807,
+      "y10": 1.517,
+      "spreadBp": 374.1,
+      "spreadMedianBp": 428.9,
+      "pctRolling3y": 100.0,
+      "pctFull": 100.0,
+      "pctSinceN10": 100.0,
+      "pctRolling3yMedian": 100.0,
+      "pctFullMedian": 100.0,
       "defaultPct": "pctRolling3y"
     },
     "gate60d": {
-      "pctileChangePP": 3.9,
-      "from": "2026-09-09",
-      "to": "2026-12-10",
+      "pctileChangePP": 3.7,
+      "from": "2026-09-10",
+      "to": "2026-12-11",
       "basis": "滚动 3 年分位（市值加权），60 个交易日"
     },
     "distYoY": {
-      "asOf": "2026-12-10",
-      "yearAgo": "2025-12-10",
+      "asOf": "2026-12-11",
+      "yearAgo": "2025-12-11",
       "n": 35,
-      "medianPct": 2.25,
-      "nDown": 14,
-      "nUp": 18,
+      "medianPct": -0.39,
+      "nDown": 15,
+      "nUp": 17,
       "tolerancePct": 2.0,
-      "state": "增长",
+      "state": "企稳",
       "method": "TTM 对 TTM（每只 t 与 t−365 天的 TTM 分派；两端均有值 = 分派记录满一年）· 截面中位数（市值加权会被新发大盘首年分派带偏）· ±2% 容差",
       "bySector": [
         {
           "sector": "仓储物流",
           "n": 6,
-          "medianPct": -7.3,
-          "nDown": 4,
+          "medianPct": -16.2,
+          "nDown": 5,
           "state": "下滑"
         },
         {
@@ -3076,14 +3076,6 @@
         }
       ],
       "perReit": [
-        {
-          "code": "180103.SZ",
-          "name": "华夏杭州和达高科产业园REIT",
-          "sector": "产业园",
-          "ttmNow": 0.05016,
-          "ttmYearAgo": 0.10914,
-          "yoyPct": -54.04
-        },
         {
           "code": "508000.SH",
           "name": "华安张江产业园REIT",
@@ -3117,6 +3109,14 @@
           "yoyPct": -31.88
         },
         {
+          "code": "508098.SH",
+          "name": "嘉实京东仓储物流REIT",
+          "sector": "仓储物流",
+          "ttmNow": 0.10177,
+          "ttmYearAgo": 0.14568,
+          "yoyPct": -30.14
+        },
+        {
           "code": "180501.SZ",
           "name": "红土创新深圳安居保障性租赁住房REIT",
           "sector": "保租房",
@@ -3147,6 +3147,14 @@
           "ttmNow": 0.08491,
           "ttmYearAgo": 0.10744,
           "yoyPct": -20.97
+        },
+        {
+          "code": "180103.SZ",
+          "name": "华夏杭州和达高科产业园REIT",
+          "sector": "产业园",
+          "ttmNow": 0.0939,
+          "ttmYearAgo": 0.10914,
+          "yoyPct": -13.96
         },
         {
           "code": "508077.SH",
@@ -3301,28 +3309,12 @@
           "yoyPct": 30.21
         },
         {
-          "code": "508010.SH",
-          "name": "中金重庆两江产业园REIT",
-          "sector": "产业园",
-          "ttmNow": 0.1398,
-          "ttmYearAgo": 0.10735,
-          "yoyPct": 30.22
-        },
-        {
           "code": "180303.SZ",
           "name": "华泰宝湾物流REIT",
           "sector": "仓储物流",
-          "ttmNow": 0.19332,
+          "ttmNow": 0.19209,
           "ttmYearAgo": 0.14553,
-          "yoyPct": 32.84
-        },
-        {
-          "code": "508098.SH",
-          "name": "嘉实京东仓储物流REIT",
-          "sector": "仓储物流",
-          "ttmNow": 0.14182,
-          "ttmYearAgo": 0.10563,
-          "yoyPct": 34.26
+          "yoyPct": 31.99
         },
         {
           "code": "508022.SH",
@@ -3355,35 +3347,43 @@
           "ttmNow": 0.1236,
           "ttmYearAgo": 0.0853,
           "yoyPct": 44.9
+        },
+        {
+          "code": "508010.SH",
+          "name": "中金重庆两江产业园REIT",
+          "sector": "产业园",
+          "ttmNow": 0.1398,
+          "ttmYearAgo": 0.07885,
+          "yoyPct": 77.3
         }
       ]
     },
     "rentVsRate": {
       "status": "ok",
-      "asOf": "2026-12-10",
-      "y10Avg1y": 1.735,
+      "asOf": "2026-12-11",
+      "y10Avg1y": 1.734,
       "y10AvgPrev1y": 1.737,
-      "rateTailwindBp": 0.2,
-      "y10Now": 1.524,
-      "y10YearAgo": 1.845,
-      "pointToPointBp": -32.0,
-      "ttmYieldMcap": 5.25,
-      "distYoYMedianPct": 2.25,
-      "distDragBp": 11.8,
-      "netBp": 12.0,
-      "dominant": "rate",
-      "text": "利率顺风占优：利率下行快过分派回落",
+      "rateTailwindBp": 0.3,
+      "y10Now": 1.517,
+      "y10YearAgo": 1.84,
+      "pointToPointBp": -32.3,
+      "ttmYieldMcap": 5.26,
+      "distYoYMedianPct": -0.39,
+      "distDragBp": -2.1,
+      "netBp": -1.7,
+      "dominant": "balanced",
+      "text": "利率顺风与分派拖累大致相抵",
       "method": "利率顺风 = −(近 1 年 10Y 日均 − 前 1 年日均)，与 TTM 分派同窗口；点对点（t vs t−365）仅作次要参考。分派拖累 = 市值加权 TTM 分派率 × 分派同比中位数。"
     },
     "sectors": [
       {
         "sector": "产业园",
         "nReits": 20,
-        "yieldMcap": 7.733,
-        "spreadBp": 620.9,
-        "spreadMedianBp": 516.6,
+        "yieldMcap": 7.842,
+        "spreadBp": 632.5,
+        "spreadMedianBp": 548.9,
         "pctFull": 100.0,
-        "historyDays": 1708,
+        "historyDays": 1709,
         "since": "2022-04-07",
         "shortHistory": false,
         "distYoYPct": 14.7,
@@ -3395,11 +3395,11 @@
       {
         "sector": "数据中心",
         "nReits": 2,
-        "yieldMcap": 6.925,
-        "spreadBp": 540.1,
-        "spreadMedianBp": 522.8,
-        "pctFull": 98.8,
-        "historyDays": 121,
+        "yieldMcap": 6.959,
+        "spreadBp": 544.2,
+        "spreadMedianBp": 526.3,
+        "pctFull": 100.0,
+        "historyDays": 122,
         "since": "2026-08-11",
         "shortHistory": true,
         "distYoYPct": null,
@@ -3411,27 +3411,27 @@
       {
         "sector": "仓储物流",
         "nReits": 11,
-        "yieldMcap": 5.598,
-        "spreadBp": 407.3,
-        "spreadMedianBp": 352.0,
-        "pctFull": 92.9,
-        "historyDays": 1709,
+        "yieldMcap": 5.471,
+        "spreadBp": 395.4,
+        "spreadMedianBp": 351.9,
+        "pctFull": 88.5,
+        "historyDays": 1710,
         "since": "2022-04-06",
         "shortHistory": false,
-        "distYoYPct": -7.3,
+        "distYoYPct": -16.2,
         "distYoYN": 6,
-        "distNDown": 4,
+        "distNDown": 5,
         "distState": "下滑",
         "valueTrap": true
       },
       {
         "sector": "消费",
         "nReits": 12,
-        "yieldMcap": 4.339,
-        "spreadBp": 281.5,
-        "spreadMedianBp": 264.8,
-        "pctFull": 86.7,
-        "historyDays": 857,
+        "yieldMcap": 4.359,
+        "spreadBp": 284.2,
+        "spreadMedianBp": 267.8,
+        "pctFull": 87.4,
+        "historyDays": 858,
         "since": "2024-08-05",
         "shortHistory": false,
         "distYoYPct": 5.8,
@@ -3443,11 +3443,11 @@
       {
         "sector": "保租房",
         "nReits": 8,
-        "yieldMcap": 2.939,
-        "spreadBp": 141.4,
-        "spreadMedianBp": 142.6,
-        "pctFull": 54.0,
-        "historyDays": 1193,
+        "yieldMcap": 2.938,
+        "spreadBp": 142.0,
+        "spreadMedianBp": 142.5,
+        "pctFull": 54.3,
+        "historyDays": 1194,
         "since": "2023-09-04",
         "shortHistory": false,
         "distYoYPct": -5.0,
@@ -3458,7 +3458,7 @@
       }
     ],
     "status": "ok",
-    "updated": "2026-12-11 02:30:39",
+    "updated": "2026-12-11 10:50:04",
     "source": "新浪 CN_MarketData 日收盘（不复权）· 东方财富 F10 分红送配详情 / 规模变动（季末份额）· 中债 10Y（macro_series.json，东财 RPTA_WEB_TREASURYYIELD）",
     "label": "产权利差 = 市值加权 TTM 分派率 − 中债 10Y",
     "pctNote": "默认显示滚动 3 年分位；2022 年以来全样本分位见悬浮提示（2022—2023H1 截面仅 2–6 只，早期噪音大）",
@@ -3471,17 +3471,21 @@
       "dists": {
         "ok": 56,
         "failed": [
-          "508068.SH",
+          "180101.SZ",
           "180503.SZ"
         ]
       },
       "units": {
-        "ok": 57,
+        "ok": 53,
         "failed": [
+          "508098.SH",
+          "180302.SZ",
+          "508027.SH",
+          "508068.SH",
           "508600.SH"
         ]
       },
-      "elapsedS": 222.1
+      "elapsedS": 258.0
     }
   },
   "operatingDisclosedIrr": {
