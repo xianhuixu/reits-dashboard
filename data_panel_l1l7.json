@@ -3458,7 +3458,7 @@
       }
     ],
     "status": "ok",
-    "updated": "2026-12-12 01:52:00",
+    "updated": "2026-12-12 02:21:35",
     "source": "新浪 CN_MarketData 日收盘（不复权）· 东方财富 F10 分红送配详情 / 规模变动（季末份额）· 中债 10Y（macro_series.json，东财 RPTA_WEB_TREASURYYIELD）",
     "label": "产权利差 = 市值加权 TTM 分派率 − 中债 10Y",
     "pctNote": "默认显示滚动 3 年分位；2022 年以来全样本分位见悬浮提示（2022—2023H1 截面仅 2–6 只，早期噪音大）",
@@ -3469,10 +3469,9 @@
         "failed": []
       },
       "dists": {
-        "ok": 56,
+        "ok": 57,
         "failed": [
-          "180503.SZ",
-          "508080.SH"
+          "180503.SZ"
         ]
       },
       "units": {
@@ -3481,7 +3480,7 @@
           "508600.SH"
         ]
       },
-      "elapsedS": 180.7
+      "elapsedS": 185.3
     }
   },
   "operatingDisclosedIrr": {
