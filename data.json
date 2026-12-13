@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12 18:56:59",
+ "updated": "2026-12-13 09:59:36",
  "lastTradeDate": "2026-12-11",
- "count": 64,
+ "count": 75,
  "sectors": [
   "产业园",
   "仓储物流",
@@ -477,13 +477,13 @@
    "volAnn": 17.2,
    "listDays": 500,
    "signals": {
-    "liquidity": 0,
+    "liquidity": 1,
     "sentiment": -1,
     "moneyflow": 1,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": 0,
+    "total": 1,
     "label": "中性"
    }
   },
@@ -516,13 +516,13 @@
    "volAnn": 16.6,
    "listDays": 500,
    "signals": {
-    "liquidity": -1,
+    "liquidity": 0,
     "sentiment": 0,
     "moneyflow": 0,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": -1,
+    "total": 0,
     "label": "中性"
    }
   },
@@ -1452,13 +1452,13 @@
    "volAnn": 12.8,
    "listDays": 500,
    "signals": {
-    "liquidity": -1,
+    "liquidity": 0,
     "sentiment": -2,
     "moneyflow": -1,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": -4,
+    "total": -3,
     "label": "中性"
    }
   },
@@ -2115,13 +2115,13 @@
    "volAnn": 22.6,
    "listDays": 486,
    "signals": {
-    "liquidity": -1,
+    "liquidity": -2,
     "sentiment": 0,
     "moneyflow": 1,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": 0,
+    "total": -1,
     "label": "中性"
    }
   },
@@ -2399,6 +2399,45 @@
    }
   },
   {
+   "code": "508039.SH",
+   "name": "创金合信首农产业园REIT",
+   "sector": "产业园",
+   "right": "产权",
+   "strategy": "周期型",
+   "close": 2.715,
+   "pct": -1.31,
+   "volume": 717400,
+   "amount": 1947741.0,
+   "ret5": -3.48,
+   "ret20": -9.14,
+   "ret60": -23.63,
+   "macd": {
+    "dif": -0.1043,
+    "dea": -0.1116,
+    "hist": 0.0146,
+    "cross": null
+   },
+   "rsi14": 23.7,
+   "pctRank": 0.0,
+   "devMA250": -33.9,
+   "amt5": 1373347.0,
+   "amt20": 6290979.0,
+   "amtRatio": 1.38,
+   "sinceIPO": -42.65,
+   "volAnn": 19.3,
+   "listDays": 336,
+   "signals": {
+    "liquidity": 2,
+    "sentiment": -2,
+    "moneyflow": 1,
+    "performance": 0,
+    "spread": 0,
+    "stockbond": 0,
+    "total": 1,
+    "label": "中性"
+   }
+  },
+  {
    "code": "508050.SH",
    "name": "华夏中核清洁能源REIT",
    "sector": "能源",
@@ -2434,6 +2473,45 @@
     "spread": 0,
     "stockbond": 0,
     "total": -1,
+    "label": "中性"
+   }
+  },
+  {
+   "code": "508006.SH",
+   "name": "富国首创水务REIT",
+   "sector": "市政环保",
+   "right": "经营权",
+   "strategy": "防御型",
+   "close": 3.276,
+   "pct": -0.33,
+   "volume": 1215700,
+   "amount": 3982633.2,
+   "ret5": -1.68,
+   "ret20": -0.79,
+   "ret60": -0.79,
+   "macd": {
+    "dif": -0.0111,
+    "dea": -0.0055,
+    "hist": -0.0112,
+    "cross": null
+   },
+   "rsi14": 29.5,
+   "pctRank": 0.6,
+   "devMA250": -7.48,
+   "amt5": 7191149.0,
+   "amt20": 4514101.0,
+   "amtRatio": 1.46,
+   "sinceIPO": -11.96,
+   "volAnn": 10.8,
+   "listDays": 500,
+   "signals": {
+    "liquidity": 1,
+    "sentiment": -2,
+    "moneyflow": 1,
+    "performance": 0,
+    "spread": 0,
+    "stockbond": 0,
+    "total": 0,
     "label": "中性"
    }
   },
@@ -2477,6 +2555,45 @@
    }
   },
   {
+   "code": "508059.SH",
+   "name": "华泰三峡新能源REIT",
+   "sector": "能源",
+   "right": "经营权",
+   "strategy": "防御型",
+   "close": 7.46,
+   "pct": -9.19,
+   "volume": 868000,
+   "amount": 6475280.0,
+   "ret5": -7.91,
+   "ret20": -8.32,
+   "ret60": -7.98,
+   "macd": {
+    "dif": -0.041,
+    "dea": -0.0086,
+    "hist": -0.0647,
+    "cross": "death"
+   },
+   "rsi14": 16.3,
+   "pctRank": 0.0,
+   "devMA250": null,
+   "amt5": 9135539.0,
+   "amt20": 10558496.0,
+   "amtRatio": 1.28,
+   "sinceIPO": -6.96,
+   "volAnn": 16.4,
+   "listDays": 85,
+   "signals": {
+    "liquidity": 2,
+    "sentiment": -2,
+    "moneyflow": 1,
+    "performance": 0,
+    "spread": 0,
+    "stockbond": 0,
+    "total": 1,
+    "label": "中性"
+   }
+  },
+  {
    "code": "508060.SH",
    "name": "南方万国数据中心REIT",
    "sector": "数据中心",
@@ -2514,6 +2631,318 @@
     "total": 2,
     "label": "中性"
    }
+  },
+  {
+   "code": "508003.SH",
+   "name": "中金联东科技创新产业园REIT",
+   "sector": "产业园",
+   "right": "产权",
+   "strategy": "周期型",
+   "close": 2.527,
+   "pct": -0.12,
+   "volume": 137100,
+   "amount": 346451.7,
+   "ret5": -0.75,
+   "ret20": -9.46,
+   "ret60": -20.03,
+   "macd": {
+    "dif": -0.0889,
+    "dea": -0.0985,
+    "hist": 0.0193,
+    "cross": null
+   },
+   "rsi14": 30.5,
+   "pctRank": 0.0,
+   "devMA250": -28.73,
+   "amt5": 789741.0,
+   "amt20": 3165173.0,
+   "amtRatio": 0.92,
+   "sinceIPO": -21.81,
+   "volAnn": 17.9,
+   "listDays": 500,
+   "signals": {
+    "liquidity": -1,
+    "sentiment": -1,
+    "moneyflow": 0,
+    "performance": 0,
+    "spread": 0,
+    "stockbond": 0,
+    "total": -2,
+    "label": "中性"
+   }
+  },
+  {
+   "code": "508022.SH",
+   "name": "博时津开科工产业园REIT",
+   "sector": "产业园",
+   "right": "产权",
+   "strategy": "周期型",
+   "close": 2.314,
+   "pct": -0.9,
+   "volume": 1115200,
+   "amount": 2580572.8,
+   "ret5": -1.32,
+   "ret20": -0.52,
+   "ret60": -5.93,
+   "macd": {
+    "dif": -0.0157,
+    "dea": -0.021,
+    "hist": 0.0105,
+    "cross": null
+   },
+   "rsi14": 43.7,
+   "pctRank": 1.2,
+   "devMA250": -22.96,
+   "amt5": 2357083.0,
+   "amt20": 2417773.0,
+   "amtRatio": 0.65,
+   "sinceIPO": -6.24,
+   "volAnn": 19.4,
+   "listDays": 500,
+   "signals": {
+    "liquidity": -1,
+    "sentiment": -1,
+    "moneyflow": -2,
+    "performance": 0,
+    "spread": 0,
+    "stockbond": 0,
+    "total": -4,
+    "label": "中性"
+   }
+  },
+  {
+   "code": "508020.SH",
+   "name": "东方红隧道股份高速公路REIT",
+   "sector": "高速公路",
+   "right": "经营权",
+   "strategy": "周期型",
+   "close": 4.642,
+   "pct": 0.09,
+   "volume": 242900,
+   "amount": 1127541.8,
+   "ret5": 0.48,
+   "ret20": 0.48,
+   "ret60": -9.97,
+   "macd": {
+    "dif": -0.0157,
+    "dea": -0.0229,
+    "hist": 0.0145,
+    "cross": null
+   },
+   "rsi14": 46.2,
+   "pctRank": 16.5,
+   "devMA250": null,
+   "amt5": 3255459.0,
+   "amt20": 3845864.0,
+   "amtRatio": 0.63,
+   "sinceIPO": -9.86,
+   "volAnn": 15.1,
+   "listDays": 158,
+   "signals": {
+    "liquidity": 0,
+    "sentiment": 0,
+    "moneyflow": -2,
+    "performance": 0,
+    "spread": 0,
+    "stockbond": 0,
+    "total": -2,
+    "label": "中性"
+   }
+  },
+  {
+   "code": "508048.SH",
+   "name": "华安外高桥仓储物流REIT",
+   "sector": "仓储物流",
+   "right": "产权",
+   "strategy": "周期型",
+   "close": 2.992,
+   "pct": 2.68,
+   "volume": 757700,
+   "amount": 2267038.4,
+   "ret5": 4.43,
+   "ret20": 3.57,
+   "ret60": 1.56,
+   "macd": {
+    "dif": 0.0012,
+    "dea": -0.0165,
+    "hist": 0.0354,
+    "cross": null
+   },
+   "rsi14": 63.1,
+   "pctRank": 16.6,
+   "devMA250": -9.14,
+   "amt5": 1483866.0,
+   "amt20": 2036967.0,
+   "amtRatio": 0.72,
+   "sinceIPO": -0.86,
+   "volAnn": 19.6,
+   "listDays": 476,
+   "signals": {
+    "liquidity": -2,
+    "sentiment": 2,
+    "moneyflow": -1,
+    "performance": 0,
+    "spread": 0,
+    "stockbond": 0,
+    "total": -1,
+    "label": "中性"
+   }
+  },
+  {
+   "code": "508078.SH",
+   "name": "中航易商仓储物流REIT",
+   "sector": "仓储物流",
+   "right": "产权",
+   "strategy": "周期型",
+   "close": 1.864,
+   "pct": 0.49,
+   "volume": 1901300,
+   "amount": 3544023.2,
+   "ret5": 0.65,
+   "ret20": 1.19,
+   "ret60": 0.16,
+   "macd": {
+    "dif": -0.0164,
+    "dea": -0.0216,
+    "hist": 0.0104,
+    "cross": null
+   },
+   "rsi14": 47.2,
+   "pctRank": 6.4,
+   "devMA250": -22.94,
+   "amt5": 1981406.0,
+   "amt20": 3107342.0,
+   "amtRatio": 0.71,
+   "sinceIPO": -38.48,
+   "volAnn": 17.9,
+   "listDays": 455,
+   "signals": {
+    "liquidity": -1,
+    "sentiment": 0,
+    "moneyflow": -1,
+    "performance": 0,
+    "spread": 0,
+    "stockbond": 0,
+    "total": -2,
+    "label": "中性"
+   }
+  },
+  {
+   "code": "508082.SH",
+   "name": "中金唯品会奥莱REIT",
+   "sector": "消费",
+   "right": "产权",
+   "strategy": "周期型",
+   "close": 3.99,
+   "pct": -0.3,
+   "volume": 96500,
+   "amount": 385035.0,
+   "ret5": 0.48,
+   "ret20": -0.99,
+   "ret60": 3.21,
+   "macd": {
+    "dif": -0.0057,
+    "dea": -0.0064,
+    "hist": 0.0012,
+    "cross": null
+   },
+   "rsi14": 48.5,
+   "pctRank": 16.6,
+   "devMA250": -5.26,
+   "amt5": 2116195.0,
+   "amt20": 3292432.0,
+   "amtRatio": 0.48,
+   "sinceIPO": -9.59,
+   "volAnn": 13.2,
+   "listDays": 301,
+   "signals": {
+    "liquidity": -1,
+    "sentiment": 0,
+    "moneyflow": -2,
+    "performance": 0,
+    "spread": 0,
+    "stockbond": 0,
+    "total": -3,
+    "label": "中性"
+   }
+  },
+  {
+   "code": "508087.SH",
+   "name": "国泰海通济南能源供热REIT",
+   "sector": "市政环保",
+   "right": "经营权",
+   "strategy": "防御型",
+   "close": 10.415,
+   "pct": -0.38,
+   "volume": 211100,
+   "amount": 2198606.5,
+   "ret5": 0.49,
+   "ret20": 0.21,
+   "ret60": -2.66,
+   "macd": {
+    "dif": -0.0014,
+    "dea": -0.008,
+    "hist": 0.0132,
+    "cross": null
+   },
+   "rsi14": 50.1,
+   "pctRank": 7.2,
+   "devMA250": -4.61,
+   "amt5": 2177803.0,
+   "amt20": 2659582.0,
+   "amtRatio": 0.88,
+   "sinceIPO": 7.11,
+   "volAnn": 16.3,
+   "listDays": 444,
+   "signals": {
+    "liquidity": -1,
+    "sentiment": 0,
+    "moneyflow": -1,
+    "performance": 0,
+    "spread": 0,
+    "stockbond": 0,
+    "total": -2,
+    "label": "中性"
+   }
+  },
+  {
+   "code": "508090.SH",
+   "name": "中银中外运仓储物流REIT",
+   "sector": "仓储物流",
+   "right": "产权",
+   "strategy": "周期型",
+   "close": 3.527,
+   "pct": 1.97,
+   "volume": 1755100,
+   "amount": 6190237.7,
+   "ret5": 3.7,
+   "ret20": 5.69,
+   "ret60": 8.19,
+   "macd": {
+    "dif": 0.0277,
+    "dea": 0.0084,
+    "hist": 0.0385,
+    "cross": null
+   },
+   "rsi14": 70.0,
+   "pctRank": 29.0,
+   "devMA250": -6.9,
+   "amt5": 8732504.0,
+   "amt20": 6689360.0,
+   "amtRatio": 1.45,
+   "sinceIPO": -10.23,
+   "volAnn": 15.9,
+   "listDays": 334,
+   "signals": {
+    "liquidity": 2,
+    "sentiment": 1,
+    "moneyflow": 1,
+    "performance": 0,
+    "spread": 0,
+    "stockbond": 0,
+    "total": 4,
+    "label": "中性"
+   }
   }
  ],
  "marketIndex": {
@@ -2524,7 +2953,7 @@
  },
  "cycle": {
   "_comment": "四大周期与美林时钟判定（月度手动更新）。bond10y 用于利差因子打分；cycles 各阶段可选：早期/中期/晚期/筑底/启动等；clock 为当前美林时钟象限",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "bond10y": 1.52,
   "pm": {
    "pmi": 49.2,
@@ -2627,7 +3056,7 @@
     "y10": "东方财富数据中心 RPTA_WEB_TREASURYYIELD · EMM00166466 中国国债收益率10年（中债口径）",
     "pmi": "东方财富数据中心 RPT_ECONOMY_PMI · 制造业 PMI 总指数（国家统计局；该接口无新订单分项）"
    },
-   "computedAt": "2026-12-12",
+   "computedAt": "2026-12-13",
    "status": "ok",
    "asOf": "2026-12-11",
    "y10": 1.5173,
@@ -3332,7 +3761,7 @@
     "basis": "滚动 3 年分位（市值加权），60 个交易日",
     "met": false,
     "source": "data_panel_l1l7.json.propertySpread（scripts/build_spread.py）",
-    "note": "新浪/东财取数覆盖不足（价格 58/58，分派 52/58），沿用缓存"
+    "note": "新浪/东财取数覆盖不足（价格 58/58，分派 49/58），沿用缓存"
    },
    "asOf": "2026-12-11",
    "rentLeg": {
@@ -3365,7 +3794,7 @@
     "tsf": "live",
     "gdp": "live"
    },
-   "computedAt": "2026-12-12",
+   "computedAt": "2026-12-13",
    "status": "ok",
    "label": null,
    "asOf": "2026-04",
@@ -3534,7 +3963,7 @@
   "items": [
    {
     "name": "资金中枢抬升",
-    "value": "60/250日成交额比 0.75",
+    "value": "60/250日成交额比 0.77",
     "ok": false,
     "desc": "流动性过剩溢出至 REITs 市场的直接证据"
    },
@@ -3546,7 +3975,7 @@
    },
    {
     "name": "估值分位抬升",
-    "value": "全市场历史分位均值 18%",
+    "value": "全市场历史分位均值 16%",
     "ok": false,
     "desc": "价格系统性站上历史中枢是重估的结果验证"
    }
@@ -3554,11 +3983,11 @@
  },
  "stratSignals": {
   "防御型": {
-   "avg": 0.7,
+   "avg": 0.6,
    "label": "中性"
   },
   "周期型": {
-   "avg": -1.2,
+   "avg": -1.1,
    "label": "中性"
   },
   "扩张型": {
