@@ -2238,228 +2238,228 @@
     },
     {
       "date": "2026-07-03",
-      "ttmYield": 4.395,
+      "ttmYield": 4.394,
       "y10": 1.746,
-      "spread": 2.6492,
-      "pctile": 0.7703,
-      "pctileFull": 0.8377,
-      "n": 46
+      "spread": 2.6472,
+      "pctile": 0.7662,
+      "pctileFull": 0.8348,
+      "n": 45
     },
     {
       "date": "2026-07-10",
-      "ttmYield": 4.408,
+      "ttmYield": 4.407,
       "y10": 1.74,
-      "spread": 2.6684,
+      "spread": 2.6673,
       "pctile": 0.7827,
       "pctileFull": 0.8472,
-      "n": 46
+      "n": 45
     },
     {
       "date": "2026-07-17",
-      "ttmYield": 4.435,
+      "ttmYield": 4.433,
       "y10": 1.74,
-      "spread": 2.6948,
-      "pctile": 0.7978,
-      "pctileFull": 0.8585,
-      "n": 46
+      "spread": 2.6929,
+      "pctile": 0.7964,
+      "pctileFull": 0.8576,
+      "n": 45
     },
     {
       "date": "2026-07-24",
-      "ttmYield": 4.513,
+      "ttmYield": 4.509,
       "y10": 1.728,
-      "spread": 2.7845,
-      "pctile": 0.8391,
-      "pctileFull": 0.8879,
-      "n": 46
+      "spread": 2.7811,
+      "pctile": 0.8363,
+      "pctileFull": 0.886,
+      "n": 45
     },
     {
       "date": "2026-07-31",
-      "ttmYield": 4.506,
+      "ttmYield": 4.501,
       "y10": 1.714,
-      "spread": 2.7918,
+      "spread": 2.7872,
       "pctile": 0.8377,
       "pctileFull": 0.8875,
-      "n": 46
+      "n": 45
     },
     {
       "date": "2026-08-07",
-      "ttmYield": 4.805,
+      "ttmYield": 4.799,
       "y10": 1.711,
-      "spread": 3.094,
-      "pctile": 0.956,
-      "pctileFull": 0.9696,
-      "n": 47
+      "spread": 3.0872,
+      "pctile": 0.9546,
+      "pctileFull": 0.9687,
+      "n": 46
     },
     {
       "date": "2026-08-14",
-      "ttmYield": 4.825,
+      "ttmYield": 4.818,
       "y10": 1.696,
-      "spread": 3.1289,
+      "spread": 3.1216,
       "pctile": 0.9574,
       "pctileFull": 0.9707,
-      "n": 50
+      "n": 49
     },
     {
       "date": "2026-08-21",
-      "ttmYield": 4.669,
+      "ttmYield": 4.662,
       "y10": 1.684,
-      "spread": 2.9855,
-      "pctile": 0.9037,
-      "pctileFull": 0.9342,
-      "n": 50
+      "spread": 2.978,
+      "pctile": 0.8982,
+      "pctileFull": 0.9305,
+      "n": 49
     },
     {
       "date": "2026-08-28",
-      "ttmYield": 4.691,
+      "ttmYield": 4.686,
       "y10": 1.695,
-      "spread": 2.996,
-      "pctile": 0.9051,
-      "pctileFull": 0.9355,
-      "n": 52
+      "spread": 2.9912,
+      "pctile": 0.9023,
+      "pctileFull": 0.9336,
+      "n": 51
     },
     {
       "date": "2026-09-04",
-      "ttmYield": 4.84,
+      "ttmYield": 4.835,
       "y10": 1.68,
-      "spread": 3.1592,
-      "pctile": 0.9615,
-      "pctileFull": 0.9739,
-      "n": 53
+      "spread": 3.1544,
+      "pctile": 0.9601,
+      "pctileFull": 0.973,
+      "n": 52
     },
     {
       "date": "2026-09-11",
-      "ttmYield": 4.844,
+      "ttmYield": 4.838,
       "y10": 1.69,
-      "spread": 3.1541,
+      "spread": 3.1486,
       "pctile": 0.9532,
       "pctileFull": 0.9685,
-      "n": 53
+      "n": 52
     },
     {
       "date": "2026-09-18",
-      "ttmYield": 4.869,
+      "ttmYield": 4.865,
       "y10": 1.682,
-      "spread": 3.1875,
-      "pctile": 0.9615,
-      "pctileFull": 0.9742,
-      "n": 53
+      "spread": 3.1827,
+      "pctile": 0.9601,
+      "pctileFull": 0.9732,
+      "n": 52
     },
     {
       "date": "2026-09-24",
-      "ttmYield": 4.862,
+      "ttmYield": 4.858,
       "y10": 1.674,
-      "spread": 3.188,
-      "pctile": 0.9574,
-      "pctileFull": 0.9715,
-      "n": 53
+      "spread": 3.1839,
+      "pctile": 0.956,
+      "pctileFull": 0.9706,
+      "n": 52
     },
     {
       "date": "2026-09-30",
-      "ttmYield": 4.826,
+      "ttmYield": 4.821,
       "y10": 1.682,
-      "spread": 3.1439,
+      "spread": 3.139,
       "pctile": 0.9421,
       "pctileFull": 0.9615,
-      "n": 53
+      "n": 52
     },
     {
       "date": "2026-10-09",
-      "ttmYield": 4.896,
+      "ttmYield": 4.892,
       "y10": 1.686,
-      "spread": 3.2099,
-      "pctile": 0.9629,
-      "pctileFull": 0.9753,
-      "n": 53
+      "spread": 3.2051,
+      "pctile": 0.9615,
+      "pctileFull": 0.9744,
+      "n": 52
     },
     {
       "date": "2026-10-16",
-      "ttmYield": 4.829,
+      "ttmYield": 4.824,
       "y10": 1.648,
-      "spread": 3.1809,
+      "spread": 3.1763,
       "pctile": 0.9491,
       "pctileFull": 0.9663,
-      "n": 53
+      "n": 52
     },
     {
       "date": "2026-10-23",
-      "ttmYield": 4.778,
+      "ttmYield": 4.773,
       "y10": 1.64,
-      "spread": 3.1378,
-      "pctile": 0.9285,
-      "pctileFull": 0.9529,
-      "n": 53
+      "spread": 3.133,
+      "pctile": 0.9271,
+      "pctileFull": 0.9519,
+      "n": 52
     },
     {
       "date": "2026-10-30",
-      "ttmYield": 4.892,
+      "ttmYield": 4.887,
       "y10": 1.65,
-      "spread": 3.2424,
+      "spread": 3.2367,
       "pctile": 0.967,
       "pctileFull": 0.9783,
-      "n": 53
+      "n": 52
     },
     {
       "date": "2026-11-06",
-      "ttmYield": 4.99,
+      "ttmYield": 4.951,
       "y10": 1.587,
-      "spread": 3.4032,
+      "spread": 3.3646,
       "pctile": 0.9684,
       "pctileFull": 0.9793,
-      "n": 53
+      "n": 52
     },
     {
       "date": "2026-11-13",
-      "ttmYield": 5.045,
+      "ttmYield": 5.004,
       "y10": 1.612,
-      "spread": 3.4332,
-      "pctile": 0.9684,
-      "pctileFull": 0.9794,
-      "n": 53
+      "spread": 3.3915,
+      "pctile": 0.9656,
+      "pctileFull": 0.9776,
+      "n": 52
     },
     {
       "date": "2026-11-20",
-      "ttmYield": 4.912,
+      "ttmYield": 4.856,
       "y10": 1.58,
-      "spread": 3.3321,
-      "pctile": 0.9546,
-      "pctileFull": 0.9706,
-      "n": 53
+      "spread": 3.276,
+      "pctile": 0.9532,
+      "pctileFull": 0.9697,
+      "n": 52
     },
     {
       "date": "2026-11-27",
-      "ttmYield": 4.953,
+      "ttmYield": 4.898,
       "y10": 1.597,
-      "spread": 3.3557,
+      "spread": 3.3005,
       "pctile": 0.9546,
       "pctileFull": 0.9707,
-      "n": 53
+      "n": 52
     },
     {
       "date": "2026-12-04",
-      "ttmYield": 5.191,
+      "ttmYield": 5.137,
       "y10": 1.558,
-      "spread": 3.6334,
-      "pctile": 0.9917,
-      "pctileFull": 0.9947,
-      "n": 53
+      "spread": 3.5787,
+      "pctile": 0.9876,
+      "pctileFull": 0.9921,
+      "n": 52
     },
     {
       "date": "2026-12-11",
-      "ttmYield": 5.259,
+      "ttmYield": 5.205,
       "y10": 1.517,
-      "spread": 3.7413,
-      "pctile": 1.0,
-      "pctileFull": 1.0,
-      "n": 53
+      "spread": 3.6873,
+      "pctile": 0.9972,
+      "pctileFull": 0.9982,
+      "n": 52
     },
     {
-      "date": "2026-12-15",
-      "ttmYield": 5.336,
-      "y10": 1.501,
-      "spread": 3.8354,
+      "date": "2026-12-16",
+      "ttmYield": 5.309,
+      "y10": 1.502,
+      "spread": 3.8071,
       "pctile": 1.0,
       "pctileFull": 1.0,
-      "n": 53
+      "n": 52
     }
   ],
   "operatingIrrSeries": [
@@ -3000,10 +3000,10 @@
     ]
   },
   "propertySpread": {
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16",
     "coverage": {
-      "included": 53,
-      "mcapWeighted": 53,
+      "included": 52,
+      "mcapWeighted": 52,
       "universe": 58,
       "excluded": [
         {
@@ -3026,11 +3026,11 @@
       ]
     },
     "latest": {
-      "ttmYieldMcap": 5.336,
-      "ttmYieldMedian": 5.759,
-      "y10": 1.501,
-      "spreadBp": 383.5,
-      "spreadMedianBp": 425.8,
+      "ttmYieldMcap": 5.309,
+      "ttmYieldMedian": 5.74,
+      "y10": 1.502,
+      "spreadBp": 380.7,
+      "spreadMedianBp": 423.9,
       "pctRolling3y": 100.0,
       "pctFull": 100.0,
       "pctSinceN10": 100.0,
@@ -3039,20 +3039,20 @@
       "defaultPct": "pctRolling3y"
     },
     "gate60d": {
-      "pctileChangePP": 8.0,
-      "from": "2026-09-14",
-      "to": "2026-12-15",
+      "pctileChangePP": 7.7,
+      "from": "2026-09-15",
+      "to": "2026-12-16",
       "basis": "滚动 3 年分位（市值加权），60 个交易日"
     },
     "distYoY": {
-      "asOf": "2026-12-15",
-      "yearAgo": "2025-12-15",
+      "asOf": "2026-12-16",
+      "yearAgo": "2025-12-16",
       "n": 35,
-      "medianPct": 2.25,
+      "medianPct": -0.39,
       "nDown": 14,
-      "nUp": 18,
+      "nUp": 17,
       "tolerancePct": 2.0,
-      "state": "增长",
+      "state": "企稳",
       "method": "TTM 对 TTM（每只 t 与 t−365 天的 TTM 分派；两端均有值 = 分派记录满一年）· 截面中位数（市值加权会被新发大盘首年分派带偏）· ±2% 容差",
       "bySector": [
         {
@@ -3070,17 +3070,17 @@
           "state": "下滑"
         },
         {
+          "sector": "产业园",
+          "n": 15,
+          "medianPct": -1.0,
+          "nDown": 7,
+          "state": "企稳"
+        },
+        {
           "sector": "消费",
           "n": 8,
           "medianPct": 5.8,
           "nDown": 0,
-          "state": "增长"
-        },
-        {
-          "sector": "产业园",
-          "n": 15,
-          "medianPct": 14.7,
-          "nDown": 7,
           "state": "增长"
         }
       ],
@@ -3092,14 +3092,6 @@
           "ttmNow": 0.10638,
           "ttmYearAgo": 0.18744,
           "yoyPct": -43.25
-        },
-        {
-          "code": "180101.SZ",
-          "name": "博时招商蛇口产业园REIT",
-          "sector": "产业园",
-          "ttmNow": 0.0593,
-          "ttmYearAgo": 0.0882,
-          "yoyPct": -32.77
         },
         {
           "code": "180301.SZ",
@@ -3158,6 +3150,14 @@
           "yoyPct": -13.96
         },
         {
+          "code": "180101.SZ",
+          "name": "博时招商蛇口产业园REIT",
+          "sector": "产业园",
+          "ttmNow": 0.0775,
+          "ttmYearAgo": 0.0882,
+          "yoyPct": -12.13
+        },
+        {
           "code": "508077.SH",
           "name": "华夏基金华润有巢租赁住房REIT",
           "sector": "保租房",
@@ -3196,6 +3196,14 @@
           "ttmNow": 0.1453,
           "ttmYearAgo": 0.15162,
           "yoyPct": -4.17
+        },
+        {
+          "code": "508022.SH",
+          "name": "博时津开科工产业园REIT",
+          "sector": "产业园",
+          "ttmNow": 0.1566,
+          "ttmYearAgo": 0.15824,
+          "yoyPct": -1.04
         },
         {
           "code": "180502.SZ",
@@ -3334,14 +3342,6 @@
           "yoyPct": 31.99
         },
         {
-          "code": "508022.SH",
-          "name": "博时津开科工产业园REIT",
-          "sector": "产业园",
-          "ttmNow": 0.1566,
-          "ttmYearAgo": 0.1161,
-          "yoyPct": 34.88
-        },
-        {
           "code": "508099.SH",
           "name": "建信中关村产业园REIT",
           "sector": "产业园",
@@ -3369,46 +3369,46 @@
     },
     "rentVsRate": {
       "status": "ok",
-      "asOf": "2026-12-15",
-      "y10Avg1y": 1.731,
+      "asOf": "2026-12-16",
+      "y10Avg1y": 1.73,
       "y10AvgPrev1y": 1.738,
-      "rateTailwindBp": 0.6,
-      "y10Now": 1.501,
-      "y10YearAgo": 1.849,
-      "pointToPointBp": -34.8,
-      "ttmYieldMcap": 5.34,
-      "distYoYMedianPct": 2.25,
-      "distDragBp": 12.0,
-      "netBp": 12.6,
-      "dominant": "rate",
-      "text": "利率顺风占优：利率下行快过分派回落",
+      "rateTailwindBp": 0.8,
+      "y10Now": 1.502,
+      "y10YearAgo": 1.846,
+      "pointToPointBp": -34.4,
+      "ttmYieldMcap": 5.31,
+      "distYoYMedianPct": -0.39,
+      "distDragBp": -2.1,
+      "netBp": -1.3,
+      "dominant": "balanced",
+      "text": "利率顺风与分派拖累大致相抵",
       "method": "利率顺风 = −(近 1 年 10Y 日均 − 前 1 年日均)，与 TTM 分派同窗口；点对点（t vs t−365）仅作次要参考。分派拖累 = 市值加权 TTM 分派率 × 分派同比中位数。"
     },
     "sectors": [
       {
         "sector": "产业园",
-        "nReits": 20,
-        "yieldMcap": 7.988,
-        "spreadBp": 648.7,
-        "spreadMedianBp": 557.6,
+        "nReits": 19,
+        "yieldMcap": 7.937,
+        "spreadBp": 643.5,
+        "spreadMedianBp": 538.9,
         "pctFull": 100.0,
-        "historyDays": 1713,
+        "historyDays": 1714,
         "since": "2022-04-07",
         "shortHistory": false,
-        "distYoYPct": 14.7,
+        "distYoYPct": -1.0,
         "distYoYN": 15,
         "distNDown": 7,
-        "distState": "增长",
+        "distState": "企稳",
         "valueTrap": false
       },
       {
         "sector": "数据中心",
         "nReits": 2,
-        "yieldMcap": 6.936,
-        "spreadBp": 543.5,
-        "spreadMedianBp": 526.0,
-        "pctFull": 97.6,
-        "historyDays": 126,
+        "yieldMcap": 6.962,
+        "spreadBp": 546.0,
+        "spreadMedianBp": 528.1,
+        "pctFull": 100.0,
+        "historyDays": 127,
         "since": "2026-08-11",
         "shortHistory": true,
         "distYoYPct": null,
@@ -3420,11 +3420,11 @@
       {
         "sector": "仓储物流",
         "nReits": 11,
-        "yieldMcap": 5.577,
-        "spreadBp": 407.6,
-        "spreadMedianBp": 347.9,
-        "pctFull": 93.0,
-        "historyDays": 1714,
+        "yieldMcap": 5.594,
+        "spreadBp": 409.2,
+        "spreadMedianBp": 347.8,
+        "pctFull": 93.2,
+        "historyDays": 1715,
         "since": "2022-04-06",
         "shortHistory": false,
         "distYoYPct": -7.3,
@@ -3436,11 +3436,11 @@
       {
         "sector": "消费",
         "nReits": 12,
-        "yieldMcap": 4.472,
-        "spreadBp": 297.1,
-        "spreadMedianBp": 277.1,
-        "pctFull": 89.2,
-        "historyDays": 862,
+        "yieldMcap": 4.465,
+        "spreadBp": 296.3,
+        "spreadMedianBp": 278.1,
+        "pctFull": 88.5,
+        "historyDays": 863,
         "since": "2024-08-05",
         "shortHistory": false,
         "distYoYPct": 5.8,
@@ -3452,11 +3452,11 @@
       {
         "sector": "保租房",
         "nReits": 8,
-        "yieldMcap": 2.928,
-        "spreadBp": 142.7,
-        "spreadMedianBp": 144.5,
-        "pctFull": 54.9,
-        "historyDays": 1198,
+        "yieldMcap": 2.933,
+        "spreadBp": 143.1,
+        "spreadMedianBp": 145.1,
+        "pctFull": 55.7,
+        "historyDays": 1199,
         "since": "2023-09-04",
         "shortHistory": false,
         "distYoYPct": -5.0,
@@ -3467,7 +3467,7 @@
       }
     ],
     "status": "ok",
-    "updated": "2026-12-16 04:15:16",
+    "updated": "2026-12-16 10:50:12",
     "source": "新浪 CN_MarketData 日收盘（不复权）· 东方财富 F10 分红送配详情 / 规模变动（季末份额）· 中债 10Y（macro_series.json，东财 RPTA_WEB_TREASURYYIELD）",
     "label": "产权利差 = 市值加权 TTM 分派率 − 中债 10Y",
     "pctNote": "默认显示滚动 3 年分位；2022 年以来全样本分位见悬浮提示（2022—2023H1 截面仅 2–6 只，早期噪音大）",
@@ -3478,22 +3478,18 @@
         "failed": []
       },
       "dists": {
-        "ok": 55,
+        "ok": 57,
         "failed": [
-          "180103.SZ",
-          "180503.SZ",
-          "508002.SH"
+          "508010.SH"
         ]
       },
       "units": {
-        "ok": 55,
+        "ok": 57,
         "failed": [
-          "508091.SH",
-          "508092.SH",
           "508600.SH"
         ]
       },
-      "elapsedS": 262.4
+      "elapsedS": 208.2
     }
   },
   "operatingDisclosedIrr": {
