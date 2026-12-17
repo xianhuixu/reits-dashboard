@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T20:55:25+08:00",
+  "checkedAt": "2026-12-17T09:49:36+08:00",
   "lastSuccessAt": "2026-11-10T09:47:32+08:00",
   "status": "ok",
   "schedule": "本机每日09:47/18:47（Scrapling StealthyFetcher）",
@@ -11,7 +11,7 @@
       "name": "中国招标投标公共服务平台（新站，Scrapling本机抓取）",
       "status": "failed",
       "count": 0,
-      "checkedAt": "2026-12-16T20:55:25+08:00",
+      "checkedAt": "2026-12-17T09:49:36+08:00",
       "lastSuccessAt": null,
       "latestBulletinDate": null
     },
@@ -574,16 +574,6 @@
       "summary": "来源：中国招标投标公共服务平台（江苏省 中标候选人公示 按20号令规范发布）",
       "media": "中国招标投标公共服务平台",
       "url": "https://ctbpsp.com/#/bulletinList?keyWords=%E5%8D%97%E4%BA%AC%E6%9C%BA%E7%94%B5%E4%BA%A7%E4%B8%9A%EF%BC%88%E9%9B%86%E5%9B%A2%EF%BC%89%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E6%96%B0%E5%B7%A5REITS2026%E5%B9%B4%E5%BA%A6%E8%B4%A2%E4%BA%A7%E4%BF%9D",
-      "tag": "招投标",
-      "source": "ctbpsp"
-    },
-    {
-      "code": "ctb_10d86eb12cc7",
-      "date": "2026-09-17",
-      "title": "REITs资源整合的股权（资产）转让评估服务项目采购公告",
-      "summary": "来源：中国招标投标公共服务平台（浙江省 招标公告 按20号令规范发布）",
-      "media": "中国招标投标公共服务平台",
-      "url": "https://ctbpsp.com/#/bulletinList?keyWords=REITs%E8%B5%84%E6%BA%90%E6%95%B4%E5%90%88%E7%9A%84%E8%82%A1%E6%9D%83%EF%BC%88%E8%B5%84%E4%BA%A7%EF%BC%89%E8%BD%AC%E8%AE%A9%E8%AF%84%E4%BC%B0%E6%9C%8D%E5%8A%A1%E9%A1%B9%E7%9B%AE%E9%87%87%E8%B4%AD%E5%85%AC%E5%91%8A",
       "tag": "招投标",
       "source": "ctbpsp"
     }
