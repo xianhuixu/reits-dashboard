@@ -828,7 +828,40 @@ table tbody tr:hover td { background:var(--panel2); }
 #newsFeed .news-item { padding-top:20px; padding-bottom:20px; }
 .news-title { font-size:15px; line-height:1.65; }
 footer { color:var(--tx3); line-height:1.9; padding-top:28px; }
-.foot-quote { max-width:760px; margin:20px auto 0; opacity:.85; }
+/* 页底书摘与研究数据说明分开，折叠时仅保留书签。 */
+#foot .foot-quote {
+  display:block; max-width:680px; margin:18px auto 0; padding:0;
+  scroll-margin-bottom:calc(24px + env(safe-area-inset-bottom));
+}
+.foot-quote summary {
+  display:flex; width:fit-content; align-items:center; gap:9px; min-height:44px;
+  margin:auto; padding:0 14px; list-style:none; cursor:pointer; border-radius:8px;
+  color:var(--tx2); font-size:13px; letter-spacing:.18em;
+}
+.foot-quote summary::-webkit-details-marker { display:none; }
+.foot-quote summary svg { color:var(--gold); }
+.foot-quote summary::after {
+  content:""; width:6px; height:6px; margin:-3px 0 0 2px;
+  border:solid currentColor; border-width:0 1.5px 1.5px 0; transform:rotate(45deg);
+}
+.foot-quote[open] summary::after { transform:rotate(225deg); margin-top:3px; }
+.foot-quote summary:hover { background:var(--panel); color:var(--tx); }
+.foot-quote summary:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.foot-quote figure { margin:12px 0 0; padding:0 clamp(4px,2vw,24px); text-align:left; }
+.foot-quote blockquote { margin:0; }
+.foot-quote blockquote p {
+  font:normal 16px/2 "Songti SC", "STSong", "Noto Serif CJK SC", "SimSun", serif;
+  color:var(--tx2); text-wrap:pretty;
+}
+.foot-quote p + p { margin-top:.6em; }
+.foot-quote blockquote p:last-child { text-wrap:balance; }
+.foot-quote strong { color:var(--tx); font-weight:600; }
+.foot-quote figcaption { margin-top:18px; color:var(--tx2); font-size:13px; text-align:right; }
+.foot-quote figcaption::before {
+  content:""; display:inline-block; width:26px; height:1px; background:var(--gold);
+  vertical-align:middle; margin-right:10px;
+}
+.foot-quote cite { font-style:normal; }
 @media (max-width:1023px) {
   .market-lead { grid-template-columns:1fr; }
   .lead-trend { min-height:310px; }
@@ -892,7 +925,11 @@ html[data-theme="light"] {
 #sidebar { background:var(--panel); color:var(--tx); padding-top:24px; border-right:1px solid var(--line); }
 .workspace-brand { color:var(--tx); gap:11px; margin:0 6px 35px; }
 .workspace-brand b { font:700 24px/1.1 var(--font-latin); letter-spacing:-.7px; }
-.workspace-brand small { color:var(--tx3); margin-top:3px; letter-spacing:1px; }
+.workspace-brand small { color:var(--tx2); margin-top:4px; font-size:11.5px; letter-spacing:.35px; white-space:nowrap; }
+@media (min-width:768px) and (max-width:1200px) {
+  .workspace-brand { margin-inline:2px; gap:8px; }
+  .workspace-brand small { letter-spacing:0; }
+}
 .sidebar-section-label { color:var(--tx3); margin:0 0 12px; letter-spacing:1px; }
 #sidebar #tbNav { gap:4px; border-bottom:1px solid var(--line); padding-bottom:22px; margin-bottom:24px; }
 #sidebar #tbNav button { color:var(--tx2); font-weight:500; border-radius:9px; min-height:46px; padding-block:11px; }

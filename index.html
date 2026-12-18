@@ -96,7 +96,7 @@ body{background:var(--bg);color:var(--tx);font:var(--fs-2)/1.7 var(--font-body);
 <a class="skip-link" href="#workspaceMain">跳到主要内容</a>
 <div class="sidebar-scrim" id="sidebarScrim" hidden></div>
 <aside id="sidebar" aria-label="工作台导航">
-  <a class="workspace-brand" href="./"><img src="icons/research.svg" alt="" width="44" height="44" decoding="async"><span><b>REITs</b><small>机构投研工作台</small></span></a>
+  <a class="workspace-brand" href="./"><img src="icons/research.svg" alt="" width="44" height="44" decoding="async"><span><b>REITs</b><small>研以致知，观以见远</small></span></a>
   <div class="sidebar-section-label">研究空间</div>
   <nav id="tbNav" aria-label="主导航">
 <button data-pg="pano" class="on" aria-current="page"><svg class="ui-icon " aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#layout-dashboard"></use></svg><span>市场总览</span><svg class="ui-icon nav-chevron" aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#chevron-right"></use></svg></button>
@@ -978,10 +978,23 @@ body{background:var(--bg);color:var(--tx);font:var(--fs-2)/1.7 var(--font-body);
 
 <footer id="foot">
   数据源：同花顺 iFinD · 信息流：东方财富 / 搜狗微信（公众号）/ 中国招标投标公共服务平台 · 每日收盘后自动更新 · 分析框架：《公募REITs投资策略分享-2026》（防御/周期/扩张分类）· 等权口径仅用于相对表现跟踪，不构成投资建议。
-  <div class="foot-quote">
-    <p>我们可以思考未来，推测未来，但并无可能分析未来…如果我们执意以确定性甚至信心作为采取行动的前提，我们将会陷入无所作为的僵局，而不采取行动的决定与做出改变的决定一样，都应被审慎考量…但是，当不利事态纷至沓来，通常是果断出击的最佳时机。</p>
-    <p class="last">最后，……必须牢记一切皆可瞬息万变。<span class="cite">—— 霍华德·马克斯 《无人知晓》</span></p>
-  </div>
+  <details id="readingNote" class="foot-quote">
+    <summary>
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+        <circle cx="12" cy="6" r="3" fill="currentColor"/>
+        <path d="M3 9q5 1 9 4 4-3 9-4v9q-5 0-9 3-4-3-9-3zM12 13v8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+      </svg>
+      无人知晓<span class="sr-only">，霍华德·马克斯摘录</span>
+    </summary>
+    <figure>
+      <blockquote>
+        <p>我们可以思考未来，推测未来，但并无可能分析未来…如果我们执意以确定性甚至信心作为采取行动的前提，我们将会陷入无所作为的僵局，而不采取行动的决定与做出改变的决定一样，都应被审慎考量…</p>
+        <p>但是，当不利事态纷至沓来，通常是果断出击的最佳时机。</p>
+        <p><strong>最后，……必须牢记一切皆可瞬息万变。</strong></p>
+      </blockquote>
+      <figcaption>霍华德·马克斯 <cite>《无人知晓》</cite></figcaption>
+    </figure>
+  </details>
 </footer>
 </div><!-- /workspace -->
 
@@ -989,7 +1002,7 @@ body{background:var(--bg);color:var(--tx);font:var(--fs-2)/1.7 var(--font-body);
 <!-- 收盘快照和研究指标按各自的数据加载进度渲染 -->
 <!-- allocation-tools / 经营数据 / 基金档案 在进入对应视图时再加载，避免首屏下载 -->
 <script src="data-status.js?v=20261005-designr3" defer></script>
-<script src="workspace.js?v=20261218-market" defer></script>
+<script src="workspace.js?v=20261218-research" defer></script>
 <script src="app.js?v=20261119-layout" defer></script>
 <!-- design-r3: non-first-paint scripts after idle — tender feed / geography map / page-agent launcher -->
 <script>
