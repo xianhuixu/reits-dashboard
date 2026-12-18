@@ -520,6 +520,14 @@
   }
   function init() {
     bindHomeNav();
+    // 页末展开时让摘录进入视口，同时保留键盘焦点在标题上。
+    var note = $('readingNote');
+    if (note) note.addEventListener('toggle', function () {
+      if (!note.open) return;
+      var header = $('topbar');
+      var available = root.innerHeight - (header ? header.offsetHeight : 0) - 32;
+      note.scrollIntoView({ block: note.offsetHeight <= available ? 'end' : 'start' });
+    });
     if (root.bindSegmentKeys) ['workspaceRange', 'sectorRange', 'rankRange'].forEach(function (id) { root.bindSegmentKeys($(id)); });
     selectAdviceForTarget($(activeAdvice)); drawer(false);
     // 示意图只切换解释，不读取或改写财务模型。
