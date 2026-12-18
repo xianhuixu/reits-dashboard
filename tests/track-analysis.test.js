@@ -77,9 +77,10 @@ test("changing-sample medians carry per-period coverage and are not written as �
   const xiaofei = pack.trend.occupancy_rate.sectors.find((s) => s.sector === "消费");
   const q2 = xiaofei.points.find((p) => p.period === "2026Q2");
   const q3 = xiaofei.points.find((p) => p.period === "2026Q3");
-  assert.equal(q2.n, 12);
-  assert.equal(q3.n, 13);
-  assert.equal(q3.codes.length, 13);
+  // 样本量随上市只数变化，不写死 n；一致性与存在性由下方循环和此处校验
+  assert.ok(q2 && q3, "消费板块应有 2026Q2/Q3 观察点");
+  assert.equal(q2.codes.length, q2.n);
+  assert.equal(q3.codes.length, q3.n);
   for (const s of pack.trend.occupancy_rate.sectors) {
     for (const p of s.points) {
       assert.ok(p.n >= 1);

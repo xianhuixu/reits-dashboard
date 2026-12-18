@@ -67,7 +67,7 @@ https://xianhuixu.github.io/reits-dashboard/
 | `projects.js` / `projects.json` | 发改委推荐/上交所受理/深交所受理项目 | `fetch_projects.py` | 每交易日 |
 | `advice.js` / `advice.json` | 分权破局重估学派配置建议（闸门/仓位/分权/板块） | 人工维护（研究周更） | 周/事件驱动 |
 | `data_panel_l1l7.json` / `data_panel.js` | L1–L7 二级投研数据面板（L2 分权利差序列等） | 当前为 PPT seed；live 见 `build_data_panel.py` | seed → 日后日/周频 |
-| `universe.json` | 上市个券清单 | 手动（新 REIT 上市时） | 不定期 |
+| `universe.json` | 上市个券清单 | `scripts/sync_universe.py`（交易所官方名单，已接入每日工作流） | 每日 |
 | `fundamentals.json` | 分派达成率等基本面 | 手动 | 季度 |
 | `cycle_judgment.json` | 周期判定 + 10Y 国债 （`rateClock` 增长×利率时钟、`rateRentGate` 闸门由 `update_cycle_data.py` 自动计算） | 手动 + 自动 | 月度 / 每日 |
 | `macro_series.json` | 真实 10Y 国债日序列 + 制造业 PMI 月序列缓存（东财数据中心） | `update_cycle_data.py` 自动 | 每日 |
