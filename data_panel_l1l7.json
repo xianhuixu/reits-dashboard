@@ -3009,7 +3009,7 @@
         {
           "code": "180307.SZ",
           "name": "中金菜鸟REIT",
-          "reason": "无价格数据"
+          "reason": "尚无分派记录"
         },
         {
           "code": "180505.SZ",
@@ -3061,7 +3061,12 @@
         {
           "code": "180307.SZ",
           "name": "中金菜鸟REIT",
-          "reason": "无价格数据"
+          "reason": "尚无分派记录"
+        },
+        {
+          "code": "180307.SZ",
+          "name": "中金菜鸟REIT",
+          "reason": "缺季末份额（不计入市值加权）"
         },
         {
           "code": "180505.SZ",
@@ -3572,24 +3577,25 @@
       }
     ],
     "status": "ok",
-    "updated": "2026-12-18 09:36:23",
+    "updated": "2026-12-18 01:39:47",
     "source": "新浪 CN_MarketData 日收盘（不复权）· 东方财富 F10 分红送配详情 / 规模变动（季末份额）· 中债 10Y（macro_series.json，东财 RPTA_WEB_TREASURYYIELD）",
     "label": "产权利差 = 市值加权 TTM 分派率 − 中债 10Y",
     "pctNote": "默认显示滚动 3 年分位；2022 年以来全样本分位见悬浮提示（2022—2023H1 截面仅 2–6 只，早期噪音大）",
     "method": "口径见 scripts/build_spread.py（移植固收 PM 交付规则：≤45 天合并分派事件、首期 stub、上市<365 天年化、TTM 防重复）",
     "fetch": {
       "prices": {
-        "ok": 66,
+        "ok": 67,
         "failed": [
-          "180307.SZ",
           "508606.SH",
           "508608.SH"
         ]
       },
       "dists": {
-        "ok": 68,
+        "ok": 66,
         "failed": [
-          "508056.SH"
+          "180105.SZ",
+          "180305.SZ",
+          "180306.SZ"
         ]
       },
       "units": {
@@ -3606,7 +3612,7 @@
           "508610.SH"
         ]
       },
-      "elapsedS": 54.4
+      "elapsedS": 250.0
     }
   },
   "operatingDisclosedIrr": {
