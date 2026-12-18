@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="preload" href="data.json" as="fetch" crossorigin>
 <title>公募REITs投研平台</title>
-<link rel="icon" href="icons/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
-<link rel="icon" type="image/png" sizes="128x128" href="icons/favicon-128.png">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon-180.png">
+<link rel="icon" type="image/png" sizes="128x128" href="icons/research-128.png">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/research-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="icons/research-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/research-touch-180.png">
 <meta name="theme-color" content="#0a0e14">
 <!-- 收盘快照与等权走势不依赖 ECharts；ECharts 在首个图表进入视口时才按需加载（window.__loadECharts） -->
 <!-- 核心数据走 fetch + JSON：ETag 条件请求，数据未变时仅一次 304 往返；尽早发起与静态资源并行 -->
@@ -89,14 +89,14 @@ body{background:var(--bg);color:var(--tx);font:var(--fs-2)/1.7 var(--font-body);
 <link rel="stylesheet" href="geography/map.css?v=20261005-designr3" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="geography/map.css?v=20261005-designr3"></noscript>
 <!-- 工作台样式在研究与地图组件之后，防止旧版页面布局覆盖导航和主题。 -->
-<link rel="stylesheet" href="workspace.css?v=20261218-market">
+<link rel="stylesheet" href="workspace.css?v=20261218-research">
 
 </head>
 <body>
 <a class="skip-link" href="#workspaceMain">跳到主要内容</a>
 <div class="sidebar-scrim" id="sidebarScrim" hidden></div>
 <aside id="sidebar" aria-label="工作台导航">
-  <a class="workspace-brand" href="./"><img src="icons/lion-v3-96.png" alt="Lion" width="40" height="40" decoding="async"><span><b>REITs</b><small>机构投研工作台</small></span></a>
+  <a class="workspace-brand" href="./"><img src="icons/research.svg" alt="" width="44" height="44" decoding="async"><span><b>REITs</b><small>机构投研工作台</small></span></a>
   <div class="sidebar-section-label">研究空间</div>
   <nav id="tbNav" aria-label="主导航">
 <button data-pg="pano" class="on" aria-current="page"><svg class="ui-icon " aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#layout-dashboard"></use></svg><span>市场总览</span><svg class="ui-icon nav-chevron" aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#chevron-right"></use></svg></button>

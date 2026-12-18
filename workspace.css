@@ -891,7 +891,6 @@ html[data-theme="light"] {
 }
 #sidebar { background:var(--panel); color:var(--tx); padding-top:24px; border-right:1px solid var(--line); }
 .workspace-brand { color:var(--tx); gap:11px; margin:0 6px 35px; }
-.workspace-brand img { background:#10264b; border-radius:12px; width:44px; height:44px; padding:2px; }
 .workspace-brand b { font:700 24px/1.1 var(--font-latin); letter-spacing:-.7px; }
 .workspace-brand small { color:var(--tx3); margin-top:3px; letter-spacing:1px; }
 .sidebar-section-label { color:var(--tx3); margin:0 0 12px; letter-spacing:1px; }
