@@ -791,7 +791,7 @@
       "downgradeTo": "partial"
     },
     "status": "not_triggered",
-    "dataStatus": "lagged",
+    "dataStatus": "complete",
     "rateLeg": {
       "status": "ok",
       "d10y60bp": -19.1,
@@ -812,7 +812,7 @@
     },
     "asOf": "2026-12-17",
     "rentLeg": {
-      "status": "lagged",
+      "status": "ok",
       "asOf": "2026-12-17",
       "y10Avg1y": 1.729,
       "y10AvgPrev1y": 1.739,

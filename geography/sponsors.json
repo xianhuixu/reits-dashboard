@@ -1,6 +1,6 @@
 {
  "version": 1,
- "checkedAt": "2026-11-02",
+ "checkedAt": "2026-12-18",
  "coordinateSource": "https://geo.datav.aliyun.com/areas_v3/bound/100000_full_city.json",
  "scope": "原始权益人/发起人注册城市索引；原始权益人境外注册的基金，以披露的境内运营管理机构注册城市补点并注明角色。不代表资产所在地、资产价值或收入分布。",
  "cities": {
@@ -253,6 +253,60 @@
    "coordinates": [
     116.704441,
     39.523927
+   ],
+   "precision": "city"
+  },
+  "银川市": {
+   "name": "银川市",
+   "province": "宁夏回族自治区",
+   "coordinates": [
+    106.278179,
+    38.46637
+   ],
+   "precision": "city"
+  },
+  "晋中市": {
+   "name": "晋中市",
+   "province": "山西省",
+   "coordinates": [
+    112.736465,
+    37.696495
+   ],
+   "precision": "city"
+  },
+  "青岛市": {
+   "name": "青岛市",
+   "province": "山东省",
+   "coordinates": [
+    120.355173,
+    36.082982
+   ],
+   "precision": "city"
+  },
+  "西宁市": {
+   "name": "西宁市",
+   "province": "青海省",
+   "coordinates": [
+    101.778916,
+    36.623178
+   ],
+   "precision": "city"
+  },
+  "绵阳市": {
+   "name": "绵阳市",
+   "province": "四川省",
+   "coordinates": [
+    104.741722,
+    31.46402
+   ],
+   "precision": "city"
+  },
+  "清远市": {
+   "name": "清远市",
+   "province": "广东省",
+   "coordinates": [
+    113.051227,
+    23.685022
    ],
    "precision": "city"
   }
@@ -873,6 +927,132 @@
    "document": "基金产品资料概要更新（2025-11-19）",
    "basis": "原始权益人境外注册，境内无原始权益人点位；改按披露的境内运营管理机构注册城市补点，tooltip 已注明非原始权益人。",
    "checkedAt": "2026-11-02"
+  },
+  "508038": {
+   "url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-09-28/508038_20260928_X6NL.pdf",
+   "kind": "primary",
+   "document": "战略投资者专项核查报告",
+   "basis": "按披露文件所列原始权益人及其注册地定位；不代表底层资产所在地或当前持有人所在地。",
+   "checkedAt": "2026-12-18"
+  },
+  "508047": {
+   "url": "https://www.sse.com.cn/reits/info/index_detail.shtml?audit_id=80657bb8e3a84783a3b6a2a7c311654f",
+   "kind": "primary",
+   "document": "上交所项目详情及招募说明书",
+   "basis": "按披露文件所列原始权益人及其注册地定位；不代表底层资产所在地或当前持有人所在地。",
+   "checkedAt": "2026-12-18"
+  },
+  "508057": {
+   "url": "https://static.sse.com.cn/bond/bridge2/disclosure/announcement/c/202610/b80b03_20261020_0K5F.pdf",
+   "kind": "primary",
+   "document": "基金披露文件",
+   "basis": "按披露文件所列原始权益人及其注册地定位；不代表底层资产所在地或当前持有人所在地。",
+   "checkedAt": "2026-12-18"
+  },
+  "508070": {
+   "url": "https://static.sse.com.cn/bond/bridge2/disclosure/announcement/c/202512/888e50_20251205_R6GB.pdf",
+   "kind": "primary",
+   "document": "招募说明书",
+   "basis": "按披露文件所列原始权益人及其注册地定位；不代表底层资产所在地或当前持有人所在地。",
+   "checkedAt": "2026-12-18"
+  },
+  "508081": {
+   "url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-09-30/508081_20260930_HYQP.pdf",
+   "kind": "primary",
+   "document": "基金份额发售公告",
+   "basis": "按披露文件所列原始权益人及其注册地定位；不代表底层资产所在地或当前持有人所在地。",
+   "checkedAt": "2026-12-18"
+  },
+  "508083": {
+   "url": "https://static.sse.com.cn/bond/bridge2/disclosure/announcement/c/202610/f461bf_20261014_N7ND.pdf",
+   "kind": "primary",
+   "document": "招募说明书",
+   "basis": "按披露文件所列原始权益人及其注册地定位；不代表底层资产所在地或当前持有人所在地。",
+   "checkedAt": "2026-12-18"
+  },
+  "508095": {
+   "url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-09-11/508095_20260911_9N0N.pdf",
+   "kind": "primary",
+   "document": "基金份额发售公告",
+   "basis": "按披露文件所列原始权益人及其注册地定位；不代表底层资产所在地或当前持有人所在地。",
+   "checkedAt": "2026-12-18"
+  },
+  "508605": {
+   "url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-10-27/508605_20261027_UZ19.pdf",
+   "kind": "primary",
+   "document": "2026年第3季度报告",
+   "basis": "按披露文件所列原始权益人及其注册地定位；不代表底层资产所在地或当前持有人所在地。",
+   "checkedAt": "2026-12-18"
+  },
+  "508606": {
+   "url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-11-18/508606_20261118_R44I.pdf",
+   "kind": "primary",
+   "document": "基金产品资料概要更新",
+   "basis": "按披露文件所列原始权益人及其注册地定位；不代表底层资产所在地或当前持有人所在地。",
+   "checkedAt": "2026-12-18"
+  },
+  "508607": {
+   "url": "https://pdf.dfcfw.com/pdf/H2_AN202611171831794741_1.pdf",
+   "kind": "secondary",
+   "document": "详式权益变动报告书",
+   "basis": "按披露文件所列原始权益人及其注册地定位；不代表底层资产所在地或当前持有人所在地。",
+   "checkedAt": "2026-12-18"
+  },
+  "508608": {
+   "url": "https://static.sse.com.cn/bond/bridge2/disclosure/announcement/c/202604/3214c8_20260424_U86G.pdf",
+   "kind": "primary",
+   "document": "招募说明书草案",
+   "basis": "按披露文件所列原始权益人及其注册地定位；不代表底层资产所在地或当前持有人所在地。",
+   "checkedAt": "2026-12-18"
+  },
+  "508609": {
+   "url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-06-24/508609_20260624_D93I.pdf",
+   "kind": "primary",
+   "document": "基金产品资料概要",
+   "basis": "按披露文件所列原始权益人及其注册地定位；不代表底层资产所在地或当前持有人所在地。",
+   "checkedAt": "2026-12-18"
+  },
+  "508610": {
+   "url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-11-25/508610_20261125_CY4I.pdf",
+   "kind": "primary",
+   "document": "基金产品资料概要更新",
+   "basis": "按披露文件所列原始权益人及其注册地定位；不代表底层资产所在地或当前持有人所在地。",
+   "checkedAt": "2026-12-18"
+  },
+  "180107": {
+   "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-09-30/845694d6-8c9b-4d09-8ab9-4381556989d1.PDF",
+   "kind": "primary",
+   "document": "战略投资者专项核查报告",
+   "basis": "按披露文件所列原始权益人及其注册地定位；不代表底层资产所在地或当前持有人所在地。",
+   "checkedAt": "2026-12-18"
+  },
+  "180307": {
+   "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-09-17/0d52ef5d-8404-4b29-9cb2-43a3a702b8d2.PDF",
+   "kind": "primary",
+   "document": "战略投资者专项核查报告",
+   "basis": "按披露文件所列原始权益人及其注册地定位；不代表底层资产所在地或当前持有人所在地。",
+   "checkedAt": "2026-12-18"
+  },
+  "180505": {
+   "url": "https://fund.eastmoney.com/gonggao/180505,AN202609101829234134.html",
+   "kind": "secondary",
+   "document": "招募说明书",
+   "basis": "按披露文件所列原始权益人及其注册地定位；不代表底层资产所在地或当前持有人所在地。",
+   "checkedAt": "2026-12-18"
+  },
+  "180702": {
+   "url": "https://pdf.dfcfw.com/pdf/H2_AN202609131829337426_1.pdf",
+   "kind": "secondary",
+   "document": "招募说明书",
+   "basis": "按披露文件所列原始权益人及其注册地定位；不代表底层资产所在地或当前持有人所在地。",
+   "checkedAt": "2026-12-18"
+  },
+  "181001": {
+   "url": "https://static.cninfo.com.cn/finalpage/2026-10-26/1225619639.PDF",
+   "kind": "secondary",
+   "document": "2026年第3季度报告",
+   "basis": "按披露文件所列原始权益人及其注册地定位；不代表底层资产所在地或当前持有人所在地。",
+   "checkedAt": "2026-12-18"
   }
  },
  "locations": [
@@ -1617,6 +1797,167 @@
    "organization": "上海易之商企业管理服务有限公司",
    "role": "境内运营管理机构（原始权益人：ESR Group Limited·开曼群岛）",
    "source": "508078"
+  },
+  {
+   "code": "508038.SH",
+   "city": "银川市",
+   "organization": "宁夏嘉盈新能源控股有限公司",
+   "role": "原始权益人",
+   "source": "508038"
+  },
+  {
+   "code": "508047.SH",
+   "city": "晋中市",
+   "organization": "晋中市公用基础设施投资控股（集团）有限公司",
+   "role": "原始权益人",
+   "source": "508047"
+  },
+  {
+   "code": "508057.SH",
+   "city": "天津市",
+   "organization": "天津临港港务集团有限公司",
+   "role": "原始权益人",
+   "source": "508057"
+  },
+  {
+   "code": "508070.SH",
+   "city": "济南市",
+   "organization": "山东铁路综合开发有限公司",
+   "role": "原始权益人",
+   "source": "508070"
+  },
+  {
+   "code": "508070.SH",
+   "city": "上海市",
+   "organization": "上海建通投资有限公司",
+   "role": "原始权益人",
+   "source": "508070"
+  },
+  {
+   "code": "508081.SH",
+   "city": "青岛市",
+   "organization": "华能青岛热电有限公司",
+   "role": "原始权益人",
+   "source": "508081"
+  },
+  {
+   "code": "508083.SH",
+   "city": "西宁市",
+   "organization": "申能新能源（青海）有限公司",
+   "role": "原始权益人",
+   "source": "508083"
+  },
+  {
+   "code": "508095.SH",
+   "city": "上海市",
+   "organization": "中建资本管理（上海）有限公司",
+   "role": "原始权益人",
+   "source": "508095"
+  },
+  {
+   "code": "508605.SH",
+   "city": "广州市",
+   "organization": "保利发展控股集团股份有限公司",
+   "role": "原始权益人",
+   "source": "508605"
+  },
+  {
+   "code": "508606.SH",
+   "city": "深圳市",
+   "organization": "深圳市凯来企业管理咨询有限公司",
+   "role": "原始权益人",
+   "source": "508606"
+  },
+  {
+   "code": "508606.SH",
+   "city": "绵阳市",
+   "organization": "绵阳凯涪企业管理咨询有限公司",
+   "role": "原始权益人",
+   "source": "508606"
+  },
+  {
+   "code": "508607.SH",
+   "city": "上海市",
+   "organization": "上海前滩国际商务区投资（集团）有限公司",
+   "role": "原始权益人",
+   "source": "508607"
+  },
+  {
+   "code": "508608.SH",
+   "city": "上海市",
+   "organization": "光大嘉宝股份有限公司",
+   "role": "主要原始权益人",
+   "source": "508608"
+  },
+  {
+   "code": "508608.SH",
+   "city": "上海市",
+   "organization": "上海光翎投资中心（有限合伙）",
+   "role": "原始权益人",
+   "source": "508608"
+  },
+  {
+   "code": "508608.SH",
+   "city": "天津市",
+   "organization": "天津安石锦瑞股权投资基金合伙企业（有限合伙）",
+   "role": "原始权益人",
+   "source": "508608"
+  },
+  {
+   "code": "508609.SH",
+   "city": "上海市",
+   "organization": "上海锦江资产管理有限公司",
+   "role": "原始权益人",
+   "source": "508609"
+  },
+  {
+   "code": "508610.SH",
+   "city": "上海市",
+   "organization": "吾悦顺瑞（上海）商业经营管理有限公司",
+   "role": "原始权益人",
+   "source": "508610"
+  },
+  {
+   "code": "180107.SZ",
+   "city": "西安市",
+   "organization": "西安高新区基础设施配套建设开发有限责任公司",
+   "role": "原始权益人",
+   "source": "180107"
+  },
+  {
+   "code": "180307.SZ",
+   "city": "杭州市",
+   "organization": "杭州传欣物联网技术有限公司",
+   "role": "原始权益人",
+   "source": "180307"
+  },
+  {
+   "code": "180505.SZ",
+   "city": "杭州市",
+   "organization": "杭州市安居宁巢投资有限公司",
+   "role": "原始权益人",
+   "source": "180505"
+  },
+  {
+   "code": "180702.SZ",
+   "city": "清远市",
+   "organization": "广东粤海飞来峡水力发电有限公司",
+   "role": "原始权益人",
+   "source": "180702"
+  },
+  {
+   "code": "181001.SZ",
+   "city": "北京市",
+   "organization": "北京市国有资产经营有限责任公司",
+   "role": "原始权益人",
+   "source": "181001"
+  },
+  {
+   "code": "181001.SZ",
+   "city": "北京市",
+   "organization": "北京新隆福文化投资有限公司",
+   "role": "原始权益人",
+   "source": "181001"
   }
  ],
  "offshore": [
@@ -1649,6 +1990,11 @@
    "code": "180306.SZ",
    "organization": "PCCLF Holding PTE. LTD.（原始权益人，新加坡）",
    "source": "180306"
+  },
+  {
+   "code": "508606.SH",
+   "organization": "CAPITALAND MALL ASIA LIMITED（主要原始权益人，新加坡；该基金的境内原始权益人另有点位）",
+   "source": "508606"
   }
  ],
  "unverified": []
