@@ -111,18 +111,18 @@
    "ret20": -14.01,
    "ret60": -32.66,
    "macd": {
-    "dif": -0.0703,
-    "dea": -0.0742,
-    "hist": 0.0078,
+    "dif": -0.0698,
+    "dea": -0.0741,
+    "hist": 0.0085,
     "cross": null
    },
-   "rsi14": 16.1,
+   "rsi14": 16.6,
    "pctRank": 0.0,
    "devMA250": -41.46,
    "amt5": 1878700.0,
    "amt20": 1557387.0,
    "amtRatio": 0.79,
-   "sinceIPO": -52.59,
+   "sinceIPO": -52.32,
    "volAnn": 16.3,
    "listDays": 501,
    "signals": {
@@ -946,12 +946,12 @@
    "listDays": 501,
    "signals": {
     "liquidity": 2,
-    "sentiment": 2,
+    "sentiment": 0,
     "moneyflow": -1,
     "performance": 0,
     "spread": 0,
     "stockbond": -1,
-    "total": 2,
+    "total": 0,
     "label": "中性"
    }
   },
@@ -1905,9 +1905,9 @@
    "ret20": -7.98,
    "ret60": -31.21,
    "macd": {
-    "dif": -0.0445,
+    "dif": -0.0446,
     "dea": -0.049,
-    "hist": 0.0088,
+    "hist": 0.0087,
     "cross": null
    },
    "rsi14": 20.6,
@@ -1916,7 +1916,7 @@
    "amt5": 1357127.0,
    "amt20": 2461693.0,
    "amtRatio": 0.55,
-   "sinceIPO": -62.11,
+   "sinceIPO": -62.15,
    "volAnn": 17.6,
    "listDays": 501,
    "signals": {
@@ -2105,7 +2105,7 @@
     "hist": 0.0156,
     "cross": null
    },
-   "rsi14": 7.0,
+   "rsi14": 6.9,
    "pctRank": 0.0,
    "devMA250": -35.31,
    "amt5": 1848037.0,
@@ -2256,9 +2256,9 @@
    "ret20": 1.48,
    "ret60": -2.14,
    "macd": {
-    "dif": 0.0063,
-    "dea": 0.0046,
-    "hist": 0.0035,
+    "dif": 0.0074,
+    "dea": 0.0048,
+    "hist": 0.0052,
     "cross": null
    },
    "rsi14": 52.2,
@@ -2267,17 +2267,17 @@
    "amt5": 1574604.0,
    "amt20": 3113591.0,
    "amtRatio": 0.54,
-   "sinceIPO": 13.36,
+   "sinceIPO": 13.75,
    "volAnn": 13.0,
    "listDays": 501,
    "signals": {
     "liquidity": 0,
-    "sentiment": 0,
+    "sentiment": 2,
     "moneyflow": -2,
     "performance": 0,
     "spread": 0,
     "stockbond": -1,
-    "total": -3,
+    "total": -1,
     "label": "中性"
    }
   },
@@ -4729,13 +4729,14 @@
     "source": "东方财富数据中心 RPTA_WEB_TREASURYYIELD · EMM00166466 中国国债收益率10年（中债口径）"
    },
    "spreadLeg": {
-    "status": "ok",
+    "status": "lagged",
     "pctileChangePP": 7.4,
     "from": "2026-09-16",
     "to": "2026-12-17",
     "basis": "滚动 3 年分位（市值加权），60 个交易日",
     "met": false,
-    "source": "data_panel_l1l7.json.propertySpread（scripts/build_spread.py）"
+    "source": "data_panel_l1l7.json.propertySpread（scripts/build_spread.py）",
+    "note": "新浪/东财取数覆盖不足（价格 61/69，分派 61/69），沿用缓存"
    },
    "asOf": "2026-12-17",
    "rentLeg": {
