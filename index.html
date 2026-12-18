@@ -10,7 +10,7 @@
 <link rel="icon" type="image/png" sizes="128x128" href="icons/favicon-128.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon-180.png">
 <meta name="theme-color" content="#0a0e14">
-<!-- 首屏（结论横幅 + 4 张状态卡）为纯 HTML/CSS，不依赖 ECharts；ECharts 在首个图表进入视口时才按需加载（window.__loadECharts） -->
+<!-- 收盘快照与等权走势不依赖 ECharts；ECharts 在首个图表进入视口时才按需加载（window.__loadECharts） -->
 <!-- 核心数据走 fetch + JSON：ETag 条件请求，数据未变时仅一次 304 往返；尽早发起与静态资源并行 -->
 <script>
 window.__DATA_READY = fetch("data.json", {mode: "cors", credentials: "omit"}).then(function (r) {
@@ -68,35 +68,18 @@ window.__loadECharts = function () {
   if (!/^#\/?detail\//.test(location.hash || "")) document.documentElement.classList.add("is-home");
 })();
 </script>
-<!-- design-r3: critical path for LCP candidate (#ovHeadline) + 4 status cards; full CSS still loads below -->
+<!-- 收盘快照和两个主图的初始布局 -->
 <style id="critical-css">
 :root{--bg:#0d1117;--panel:#161b22;--panel2:#1c2128;--line:rgba(139,148,158,.12);--line2:rgba(139,148,158,.22);--tx:#e6edf3;--tx2:#9ea7b3;--tx3:#6e7681;--accent:#58a6ff;--brand:#58a6ff;--radius:12px;--shadow:0 1px 2px rgba(0,0,0,.4),0 4px 16px rgba(0,0,0,.3);--fs-1:12px;--fs-2:14px;--fs-3:18px;--fs-4:28px;--font-body:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;--ease:cubic-bezier(.22,.9,.28,1)}
 html[data-theme="light"]{--bg:#f1f3f7;--panel:#fff;--panel2:#f5f7fb;--line:#e1e6ef;--line2:#c9d3e2;--tx:#17243a;--tx2:#47576e;--tx3:#607087;--accent:#2b57d9;--brand:#2b57d9;--shadow:0 2px 5px #16274404}
 html[data-theme="eye"]{--bg:#e8f0e0;--panel:#f5faf0;--panel2:#eef5e6;--line:#d0dcc4;--line2:#b8c8a8;--tx:#1a2e15;--tx2:#4a6340;--tx3:#7a8f6e;--accent:#2f5fc9;--brand:#3159ce}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--bg);color:var(--tx);font:var(--fs-2)/1.7 var(--font-body);-webkit-font-smoothing:antialiased}
-.ov-tier{display:flex;align-items:center;gap:10px;margin:22px 0 10px;font-size:11px;letter-spacing:1.5px;color:var(--tx3);font-weight:600}
-.ov-tier::after{content:"";flex:1;border-top:1px dashed var(--line2)}
-.ov-hero{display:flex;justify-content:space-between;align-items:center;gap:20px;background:var(--panel);border:1px solid var(--line2);border-left:4px solid var(--accent);border-radius:var(--radius);padding:18px 22px;box-shadow:var(--shadow);min-height:132px}
-.ov-hero-main{min-width:0;flex:1}
-.ov-kicker{font-size:var(--fs-1);color:var(--tx3);margin:0 0 6px;letter-spacing:.5px}
-.ov-headline{font-size:var(--fs-3);line-height:1.45;font-weight:650;letter-spacing:-.2px;margin:0;min-height:32px;overflow-wrap:anywhere}
-.ov-headline .ov-arrow{color:var(--tx3);font-weight:500;margin:0 6px}
-.ov-headline .ov-stance{color:var(--accent);display:inline-block}
-.ov-basis{margin:6px 0 0;font-size:13px;line-height:1.55;color:var(--tx);display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;min-height:20px}
-.ov-sub{margin:6px 0 0;font-size:var(--fs-1);color:var(--tx3)}
-.ov-hero-side{text-align:right;font-size:var(--fs-1);color:var(--tx2);display:flex;flex-direction:column;gap:6px;align-items:flex-end;flex-shrink:0}
-.ov-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:16px}
-.ov-card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px 14px;box-shadow:var(--shadow);min-height:212px;display:flex;flex-direction:column}
-.ov-card h3{font-size:var(--fs-1);font-weight:600;color:var(--tx3);margin:0;padding-right:70px}
-.ov-skel-block{display:block;border-radius:8px;background:var(--panel2);color:transparent!important}
-.ov-skel-line{height:12px;margin:8px 0 0;max-width:78%}
-.ov-skel-line.short{max-width:42%;height:10px}
-.ov-skel-kpi{height:28px;width:56%;margin:12px 0 6px}
-@media(max-width:1180px){.ov-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:767px){.ov-hero{flex-direction:column;align-items:flex-start;padding:14px 16px;gap:10px;min-height:300px}.ov-hero-side{text-align:left;align-items:flex-start;flex-direction:row;flex-wrap:wrap}.ov-cards{gap:10px;margin-top:12px}}
-@media(max-width:380px){.ov-cards{grid-template-columns:1fr}}
-.market-lead{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px}.market-lead .ov-hero{min-height:332px;flex-direction:column;align-items:stretch;padding:27px 30px 22px;background:#162b49;color:#f2f6fc;border:1px solid #263c5e;border-radius:14px}.ov-hero .ov-rate-label{display:block;font-size:14px;color:#aabddb;margin-bottom:7px}.ov-hero .ov-headline{font-size:30px;min-height:0}.ov-hero .ov-arrow{display:none}.ov-hero .ov-headline .ov-stance{color:#fff;display:block}.lead-trend{min-height:332px}.ov-cards .ov-card{min-height:258px}@media(max-width:1023px){.market-lead{grid-template-columns:1fr}.market-lead .ov-hero{min-height:300px}}@media(max-width:767px){.market-lead .ov-hero{min-height:342px;padding:24px 21px 20px}.ov-cards{grid-template-columns:1fr}.ov-cards .ov-card{min-height:0}}
+.market-close{min-height:164px;border-radius:14px;background:#102852;color:white}
+.market-lead{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(340px,1fr);gap:20px}
+.ov-hero,.ov-cards{min-width:0}
+.ov-headline{font-size:20px;line-height:1.4}
+@media(max-width:1050px){.market-lead{grid-template-columns:1fr}}
 </style>
 <link rel="preload" href="fonts/ibm-plex-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts.css?v=20261005-designr3">
@@ -106,7 +89,7 @@ body{background:var(--bg);color:var(--tx);font:var(--fs-2)/1.7 var(--font-body);
 <link rel="stylesheet" href="geography/map.css?v=20261005-designr3" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="geography/map.css?v=20261005-designr3"></noscript>
 <!-- 工作台样式在研究与地图组件之后，防止旧版页面布局覆盖导航和主题。 -->
-<link rel="stylesheet" href="workspace.css?v=20261009-operirr-overflow">
+<link rel="stylesheet" href="workspace.css?v=20261218-market">
 
 </head>
 <body>
@@ -119,32 +102,25 @@ body{background:var(--bg);color:var(--tx);font:var(--fs-2)/1.7 var(--font-body);
 <button data-pg="pano" class="on" aria-current="page"><svg class="ui-icon " aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#layout-dashboard"></use></svg><span>市场总览</span><svg class="ui-icon nav-chevron" aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#chevron-right"></use></svg></button>
 <button data-pg="research"><svg class="ui-icon " aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#chart-no-axes-combined"></use></svg><span>研究分析</span><svg class="ui-icon nav-chevron" aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#chevron-right"></use></svg></button>
 <button data-pg="advice"><svg class="ui-icon " aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#shield-check"></use></svg><span>配置与风险</span><svg class="ui-icon nav-chevron" aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#chevron-right"></use></svg></button>
-<button data-pg="ops"><svg class="ui-icon" aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#building-2"></use></svg><span>经营数据</span></button>
+<button data-pg="ops"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 20h18M5 16V9m5 7V4m5 12v-5m5 5V6"/></svg><span>经营数据</span></button>
 <button data-pg="inst"><svg class="ui-icon " aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#building-2"></use></svg><span>机构间市场</span><svg class="ui-icon nav-chevron" aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#chevron-right"></use></svg></button>
 </nav><div class="sidebar-section-label">快捷访问</div>
-  <div class="sidebar-shortcuts"><svg class="ui-icon " aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#file-text"></use></svg><button data-jump-view="news">新闻与公告</button><svg class="ui-icon " aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#layers"></use></svg><button data-jump-view="detail">全部上市REITs</button></div>
-  <div class="sidebar-bottom"><div class="sidebar-data"><span>数据与研究</span><p>行情按交易日更新<br>研究结论独立核验</p><a href="#advSources">查看研究依据 <svg class="ui-icon " aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#arrow-up-right"></use></svg></a></div><span class="sidebar-market">中国公募REITs · C-REITs</span></div>
+  <div class="sidebar-shortcuts"><svg class="ui-icon " aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#file-text"></use></svg><button data-jump-view="news">新闻与公告</button><svg class="ui-icon " aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#layers"></use></svg><button data-jump-view="detail">全部上市 REITs</button></div>
+  <div class="sidebar-bottom"><div class="sidebar-data"><span>行情数据</span><p id="meta" role="status">数据加载中…</p><a href="#advSources">查看研究依据 <svg class="ui-icon " aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#arrow-up-right"></use></svg></a></div></div>
 </aside>
 <div id="workspace">
 <nav id="topbar" data-cur="pano" aria-label="工作区工具">
   <div class="workspace-topline">
     <button class="icon-button mobile-menu" id="sidebarToggle" aria-label="打开导航" aria-controls="sidebar" aria-expanded="false"><svg class="ui-icon " aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#menu"></use></svg></button>
-    <span class="workspace-context">公募REITs<span class="context-divider">/</span><span id="workspaceLocation">市场总览</span></span>
-    <div class="tb-search"><svg class="ui-icon " aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#search"></use></svg><label for="gSearch" class="sr-only">搜索个券名称或代码</label><input id="gSearch" placeholder="搜索资产名称或代码" autocomplete="off"><kbd>⌘ K</kbd><div class="tb-drop" id="gSearchDrop" hidden></div></div>
+    <h1 id="workspaceTitle">市场总览</h1>
+    <span class="market-date"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></svg>行情日 <span id="workspaceDate">加载中</span></span>
+    <div class="tb-search"><svg class="ui-icon " aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#search"></use></svg><label for="gSearch" class="sr-only">搜索个券名称或代码</label><input id="gSearch" placeholder="搜索名称或代码" autocomplete="off"><kbd>⌘ K</kbd><div class="tb-drop" id="gSearchDrop" hidden></div></div>
+    <button class="secondary-button" id="exportMarket" aria-label="导出行情" title="导出行情 CSV"><svg class="ui-icon " aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#download"></use></svg>导出行情</button>
     <div id="rdAiTopSlot"></div>
     <span class="theme-sw" id="themeSw" role="group" aria-label="主题切换"><button data-t="light" title="白天模式" aria-label="白天模式"><svg class="ui-icon " aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#sun"></use></svg></button><button data-t="eye" title="护眼模式" aria-label="护眼模式"><svg class="ui-icon " aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#leaf"></use></svg></button><button data-t="dark" title="夜晚模式" aria-label="夜晚模式"><svg class="ui-icon " aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#moon"></use></svg></button></span>
   </div>
 </nav>
 <main id="workspaceMain" tabindex="-1">
-  <header class="workspace-heading"><div><h1 id="workspaceTitle">市场总览</h1><p id="workspaceSubtitle">从全市场表现，到每一项底层资产。</p></div><div class="heading-sketch" aria-hidden="true"><svg class="asset-sketch" viewBox="0 0 460 210" role="presentation" aria-label="产业园、仓储与能源设施的建筑概念线稿">
-<g class="sketch-ground"><path d="M18 154 216 52 442 157 250 207Z"/><path d="m48 165 194-99m-147 121 198-98m-150 119 195-97M77 124l222 103M132 96l220 103M184 70l222 103"/></g>
-<g class="sketch-building"><path class="sketch-face" d="m149 134 0-91 53-27 0 92Z"/><path class="sketch-shade" d="m202 16 43 21v92l-43-21Z"/><path d="m149 43 43 22 53-28m-53 28v91l-43-22m43 22 53-27M159 51v77m12-71v77m12-71v77m19-78 33-17m-33 33 33-17m-33 33 33-17m-33 33 33-17"/>
-<path class="sketch-face" d="m59 146 0-46 43-22 35 18v47l-43 23Z"/><path class="sketch-shade" d="m94 118 43-22v47l-43 23Z"/><path d="m59 100 35 18m0 0v48m-27-52v21m11-15v21m27-21 22-12m-22 25 22-12m-22 24 22-11"/>
-<path class="sketch-face" d="m247 154 0-34 55-29 68 34v35l-55 28Z"/><path class="sketch-shade" d="m315 154 55-29v35l-55 28Z"/><path d="m247 120 68 34m0 0v34m-56-60v27m14-20v27m14-20v26m14-19v26m25-14 33-17m-33 27 33-17"/>
-<path class="sketch-accent" d="m256 118 45-23 53 27-44 23Z"/><path d="m267 124 45-23m-31 30 44-23m-31 30 44-23m-69-2 53 27"/>
-<path d="M391 149V78m0 0-24-21m24 21 27-14m-27 14-3 32"/><circle cx="391" cy="78" r="3"/>
-<path d="m222 171 16 8 12-6m-136 2 19 10 15-8"/></g>
-<g class="sketch-annotation"><path d="M24 72h75l22 17M292 46h45l18 24"/><circle cx="24" cy="72" r="2"/><circle cx="292" cy="46" r="2"/></g></svg></div><div class="heading-actions"><span class="market-date"><svg class="ui-icon " aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#activity"></use></svg><span id="workspaceDate">数据加载中</span></span><button class="secondary-button" id="exportMarket"><svg class="ui-icon " aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#download"></use></svg>导出行情</button></div></header>
   <div id="subbar" data-cur="pano">
     <div class="sub" id="panoSub">
       <button data-pg="pano" data-v="heatmap" class="on" aria-current="page">行情总览</button>
@@ -180,48 +156,67 @@ body{background:var(--bg);color:var(--tx);font:var(--fs-2)/1.7 var(--font-body);
       <button data-inst-type="产权类">产权类</button>
       <button data-inst-type="经营权类">经营权类</button>
     </div>
-  </div><div class="data-meta" id="meta">数据加载中…</div>
+  </div>
 <div class="page" id="pg-pano">
 
 <div class="sec-head"><span class="no">①</span><span class="t">市场全景信息</span><span class="d">在顶部二级菜单切换：行情总览 · 事件信息流 · 项目申报动态</span></div>
 
-<!-- ============ 市场总览（设计师线框 2026-09-30：结论 → 证据 → 明细） ============ -->
+<!-- ============ 市场总览：行情、走势与板块、研究、个券、地域分布 ============ -->
 <section class="view" id="v-heatmap">
-  <div class="ov-tier" aria-hidden="true">市场判断</div>
-  <div class="market-lead">
-  <!-- 第一层 · 结论：纯 HTML/CSS（首屏不含任何图表）。数据由 workspace.js 从 data.json / advice.json / data_panel 派生 -->
-  <section class="ov-hero" id="ovHero" aria-labelledby="ovHeadline">
-    <div class="ov-hero-main">
-      <p class="ov-kicker">配置视角 <span class="ov-kicker-src">利率时钟 × 估值观察</span></p>
-      <!-- design-r1: static prerender of last known conclusion for LCP; workspace.js replaces on data ready.
-           Full build-time inject needs workflow edit — see docs/deferred/banner-prerender-workflow.md -->
-      <h2 class="ov-headline" id="ovHeadline"><span class="ov-rate-label">利率下行</span><span class="ov-arrow" aria-hidden="true">→</span><span class="ov-stance">产权标配·偏多观察</span></h2>
-      <p class="ov-basis-summary" id="ovBasisSummary">依据：时钟·利率下行 · 产权利差分位 100%（滚动3年）</p>
-      <p class="ov-sub num" id="ovSub"><span id="ovUpdated">数据更新于 —</span><span id="ovSwitchTag"></span></p>
-      <details class="ov-method"><summary id="ovMethodLabel">判断依据与口径</summary><div><p class="ov-basis" id="ovBasis"><span class="ov-basis-main">依据：时钟·利率下行 · 产权利差分位 100%（滚动3年）</span></p><p class="ov-switch-note ov-switch-note-plain" id="ovSwitchNote">时钟每日按 10Y 国债 60 日变化与 PMI 偏离趋势自动判定</p></div></details>
-    </div>
-    <div class="ov-hero-side" id="ovHeroSide">
-      <p class="num" id="ovUniverse">全市场 — 只</p>
-      <p id="ovReval"></p>
-      <button type="button" class="ov-link" data-ov-page="advice">查看配置建议 →</button>
-    </div>
+  <!-- 收盘快照独立于研究数据、配置意见和图表库。 -->
+  <section class="market-close num" aria-label="最近交易日行情">
+    <div id="ovCardMarket" aria-busy="true">正在读取行情…</div>
+    <div class="turnover"><h3>全市场成交额</h3><div id="turnoverValue">—</div><p id="ovUniverse"></p></div>
+    <div class="breadth"><h3>涨跌分布</h3><div id="breadthCounts"></div><div id="breadthBar" aria-hidden="true"></div></div>
   </section>
-    <article class="card trend-panel lead-trend"><div class="panel-heading"><div><h2>市场走势</h2><p>全市场等权价格指数 · 区间起点 = 100</p></div><div class="segmented" id="workspaceRange" aria-label="指数观察窗口"><button data-days="20">20日</button><button data-days="60" class="on" aria-pressed="true">60日</button><button data-days="250">250日</button></div></div><div class="trend-headline"><strong id="workspaceTrendValue">—</strong><span id="workspaceTrendChange"></span><span class="trend-period" id="workspaceTrendPeriod">正在载入历史序列</span></div><div id="workspaceTrend" role="img" aria-label="等权价格指数走势图"><p class="chart-placeholder">历史序列加载中…</p></div><details class="chart-data-details"><summary>查看图表数据</summary><div class="table-scroll"><table id="workspaceTrendTable"><thead><tr><th>日期</th><th>区间归一化指数</th></tr></thead><tbody></tbody></table></div></details></article>
-  </div>
-  <div class="ov-cards" id="ovCards" aria-label="市场状态卡片">
-    <article class="ov-card is-loading" id="ovCardClock" aria-busy="true"><h3>投资时钟</h3><div class="ov-skel-block ov-skel-kpi" aria-hidden="true">&nbsp;</div><div class="ov-skel-block ov-skel-line" aria-hidden="true">&nbsp;</div><div class="ov-skel-block ov-skel-line short" aria-hidden="true">&nbsp;</div></article>
-    <article class="ov-card is-loading" id="ovCardSpread" aria-busy="true"><h3>产权利差分位</h3><div class="ov-skel-block ov-skel-kpi" aria-hidden="true">&nbsp;</div><div class="ov-skel-block ov-skel-line" aria-hidden="true">&nbsp;</div><div class="ov-skel-block ov-skel-line short" aria-hidden="true">&nbsp;</div></article>
-    <article class="ov-card is-loading" id="ovCardMarket" aria-busy="true"><h3>最近交易日</h3><div class="ov-skel-block ov-skel-kpi" aria-hidden="true">&nbsp;</div><div class="ov-skel-block ov-skel-line" aria-hidden="true">&nbsp;</div><div class="ov-skel-block ov-skel-line short" aria-hidden="true">&nbsp;</div></article>
-    <article class="ov-card is-loading" id="ovCardTsf" aria-busy="true"><h3>社融脉冲 · 领先预警</h3><div class="ov-skel-block ov-skel-kpi" aria-hidden="true">&nbsp;</div><div class="ov-skel-block ov-skel-line" aria-hidden="true">&nbsp;</div><div class="ov-skel-block ov-skel-line short" aria-hidden="true">&nbsp;</div></article>
+  <div class="market-lead">
+    <article class="card trend-panel lead-trend">
+      <div class="panel-heading"><div><h2>等权指数走势</h2><p>全市场等权价格指数 · 区间起点为 100</p></div>
+        <div class="segmented" id="workspaceRange" role="group" aria-label="指数观察窗口">
+          <button data-days="20" aria-pressed="false">20日</button>
+          <button data-days="60" class="on" aria-pressed="true">60日</button>
+          <button data-days="250" aria-pressed="false">250日</button>
+        </div>
+      </div>
+      <div class="trend-headline"><strong id="workspaceTrendValue">—</strong><span id="workspaceTrendChange"></span><span class="trend-period" id="workspaceTrendPeriod">正在载入历史序列</span></div>
+      <div id="workspaceTrend" role="img" aria-label="等权价格指数走势图"><p class="chart-placeholder">历史序列加载中…</p></div>
+      <details class="chart-data-details"><summary>查看每日数据</summary><div class="table-scroll"><table id="workspaceTrendTable"><thead><tr><th>日期</th><th>区间归一化指数</th></tr></thead><tbody></tbody></table></div></details>
+    </article>
+    <article class="card sector-panel">
+      <div class="panel-heading"><div><h2>板块表现</h2><p>板块内等权涨跌幅</p></div>
+        <div class="segmented" id="sectorRange" role="group" aria-label="板块表现区间">
+          <button data-k="pct" class="on" aria-pressed="true">当日</button>
+          <button data-k="ret5" aria-pressed="false">5日</button>
+          <button data-k="ret20" aria-pressed="false">20日</button>
+        </div>
+      </div>
+      <div id="workspaceSectors" class="sector-comparison"><p class="chart-placeholder">板块数据加载中…</p></div>
+    </article>
   </div>
 
-  <!-- 第二层 · 证据：图表在进入视口时才初始化（IntersectionObserver），容器定高防 CLS -->
-  <div class="ov-tier" id="ovEvidence">市场证据</div>
+  <section class="research-snapshot" aria-label="配置观点与研究指标">
+    <section class="ov-hero" id="ovHero" aria-labelledby="ovHeadline">
+      <div class="ov-hero-main">
+        <p class="ov-kicker">配置观点 <span id="ovUpdated">正在读取研究日</span><span id="ovSwitchTag"></span></p>
+        <h2 class="ov-headline" id="ovHeadline"><span class="ov-rate-label">利率下行</span><span class="ov-arrow" aria-hidden="true">→</span><span class="ov-stance">产权标配·偏多观察</span></h2>
+        <p class="ov-basis-summary" id="ovBasisSummary">依据：时钟·利率下行 · 产权利差分位 100%（滚动3年）</p>
+        <p id="ovReval"></p>
+        <details class="ov-method"><summary id="ovMethodLabel">判断依据与口径</summary><div><p class="ov-basis" id="ovBasis"><span class="ov-basis-main">依据：时钟·利率下行 · 产权利差分位 100%（滚动3年）</span></p><p class="ov-switch-note ov-switch-note-plain" id="ovSwitchNote">时钟每日按 10Y 国债 60 日变化与 PMI 偏离趋势自动判定</p></div></details>
+      </div>
+      <button type="button" class="ov-link" data-advice-target="advOverview">查看配置与风险 →</button>
+    </section>
+    <div class="ov-cards" id="ovCards" aria-label="研究指标">
+    <article class="ov-card is-loading" id="ovCardClock" aria-busy="true"><h3>投资时钟</h3><div class="ov-skel-block ov-skel-kpi" aria-hidden="true">&nbsp;</div><div class="ov-skel-block ov-skel-line" aria-hidden="true">&nbsp;</div><div class="ov-skel-block ov-skel-line short" aria-hidden="true">&nbsp;</div></article>
+    <article class="ov-card is-loading" id="ovCardSpread" aria-busy="true"><h3>产权利差分位</h3><div class="ov-skel-block ov-skel-kpi" aria-hidden="true">&nbsp;</div><div class="ov-skel-block ov-skel-line" aria-hidden="true">&nbsp;</div><div class="ov-skel-block ov-skel-line short" aria-hidden="true">&nbsp;</div></article>
+    <article class="ov-card is-loading" id="ovCardTsf" aria-busy="true"><h3>社融脉冲 · 领先预警</h3><div class="ov-skel-block ov-skel-kpi" aria-hidden="true">&nbsp;</div><div class="ov-skel-block ov-skel-line" aria-hidden="true">&nbsp;</div><div class="ov-skel-block ov-skel-line short" aria-hidden="true">&nbsp;</div></article>
+  </div>
+  </section>
+
+  <h2 class="ov-tier" id="ovEvidence">板块与个券</h2>
   <div class="ov-grid2">
-    <article class="card sector-panel"><div class="panel-heading"><div><h2>板块表现</h2><p>板块内等权涨跌幅 · 点击条目查看热力图下钻</p></div><div class="segmented" id="sectorRange" aria-label="板块表现区间"><button data-k="pct" class="on" aria-pressed="true">今日</button><button data-k="ret20" aria-pressed="false">近 1 月</button></div></div><div id="workspaceSectors" class="sector-comparison"><p class="chart-placeholder">板块数据加载中…</p></div></article>
     <div class="card" id="heatmapCard">
-    <h2>资金与价格分布</h2>
-    <p class="note">面积 = 成交额 · 颜色 = 成交额加权涨跌幅 · <span id="hmRangeLabel">日涨跌</span>；5日/20日按日均成交额</p>
+    <h2>成交热力图</h2>
+    <p class="note">面积表示成交额，颜色表示成交额加权涨跌幅。5 日和 20 日采用日均成交额。<span class="sr-only" id="hmRangeLabel">日涨跌</span></p>
     <div class="filters filters-tight" id="hmSectorChips"></div>
     <div class="filters filters-tight" id="hmRange">
       <button class="range-btn on" data-r="pct">日涨跌</button>
@@ -229,7 +224,7 @@ body{background:var(--bg);color:var(--tx);font:var(--fs-2)/1.7 var(--font-body);
       <button class="range-btn" data-r="ret20">20日</button>
       <span class="hm-legend" aria-hidden="true"><i class="hm-leg-up"></i>▲涨<i class="hm-leg-flat"></i>平<i class="hm-leg-dn"></i>▼跌</span>
     </div>
-    <div id="hmSummary" class="hm-summary"></div>
+    <div class="hm-daily">当日家数<div id="hmSummary" class="hm-summary"></div></div>
     <div id="hmCrumb" class="hm-crumb"></div>
     <div id="treemap" class="chart-box chart-box-hm is-loading" aria-busy="true">
       <div class="hm-skel" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
@@ -237,6 +232,17 @@ body{background:var(--bg);color:var(--tx);font:var(--fs-2)/1.7 var(--font-body);
       <div class="hm-error" hidden>热力图加载失败 · 请刷新重试</div>
     </div>
   </div>
+    <article class="card leaders">
+      <div class="panel-heading"><h2>个券排行</h2>
+        <div class="segmented" id="rankRange" role="group" aria-label="个券排序">
+          <button class="on" data-order="amount" aria-pressed="true">成交额</button>
+          <button data-order="rise" aria-pressed="false">涨幅</button>
+          <button data-order="fall" aria-pressed="false">跌幅</button>
+        </div>
+      </div>
+      <div id="workspaceActive"></div>
+      <button class="text-button" data-jump-view="detail">全部上市 REITs <svg class="ui-icon" aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#arrow-right"></use></svg></button>
+    </article>
   </div>
   <article class="card ov-points" id="ovPointsCard"><div class="panel-heading"><div><h2>交易日观察</h2><p>由最新交易日行情与信号生成</p></div><button type="button" class="text-button" data-jump-view="news">事件信息流 →</button></div><ul class="ov-points-list" id="ovPoints"><li class="ov-skel">加载中…</li></ul></article>
 
@@ -268,11 +274,11 @@ body{background:var(--bg);color:var(--tx);font:var(--fs-2)/1.7 var(--font-body);
   </article>
   </details>
   <details class="ov-fold" id="foldStructure">
-    <summary><span>市场资产类型结构 · 活跃资产 · 市场观察</span><span class="ov-fold-act">展开</span></summary>
+    <summary><span>市场资产类型结构与市场观察</span><span class="ov-fold-act">展开</span></summary>
     <div class="kpis" id="kpis"></div>
     <div class="ov-fold-grid">
     <article class="card geo-sector-card"><div class="panel-heading"><div><h2>市场资产类型结构</h2><p>基金数量分布 · 全部站内行情样本，与地图收录范围独立</p></div><span id="geoUniverseCount" class="neutral-label"></span></div><div id="geoSectorChart" class="geo-sector-chart" aria-label="各资产类型的基金数量和占比"></div></article>
-  <aside class="market-side-stack"><article class="card"><div class="panel-heading"><div><h2>市场观察</h2><p>价格位置与宏观环境</p></div></div><div id="marketContext"></div></article><article class="card"><div class="panel-heading"><div><h2>活跃资产</h2><p>按当日成交额排序</p></div></div><div id="workspaceActive"></div><button class="text-button" data-jump-view="detail">全部上市REITs <svg class="ui-icon " aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#arrow-right"></use></svg></button></article></aside>
+  <aside class="market-side-stack"><article class="card"><div class="panel-heading"><div><h2>市场观察</h2><p>价格位置与宏观环境</p></div></div><div id="marketContext"></div></article></aside>
     </div>
   </details>
   <details class="ov-fold" id="foldPrimary">
@@ -736,19 +742,19 @@ body{background:var(--bg);color:var(--tx);font:var(--fs-2)/1.7 var(--font-body);
 <section id="v-advice" aria-label="配置研究正文">
   <article class="card adv-overview" id="advOverview">
     <!-- 设计师线框 2026-09-30：① 建议 → ② 理由 → ③ 风险红线 → ④ 操作。advice.json 直读（allocation-tools.js），不依赖 data_research.json -->
-    <div class="adv-tier">① 建议 · 本期配置</div>
+    <div class="adv-tier">本期配置</div>
     <header class="adv-hero">
       <div>
         <h2 id="adviceHeadline" class="adv-headline">配置结论加载中…</h2>
         <p class="ov-basis" id="advBasis" hidden></p>
-        <p class="adv-sub num" id="advHeroSub">分权破局重估学派 · advice.json 加载中</p>
+        <p class="adv-sub num" id="advHeroSub">正在读取研究日期与行情日期…</p>
       </div>
-      <p class="adv-legend">颜色只表示配置方向（蓝阶 + ↑↗→↓），<br>涨跌仍用红 / 绿 + ▲▼</p>
+      <p class="adv-legend">蓝色深浅表示配置方向。<br>红色 ▲ 上涨，绿色 ▼ 下跌。</p>
     </header>
     <div class="table-scroll adv-rec-wrap" id="advRecWrap"><table class="matrix adv-rec" id="advRecTable"><thead><tr><th scope="col">大类 / 业态</th><th scope="col">本期</th><th scope="col">一句话理由</th></tr></thead><tbody><tr><td colspan="3" class="note">advice.json 加载中…</td></tr></tbody></table></div>
     <p class="research-caveat" id="advRecNote"></p>
 
-    <div class="adv-tier">② 理由 · 核心证据</div>
+    <div class="adv-tier">核心证据</div>
     <div class="adv-reasons">
       <figure class="adv-reason" id="advReasonClock"><figcaption><h3>时钟读数</h3><p class="note">增长（PMI 偏离 z3）× 利率（Δ10Y 60日）</p></figcaption><div class="adv-mini" id="advMiniClock" role="img" aria-label="增长乘利率时钟读数"></div><p class="adv-reason-read" id="advReadClock">—</p></figure>
       <figure class="adv-reason" id="advReasonSpread"><figcaption><h3>双利差</h3><p class="note">产权 TTM−10Y / 经营权 IRR−国债</p></figcaption><div class="adv-mini" id="advMiniSpread" role="img" aria-label="产权与经营权利差走势"></div><p class="adv-reason-read" id="advReadSpread">—</p></figure>
@@ -792,11 +798,11 @@ body{background:var(--bg);color:var(--tx);font:var(--fs-2)/1.7 var(--font-body);
 <div class="research-entry-grid"><button class="research-entry" data-advice-target="advRights"><span class="entry-number">01</span><b>分权估值</b><p>产权看持续分派，经营权看全周期回收。</p><svg class="ui-icon " aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#arrow-up-right"></use></svg></button><button class="research-entry" data-advice-target="advCash"><span class="entry-number">02</span><b>现金流质量</b><p>从经营收益，核查到每份实际分派。</p><svg class="ui-icon " aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#arrow-up-right"></use></svg></button><button class="research-entry" data-advice-target="advSectors"><span class="entry-number">03</span><b>板块筛选</b><p>把配置条件与证伪信号放在一起比较。</p><svg class="ui-icon " aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#arrow-up-right"></use></svg></button><button class="research-entry" data-advice-target="advRisk"><span class="entry-number">04</span><b>风险压力测试</b><p>查看现金流与贴现率变化的联合影响。</p><svg class="ui-icon " aria-hidden="true"><use href="icons/workspace/lucide.svg?v=1#arrow-up-right"></use></svg></button></div>  </div>
     </details>
 
-    <div class="adv-tier" id="advRedlines">③ 风险 · 红线清单（触发条件 + 当前距离）</div>
+    <div class="adv-tier" id="advRedlines">风险红线与触发条件</div>
     <div class="adv-risks" id="advRiskCards"><p class="note">红线清单加载中…</p></div>
     <details class="research-detail"><summary>展开：学派风险清单（advice.json · risks）</summary><ul class="adv-risk-list" id="advRiskList"></ul></details>
 
-    <div class="adv-tier">④ 操作 · 四步流程</div>
+    <div class="adv-tier">配置流程</div>
     <ol class="adv-steps">
       <li><b>1 看结论</b><p>本期配置方向（上表）；上期数据接入后显示变化。</p></li>
       <li><b>2 核证据</b><p>时钟、利差、Beta 是否指向同一方向。</p></li>
@@ -941,7 +947,7 @@ body{background:var(--bg);color:var(--tx);font:var(--fs-2)/1.7 var(--font-body);
       <input id="instSearch" placeholder="搜索项目名称 / 计划管理人 / 原始权益人" autocomplete="off"
         class="inst-search-inline"></h2>
     <p class="note">来源：上交所债券项目信息平台 / 深交所固定收益信息平台（公开数据整理，感谢 tingdall/reits-dashboard 数据模型）· 点击表头排序 · 状态每日更新</p>
-    <div class="filters mb-8" id="instStatusFilter"></div>
+    <div class="inst-controls"><div class="filters mb-8" id="instStatusFilter"></div><div class="note" id="instMeta"></div></div>
     <div class="table-scroll scroll-panel scroll-panel-xxl" tabindex="0" role="region" aria-label="机构间市场项目表格">
       <table class="matrix" id="instTbl">
         <thead><tr>
@@ -952,20 +958,19 @@ body{background:var(--bg);color:var(--tx);font:var(--fs-2)/1.7 var(--font-body);
         <tbody></tbody>
       </table>
     </div>
-    <div class="note mt-10-flush" id="instMeta"></div>
   </div>
 </section>
 </div><!-- /pg-inst -->
 <div class="page" id="pg-ops" hidden>
 <section class="ops-intro" aria-labelledby="opsHeading">
-<h2 id="opsHeading">从现金流到资产经营，按口径看变化</h2>
+<h2 id="opsHeading">基金经营指标筛选</h2>
 <p class="ops-notice">待原公告复核 · 用户提供的经营数据快照。只作原值展示，不自动影响利差、IRR、预警或配置结论。</p>
 <p id="opsLoad" role="status">首次进入时读取经营数据。</p><button id="opsRetry" type="button" class="secondary-button" hidden>重试加载</button>
 <fieldset class="ops-filters" id="opsFilters" disabled><legend class="sr-only">经营数据筛选</legend>
 <label>报告期<select id="opsPeriod"></select></label><label>业态<select id="opsSector"></select></label><label>核心指标<select id="opsMetric"></select></label><label>统计口径<select id="opsCaliber"></select></label><label>基金名称／代码<input id="opsSearch" type="search" placeholder="搜索基金"></label></fieldset>
 <p id="opsCoverage" aria-live="polite"></p></section>
 <div class="ops-cards" id="opsCards"></div>
-<section class="ops-table-card" aria-labelledby="opsCompareHeading"><h2 id="opsCompareHeading">基金原值对比</h2><p class="note">全部业态默认按各业态核心指标展示（公路看车流，能源看发电量，租赁类看出租率），不作跨业态、跨口径排名。若指定了与业态不匹配的指标，显示“该指标不适用”，与“尚未披露”区分。每页 20 只，可搜索；明细在所选基金行下展开。手机固定名称与核心值，其余字段可横滑；同比栏为“待核资产范围”“含扩募，非同店”或“不可比”，点击可查看原因；在资产范围复核完成前不自动计算同比。</p><p class="note" id="opsCount"></p>
+<section class="ops-table-card" aria-labelledby="opsCompareHeading"><h2 id="opsCompareHeading">基金原值对比</h2><details class="ops-method"><summary>查看指标口径与同比核验说明</summary><p class="note">全部业态默认按各业态核心指标展示（公路看车流，能源看发电量，租赁类看出租率），不作跨业态、跨口径排名。若指定了与业态不匹配的指标，显示“该指标不适用”，与“尚未披露”区分。每页 20 只，可搜索；明细在所选基金行下展开。手机固定名称与核心值，其余字段可横滑；同比栏为“待核资产范围”“含扩募，非同店”或“不可比”，点击可查看原因；在资产范围复核完成前不自动计算同比。</p></details><p class="note" id="opsCount"></p>
 <div class="ops-scroll" tabindex="0" role="region" aria-label="基金经营指标对比表"><table class="matrix ops-comparison"><thead><tr><th scope="col">基金／业态</th><th scope="col">数值</th><th scope="col">单位</th><th scope="col">统计口径</th><th scope="col">含税口径</th><th scope="col">同比核验</th><th scope="col">明细</th></tr></thead><tbody id="opsBody"></tbody></table></div><nav class="ops-pagination" aria-label="基金对比分页"><button id="opsPrev" type="button" class="secondary-button" disabled>上一页</button><span id="opsPageStatus" role="status" aria-live="polite"></span><button id="opsNext" type="button" class="secondary-button" disabled>下一页</button></nav></section>
 <p class="note">尚未披露不等于零；“该指标不适用”不代表没有经营数据。ALL 为基金层，项目按资产ID核验归属，二者不加总。税口径均未说明不证明可比。<a href="research/operating-data-rules.md">查看口径规则</a></p>
 </div>
@@ -980,11 +985,11 @@ body{background:var(--bg);color:var(--tx);font:var(--fs-2)/1.7 var(--font-body);
 </footer>
 </div><!-- /workspace -->
 
-<script src="ui-utils.js?v=20261119-perf" defer></script>
-<!-- 首屏结论所需的轻量脚本在前：数据就绪即渲染横幅与 4 张卡片，不等待 app.js（研究/图表逻辑） -->
+<script src="ui-utils.js?v=20261218-market" defer></script>
+<!-- 收盘快照和研究指标按各自的数据加载进度渲染 -->
 <!-- allocation-tools / 经营数据 / 基金档案 在进入对应视图时再加载，避免首屏下载 -->
 <script src="data-status.js?v=20261005-designr3" defer></script>
-<script src="workspace.js?v=20261119-perf" defer></script>
+<script src="workspace.js?v=20261218-market" defer></script>
 <script src="app.js?v=20261119-layout" defer></script>
 <!-- design-r3: non-first-paint scripts after idle — tender feed / geography map / page-agent launcher -->
 <script>
