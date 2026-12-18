@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 210" fill="none">
+  <title>滨江金融区与跨江大桥</title>
+  <defs>
+    <linearGradient id="glass" x2="1" y2=".3">
+      <stop stop-color="#153b76"/><stop offset=".38" stop-color="#4989d5"/><stop offset=".45" stop-color="#2965ad"/><stop offset="1" stop-color="#133366"/>
+    </linearGradient>
+    <linearGradient id="edge" x2=".7" y2="1">
+      <stop stop-color="#b9e7ff"/><stop offset=".53" stop-color="#539bf5"/><stop offset="1" stop-color="#295088"/>
+    </linearGradient>
+    <linearGradient id="mist" x2="0" y2="1">
+      <stop stop-color="#7cbcfe" stop-opacity="0"/><stop offset="1" stop-color="#71aeff" stop-opacity=".55"/>
+    </linearGradient>
+    <pattern id="floors" width="6" height="4" patternUnits="userSpaceOnUse">
+      <path stroke="#a5d8ff" stroke-width=".6" d="M0 0h6M1 0v4" opacity=".64"/>
+    </pattern>
+    <pattern id="lights" width="19" height="15" patternUnits="userSpaceOnUse">
+      <path stroke="#88caff" stroke-width="1.2" d="M0 2h2m1 0h6m3 0h4M3 6h2m1 0h2m6 0h5M1 10h5m4 0h5m-9 4h4m4 0h2"/>
+      <path stroke="#ffe4a5" d="M8 6h3m6 4h1M1 14h3"/>
+    </pattern>
+    <g id="office" stroke="#80bafa" stroke-width=".65">
+      <path d="M0 0l17-5 10 4v95H0z" fill="#204d88"/>
+      <path d="M0 0l17-5v99H0z" fill="url(#floors)"/>
+      <path d="M17-5l10 4v95H17z" fill="#113064"/>
+      <path d="M19 0v94m3-93v94m3-92v94" opacity=".5"/>
+    </g>
+    <g id="block">
+      <path fill="#14356d" d="M0 50V4h4V0h21v4h6v46z"/>
+      <path fill="url(#lights)" opacity=".79" d="M2 50V6h27v44z"/>
+      <path d="M0 50V4h4V0h21v4h6v46" stroke="#77b4ff" stroke-width=".8"/>
+    </g>
+    <g id="cables" stroke="#a9d8ff" stroke-width=".7">
+      <path d="M0 3l108 73M0 9l96 67M0 15l84 61M0 21l72 55M0 27l60 49M0 33l48 43M0 39l36 37M0 45l24 31"/>
+    </g>
+    <path id="spire" d="M469 173Q512 87 503 17Q516 10 527 15Q544 83 521 173Z"/>
+  </defs>
+  <!-- 远岸和玻璃幕墙 -->
+  <path fill="url(#mist)" d="M0 181h640V65h-24v28h-22v-8h-12v34h-19V64h-30v36h-54V77h-13v39h-17V49h-11v56h-57V67h-17v36h-6V90h-22v39h-10V79h-21v63h-11v-38h-36v32h-25v-19h-14v19h-28v-8h-18v28H0Z"/>
+  <g opacity=".56">
+    <use xlink:href="#office" x="279" y="111"/><use xlink:href="#office" x="312" y="98"/>
+    <use xlink:href="#office" x="368" y="100"/><use xlink:href="#office" x="412" y="79"/>
+    <use xlink:href="#office" x="552" y="95"/><use xlink:href="#office" x="616" y="68"/>
+  </g>
+  <!-- 江岸塔楼 -->
+  <g stroke="#a3d6ff" stroke-width="1">
+    <path d="M346 33v37m-2-16v22h4V54M340 82l-4 62-18 30h10l17-29h3l16 29h11l-20-34-3-58Z" fill="url(#glass)"/>
+    <path d="M346 76v100M340 137l4-53m8 53l-4-53M340 106h12m-12 3h12"/>
+    <circle cx="346" cy="76" r="9" fill="url(#glass)"/><circle cx="346" cy="134" r="17" fill="url(#glass)"/>
+    <path d="M337 76h18m-16-4h14m-14 8h14m-24 54h34m-33-5h32m-32 10h32m-29 5h26m-26-20h26"/>
+    <path d="M432 177V43l32-3 7 137zM438 49l10 20 11-22z" fill="#245695" fill-rule="evenodd"/>
+    <path d="M449 69l16-28 6 136h-25Z" fill="url(#glass)"/>
+    <path d="M432 45l17 24-3 108h-14z" fill="url(#floors)"/>
+    <path d="M434 72l12 26-12 26 12 26m0-78-12 26 12 26-12 26M461 56l3 115" opacity=".72"/>
+    <path d="M392 170v-55h4V94h3V78h4V67h4V54h2V42h2v12h3v13h3v11h4v16h3v21h4v55Z" fill="url(#glass)"/>
+    <path d="M394 170v-55h4V94h3V78h4V67h10v11h4v16h3v21h4v55Z" fill="url(#floors)"/>
+    <path d="M410 65v103m-7-85v85m14-85v85M395 116h31m-29-21h26m-23-16h20"/>
+    <use xlink:href="#spire" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.6"/>
+    <use xlink:href="#spire" fill="url(#floors)" opacity=".6"/>
+    <path d="M504 17q26 42 14 150M507 16q16 71-21 150M525 15q6 70-48 150M509 15q25 63-7 159" opacity=".82"/>
+    <path d="M502 20l25 2m-25 14 28 3m-29 18 31 1m-34 20 34 2m-40 19 39 5m-46 16 44 6m-51 17 47 4" opacity=".76"/>
+    <path d="M570 169V69l18-11 18 11v100" fill="url(#glass)"/>
+    <path d="M570 169V69l18-11v111z" fill="url(#floors)"/>
+    <path d="M594 64v105m5-103v103"/>
+  </g>
+  <use xlink:href="#office" x="254" y="129"/><use xlink:href="#office" x="360" y="127"/>
+  <use xlink:href="#office" x="459" y="113"/><use xlink:href="#office" x="530" y="95"/>
+  <use xlink:href="#office" x="605" y="102"/>
+  <path d="M150 182v-22h39v7h35v-21h33v17h26v-38h24v34h26v-8h65v9h25v-24h13v21h65v-28h26v18h46v-6h67v41z" fill="#15386c"/>
+  <use xlink:href="#block" x="245" y="155"/><use xlink:href="#block" x="289" y="141"/>
+  <use xlink:href="#block" x="315" y="158"/><use xlink:href="#block" x="373" y="149"/>
+  <use xlink:href="#block" x="407" y="136"/><use xlink:href="#block" x="439" y="151"/>
+  <use xlink:href="#block" x="501" y="143"/><use xlink:href="#block" x="538" y="151"/>
+  <use xlink:href="#block" x="560" y="129"/><use xlink:href="#block" x="597" y="147"/>
+  <!-- 斜拉桥及滨江灯带 -->
+  <path d="M0 182h640v28H0z" fill="#112f5e"/>
+  <path d="M140 182h500m-452 4h452m-368 6h45m20 1h74m42-1h48m77 3h62M310 202h65m94-2h70m-49 4h64" stroke="#609eea" opacity=".76"/>
+  <path d="M325 183h315m-257 6h77m33 0h46m-202 8h27m206-6h59" stroke="#ffdb98" stroke-dasharray="2 4 6 2"/>
+  <g transform="translate(200 79)">
+    <use xlink:href="#cables"/><use xlink:href="#cables" transform="scale(-1 1)"/>
+    <path d="M-8 113L-2 0h4l9 113H6L0 50l-3 63Z" fill="#5086ca" stroke="#aeceff"/>
+    <path d="M-200 73l507 4v5l-507-2" fill="#183664" stroke="#8fcaff"/>
+    <path d="M-200 73l507 4" stroke="#ffe3ab" stroke-width="1.4"/>
+    <path d="M-117 79v39m54-39v37m127-35v30m52-30v27m46-27v24m41-24v23m37-23v21m37-21v21" stroke="#7faee9" stroke-width="3"/>
+  </g>
+  <g fill="#fff1ce"><circle cx="346" cy="33" r="1.5"/><circle cx="410" cy="41" r="1.3"/><circle cx="200" cy="78" r="1.5"/></g>
+</svg>

@@ -172,7 +172,14 @@
     return { rate: rate, stance: stance || null, conclusion: conclusion, basis: basis, spreadBasis: spreadBasis,
       spreadSkip: spreadSkip, overrideNote: overrideNote, aux: aux, used: used, excluded: excluded };
   }
-  var HOME = {bannerModel:bannerModel, normalizedSeries:normalizedSeries, clockBanner:clockBanner, clockCard:clockCard, spreadCard:spreadCard, marketCard:marketCard, tsfCard:tsfCard, todayPoints:todayPoints, shortStamp:shortStamp, sgnNum:sgnNum, fmtAmount:fmtAmount};
+  // 排行仅在视图中排序，空值不参与排名，原始个券数组保留原顺序。
+  function rankedAssets(rows, order) {
+    var key = order === 'amount' ? 'amount' : 'pct';
+    return rows.filter(function (r) { return num(r[key]); })
+      .sort(function (a, b) { return order === 'fall' ? a[key] - b[key] : b[key] - a[key]; })
+      .slice(0, 7);
+  }
+  var HOME = {rankedAssets:rankedAssets, bannerModel:bannerModel, normalizedSeries:normalizedSeries, clockBanner:clockBanner, clockCard:clockCard, spreadCard:spreadCard, marketCard:marketCard, tsfCard:tsfCard, todayPoints:todayPoints, shortStamp:shortStamp, sgnNum:sgnNum, fmtAmount:fmtAmount};
   if (typeof module !== 'undefined' && module.exports) module.exports = HOME;
   if (!root.document) return;
   var doc = root.document, activeAdvice = 'advOverview', chart, series, days = 60;
@@ -198,19 +205,10 @@
     $('sidebar').inert = !open && root.innerWidth < 768;
     if (open) $('tbNav').querySelector('button.on').focus();
   }
-  var labels = {
-    pano:['市场总览','从全市场表现，到每一项底层资产。'],
-    research:['研究分析','价格、周期与资产基本面的多维观察。'],
-    advice:['配置与风险','面向专业投资者的估值、现金流与风险监测框架。'],
-    ops:['经营数据','按业态、报告期和统计口径核对资产经营。'],
-    inst:['机构间市场','机构间REITs项目与市场动态。']
-  };
+  var labels = { pano:'市场总览', research:'研究分析', advice:'配置与风险', ops:'经营数据', inst:'机构间市场' };
   function pageChanged(pg) {
-    var label = labels[pg] || labels.pano;
-    $('workspaceTitle').textContent = $('workspaceLocation').textContent = label[0];
-    $('workspaceSubtitle').textContent = label[1];
+    $('workspaceTitle').textContent = labels[pg] || labels.pano;
     $('exportMarket').hidden = pg !== 'pano';
-    doc.querySelector('.heading-sketch').hidden = pg !== 'pano';
     selectAdviceForTarget($(activeAdvice));
     var wasOpen = doc.body.classList.contains('sidebar-open');
     drawer(false);
@@ -231,14 +229,23 @@
     $('workspaceTrendPeriod').textContent = rows[0].date + ' — ' + last.date;
     var summary='全市场等权价格指数，区间首日100，区间变化'+signed(last.value-100)+'。左右键查看日期。';
     el.setAttribute('aria-label',summary); el.setAttribute('role','group'); el.tabIndex=0;
-    var w=Math.max(280,el.clientWidth), h=Math.max(160,el.clientHeight), left=35, right=w-12, top=12, bottom=h-28;
+    var w=Math.max(220,el.clientWidth), h=Math.max(160,el.clientHeight), left=44, right=w-12, top=12, bottom=h-28;
     var values=rows.map(function(r){return r.value;}), min=Math.min.apply(null,values), max=Math.max.apply(null,values), pad=Math.max((max-min)*.1,.2);
     var low=min-pad, high=max+pad, x=function(i){return left+i/Math.max(1,rows.length-1)*(right-left);}, y=function(v){return bottom-(v-low)/(high-low)*(bottom-top);};
     var points=rows.map(function(r,i){return x(i).toFixed(2)+','+y(r.value).toFixed(2);});
-    var grid='';
-    for(var t=0;t<4;t++){var v=low+(high-low)*t/3, gy=y(v);grid+='<line class="trend-grid" x1="'+left+'" x2="'+right+'" y1="'+gy+'" y2="'+gy+'"/><text class="trend-axis" x="'+(left-8)+'" y="'+(gy+3)+'" text-anchor="end">'+v.toFixed(high-low<4?1:0)+'</text>';}
-    [0,Math.floor((rows.length-1)/2),rows.length-1].forEach(function(i){grid+='<text class="trend-axis" x="'+x(i)+'" y="'+(h-7)+'" text-anchor="'+(i===0?'start':i===rows.length-1?'end':'middle')+'">'+esc(rows[i].date.slice(5))+'</text>';});
-    el.innerHTML='<svg class="trend-svg" viewBox="0 0 '+w+' '+h+'" aria-hidden="true"><defs><linearGradient id="marketTrendFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--accent)" stop-opacity=".13"/><stop offset="1" stop-color="var(--accent)" stop-opacity=".01"/></linearGradient></defs>'+grid+'<path fill="url(#marketTrendFill)" d="M'+left+','+bottom+' L'+points.join(' L')+' L'+right+','+bottom+'Z"/><polyline class="trend-line" points="'+points.join(' ')+'"/><circle class="trend-endpoint" cx="'+x(rows.length-1)+'" cy="'+y(last.value)+'" r="3"/><g class="trend-cursor" visibility="hidden"><line x1="0" x2="0" y1="'+top+'" y2="'+bottom+'"/><circle r="4"/></g></svg><div class="trend-tooltip" hidden><b></b><span></span></div>';
+    var grid = '', ticks = w < 450 ? 3 : 6;
+    for (var t = 0; t <= 4; t++) {
+      var v = low + (high - low) * t / 4, gy = y(v);
+      grid += '<line class="trend-grid" x1="' + left + '" x2="' + right + '" y1="' + gy + '" y2="' + gy + '"/>' +
+        '<text class="trend-axis" x="' + (left-8) + '" y="' + (gy+4) + '" text-anchor="end">' + v.toFixed(high-low<4 ? 2 : 1) + '</text>';
+    }
+    ticks = Math.min(ticks, rows.length);
+    for (var j = 0; j < ticks; j++) {
+      var idx = Math.round(j * (rows.length - 1) / Math.max(1, ticks - 1));
+      grid += '<text class="trend-axis" x="' + x(idx) + '" y="' + (h-5) + '" text-anchor="' +
+        (j===0 ? 'start' : j===ticks-1 ? 'end' : 'middle') + '">' + esc(rows[idx].date.slice(5)) + '</text>';
+    }
+    el.innerHTML='<svg class="trend-svg" viewBox="0 0 '+w+' '+h+'" aria-hidden="true"><defs><linearGradient id="marketTrendFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--accent)" stop-opacity=".23"/><stop offset="1" stop-color="var(--accent)" stop-opacity=".01"/></linearGradient></defs>'+grid+'<path fill="url(#marketTrendFill)" d="M'+left+','+bottom+' L'+points.join(' L')+' L'+right+','+bottom+'Z"/><polyline class="trend-line" points="'+points.join(' ')+'"/><circle fill="var(--accent)" opacity=".13" cx="'+x(rows.length-1)+'" cy="'+y(last.value)+'" r="8"/><circle class="trend-endpoint" cx="'+x(rows.length-1)+'" cy="'+y(last.value)+'" r="4"/><g class="trend-cursor" visibility="hidden"><line x1="0" x2="0" y1="'+top+'" y2="'+bottom+'"/><circle r="4"/></g></svg><div class="trend-tooltip" hidden><b></b><span></span></div>';
     var svg=el.querySelector('svg'), cursor=el.querySelector('.trend-cursor'), tip=el.querySelector('.trend-tooltip'), index=rows.length-1;
     function inspect(i,keyboard){index=Math.max(0,Math.min(rows.length-1,i));var point=rows[index],px=x(index),py=y(point.value);cursor.setAttribute('visibility','visible');var line=cursor.querySelector('line');line.setAttribute('x1',px);line.setAttribute('x2',px);var dot=cursor.querySelector('circle');dot.setAttribute('cx',px);dot.setAttribute('cy',py);tip.hidden=false;tip.style.left=Math.min(w-142,Math.max(8,px-65))+'px';tip.style.top='0px';tip.querySelector('b').textContent=point.date;tip.querySelector('span').textContent='等权指数 '+point.value.toFixed(2);if(keyboard)el.setAttribute('aria-label',summary+' '+point.date+'，'+point.value.toFixed(2));}
     el.onpointermove=function(e){var box=svg.getBoundingClientRect(),px=(e.clientX-box.left)*w/box.width;inspect(Math.round((px-left)/(right-left)*(rows.length-1)),false);};
@@ -286,9 +293,9 @@
       (m.overrideNote ? '<small class="ov-basis-note">' + esc(m.overrideNote) + '</small>' : '') +
       (m.aux ? '<small class="ov-basis-aux">' + esc(m.aux) + '</small>' : '');
     ['ovBasis', 'advBasis'].forEach(function (id) { var el = $(id); if (el) { el.innerHTML = basisHtml; el.hidden = false; } });
-    if ($('ovBasisSummary')) $('ovBasisSummary').innerHTML = esc(m.basis) + (m.spreadSkip ? '<small>' + esc(m.spreadSkip) + '</small>' : '');
+    if ($('ovBasisSummary')) $('ovBasisSummary').innerHTML = esc(m.basis.replace(/^依据：时钟·/, '')) + (m.spreadSkip ? '<small>' + esc(m.spreadSkip) + '</small>' : '');
     if ($('ovMethodLabel')) $('ovMethodLabel').textContent = m.overrideNote ? '判断依据与口径 · 含降档说明' : '判断依据与口径';
-    $('ovUpdated').textContent = '数据更新于 ' + shortStamp(data.updated || data.lastTradeDate);
+    $('ovUpdated').textContent = advice && advice.asOfResearch ? '研究日 ' + advice.asOfResearch : '研究日期待核';
     if (b.switchTag) {
       $('ovSwitchTag').innerHTML = '<span class="ov-tag-switch" title="时钟读数较上一交易日发生切换">信号切换</span>';
       var note = $('ovSwitchNote');
@@ -304,9 +311,6 @@
   }
   function renderHome(data, panel, stance, advice) {
     var rc = data.cycle && data.cycle.rateClock, DS = root.ReitsDataStatus;
-    var rows = data.reits || [];
-    var sectors = {}; rows.forEach(function (r) { if (r.sector) sectors[r.sector] = 1; });
-    $('ovUniverse').textContent = '全市场 ' + rows.length + ' 只 · ' + Object.keys(sectors).length + ' 个业态';
     var rv = data.revaluation;
     if (rv && rv.stage) $('ovReval').innerHTML = '<button type="button" class="ov-link ov-link-sub" data-ov-view="cycle" data-ov-anchor="revalFull">资产重估：' + esc(rv.stage) + ' · ' + esc(rv.score) + '/4 →</button>';
     renderBanner(data, stance || null, panel || null, advice || null);
@@ -347,17 +351,6 @@
       }
       cardShell(el, '产权利差分位', { 'data-ov-view': 'strategy', 'data-ov-anchor': 'panelL2Spreads', 'title': sp.tip || '' }, spInner, spState);
       if (DS && DS.fromPropertySpread) dsApply(el, DS.fromPropertySpread(panel));
-    }
-    // 3 · 市场今日
-    var m = marketCard(data); el = $('ovCardMarket');
-    if (el) {
-      cardShell(el, '最近交易日', { 'data-ov-view': 'sector', 'data-ov-anchor': 'v-sector' },
-        '<div class="ov-big">' + pctSpan(m.pct) + '</div>' +
-        '<p class="ov-note">' + esc(m.name) + (m.code ? ' ' + esc(m.code) : '') + (m.close != null ? ' · ' + m.close.toFixed(2) : '') + '</p>' +
-        '<p class="ov-note">成交额 <b>' + fmtAmount(m.amount) + '</b></p>' +
-        '<p class="ov-note">上涨 <b class="up no-arrow">' + m.up + '</b> · 下跌 <b class="down no-arrow">' + m.down + '</b> · 平 ' + m.flat + '</p>' +
-        '<div class="ov-foot"><span>' + (m.source === 'index' ? '等权 ' + pctSpan(m.equalPct) : '指数缺失，按等权计') + '</span></div>');
-      if (DS && DS.fromMarketIndex) dsApply(el, DS.fromMarketIndex(data.marketIndex, data.lastTradeDate));
     }
     // 4 · 社融脉冲
     var tsf = data.cycle && data.cycle.tsfImpulse, t = tsfCard(tsf); el = $('ovCardTsf');
@@ -410,29 +403,107 @@
     });
     doc.addEventListener('keydown', function (e) {
       if (e.key !== 'Enter' && e.key !== ' ') return;
-      var t = e.target.closest && e.target.closest('.ov-card[role="link"]');
+      var t = e.target.closest && e.target.closest('[data-ov-view][role="link"]');
       if (!t || t !== e.target) return;
       e.preventDefault(); t.click();
     });
   }
+  function renderClose(data) {
+    var m = marketCard(data), rows = data.reits || [], el = $('ovCardMarket');
+    var close = m.source === 'index' && m.close != null ? m.close.toFixed(2) : '';
+    el.innerHTML = '<h3>' + esc(m.name) + ' <small>' + esc(m.code) + '</small><span class="quote-date">' + esc(data.lastTradeDate) + '</span></h3>' +
+      '<div class="quote">' + close + pctSpan(m.pct) + '</div>' +
+      '<p>' + (m.source === 'index' ? '等权日涨跌 ' + pctSpan(m.equalPct) : '指数缺失，按等权计') + '</p>';
+    el.removeAttribute('aria-busy');
+    el.setAttribute('role', 'link');
+    el.tabIndex = 0;
+    el.title = '查看板块轮动';
+    el.dataset.ovView = 'sector';
+    if (root.ReitsDataStatus) dsApply(el, root.ReitsDataStatus.fromMarketIndex(data.marketIndex));
+    var amount = rows.some(function (r) { return num(r.amount); }) ? fmtAmount(m.amount).split(' ') : null;
+    $('turnoverValue').innerHTML = amount ? amount[0] + '<small>' + (amount[1] || '') + '元</small>' : '—';
+    var sectors = new Set(rows.map(function (r) { return r.sector; }).filter(Boolean));
+    $('ovUniverse').textContent = '覆盖 ' + m.count + ' 只 · ' + sectors.size + ' 个板块';
+    var total = m.up + m.down + m.flat;
+    if (!total) { $('breadthCounts').textContent = '暂无涨跌数据'; return; }
+    [['up', '涨', m.up], ['flat', '平', m.flat], ['down', '跌', m.down]].forEach(function (part) {
+      var label = doc.createElement('span'), bar = doc.createElement('i');
+      label.className = bar.className = 'breadth-' + part[0];
+      label.innerHTML = '<b>' + part[2] + '</b>' + part[1];
+      $('breadthCounts').append(label);
+      if (part[2]) { bar.style.flexGrow = part[2]; $('breadthBar').append(bar); }
+    });
+  }
+
+  function renderLeaders(rows, order) {
+    var host = $('workspaceActive');
+    host.replaceChildren();
+    rankedAssets(rows, order).forEach(function (r, i) {
+      var b = doc.createElement('button');
+      b.className = 'active-asset';
+      b.innerHTML = '<span class="asset-rank">' + (i + 1) + '</span><span class="asset-name">' +
+        esc(r.name) + '</span>' + pctSpan(r.pct) + '<small>' + esc(r.code) +
+        ' · ' + esc(r.sector) + '</small><span>' + (num(r.amount) ? fmtAmount(r.amount) + '元' : '—') + '</span>';
+      b.addEventListener('click', function () { root.location.hash = '/detail/' + r.code; });
+      host.append(b);
+    });
+    if (!host.children.length) host.textContent = '暂无可排名数据';
+  }
+
+  // 板块图标与板块名同时呈现。未来新增的业态使用通用建筑图标。
+  var sectorIcons = {
+    '产业园':'M3 21V9l6 3V8l6 4V4h5v17ZM7 16h1m4 0h1m4 0h1',
+    '仓储物流':'M3 21V8l9-5 9 5v13ZM7 21V11h10v10M7 14h10M7 17h10',
+    '保租房':'M2 11l10-8 10 8M5 9v12h14V9M10 21v-7h4v7',
+    '商业不动产':'M3 21h18M5 21V5l9-2v18m0-12h5v12M8 9h3m-3 4h3m-3 4h3',
+    '市政环保':'M20 3C18 6 4 3 4 13a7 7 0 0 0 7 7C21 20 21 9 20 3ZM3 21l12-11',
+    '数据中心':'M3 4h18v6H3zM3 14h18v6H3zM6 7h1m-1 10h1m9-10h2m-2 10h2',
+    '消费':'M5 7h14l2 14H3zM9 10V6a3 3 0 0 1 6 0v4',
+    '能源':'M14 2L4 14h7l-1 8 10-12h-7z',
+    '高速公路':'M2 21L8 3m8 0 6 18M12 3v3m0 4v3m0 4v4'
+  };
   var sectorKey = 'pct';
   function renderSectors(rows) {
     var groups = {}; rows.forEach(function (r) { var v = r[sectorKey]; if (num(v)) { (groups[r.sector] = groups[r.sector] || []).push(v); } });
     var sectors = Object.keys(groups).map(function (k) { return { name: k, value: groups[k].reduce(function (a, b) { return a + b; }, 0) / groups[k].length }; }).sort(function (a, b) { return b.value - a.value; });
-    var max = Math.max.apply(null, sectors.map(function (r) { return Math.abs(r.value); }).concat([.01]));
-    $('workspaceSectors').replaceChildren();
+    // 所有条形共享零轴和刻度，保留正负方向，在单边行情中为另一侧留出余量。
+    var high = Math.max(0, sectors.length ? sectors[0].value : 0);
+    var low = Math.min(0, sectors.length ? sectors[sectors.length - 1].value : 0);
+    var extent = Math.max(high, -low, .01);
+    high = Math.max(high, extent * .3);
+    low = Math.min(low, -extent * .3);
+    var zero = -low / (high - low) * 100;
+    var host = $('workspaceSectors');
+    host.replaceChildren();
+    host.style.setProperty('--zero', zero + '%');
+    if (!sectors.length) host.textContent = '暂无该区间的板块数据';
     sectors.forEach(function (r) {
       var b = doc.createElement('button'); b.className = 'sector-line';
-      var label = doc.createElement('span'); label.className = 'sector-label'; label.textContent = r.name;
+      var label = doc.createElement('span'); label.className = 'sector-label';
+      var path = Object.hasOwn(sectorIcons, r.name) ? sectorIcons[r.name] : sectorIcons['商业不动产'];
+      label.innerHTML = '<svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="' + path + '"/></svg>' + esc(r.name);
       var track = doc.createElement('span'); track.className = 'sector-track';
-      var bar = doc.createElement('i'); bar.style.width = Math.abs(r.value) / max * 100 + '%'; bar.style.background = 'var(--' + (r.value >= 0 ? 'up' : 'down') + ')'; track.append(bar);
-      var value = doc.createElement('span'); value.className = 'sector-value ' + (r.value > 0 ? 'up' : r.value < 0 ? 'down' : 'flat'); value.textContent = sgnNum(r.value, 2) + '%';
+      var bar = doc.createElement('i');
+      bar.style.width = Math.abs(r.value) / (high - low) * 100 + '%';
+      bar.className = r.value >= 0 ? 'gain' : 'loss';
+      track.append(bar);
+      var value = doc.createElement('span');
+      value.className = 'sector-value no-arrow ' + (r.value > 0 ? 'up' : r.value < 0 ? 'down' : 'flat');
+      value.textContent = sgnNum(r.value, 2) + '%';
       b.append(label, track, value);
-      b.title = r.name + ' ' + (sectorKey === 'pct' ? '最近交易日' : '近 1 月') + ' ' + value.textContent;
-      b.addEventListener('click', function () { var chip = Array.from(doc.querySelectorAll('#hmSectorChips button')).find(function (x) { return x.dataset.s === r.name; }); if (chip) chip.click(); $('heatmapCard').scrollIntoView({ block: 'start' }); });
-      $('workspaceSectors').append(b);
+      b.title = '查看' + r.name + '板块' + ({pct:'当日',ret5:'5日',ret20:'20日'})[sectorKey] + '热力图';
+      b.addEventListener('click', function () {
+        var chip = Array.from(doc.querySelectorAll('#hmSectorChips button')).find(function (x) { return x.dataset.s === r.name; });
+        var range = doc.querySelector('#hmRange [data-r="' + sectorKey + '"]');
+        if (range && !range.classList.contains('on')) range.click();
+        if (chip) chip.click();
+        $('heatmapCard').scrollIntoView({ block: 'start' });
+        if (chip) chip.focus({preventScroll:true});
+      });
+      host.append(b);
     });
   }
+
   function loadTrendLazily() {
     var el = $('workspaceTrend'), started = false;
     function start() {
@@ -449,6 +520,7 @@
   }
   function init() {
     bindHomeNav();
+    if (root.bindSegmentKeys) ['workspaceRange', 'sectorRange', 'rankRange'].forEach(function (id) { root.bindSegmentKeys($(id)); });
     selectAdviceForTarget($(activeAdvice)); drawer(false);
     // 示意图只切换解释，不读取或改写财务模型。
     var explanations = {
@@ -482,7 +554,7 @@
       if(e.key==='Escape'){drawer(false);$('sidebarToggle').focus();}
       if(e.key==='Tab') {var items=Array.from($('sidebar').querySelectorAll('a,button')).filter(function(x){return !x.disabled;});var i=items.indexOf(doc.activeElement);if(e.shiftKey&&i<=0){e.preventDefault();items[items.length-1].focus();}else if(!e.shiftKey&&i===items.length-1){e.preventDefault();items[0].focus();}}
     });
-    doc.querySelectorAll('[data-advice-target]').forEach(function(b){b.addEventListener('click',function(){doc.querySelector('#tbNav [data-pg="advice"]').click();selectAdviceForTarget($(b.dataset.adviceTarget));window.scrollTo({top:0,behavior:'auto'});});});
+    doc.querySelectorAll('[data-advice-target]').forEach(function(b){b.addEventListener('click',function(){var tab=doc.querySelector('#adviceSub [data-scroll="'+b.dataset.adviceTarget+'"]');if(tab)tab.click();});});
     doc.querySelectorAll('[data-jump-view]').forEach(function(b){b.addEventListener('click',function(){var target=doc.querySelector('#subbar [data-v="'+b.dataset.jumpView+'"]');if(target)target.click();});});
     $('workspaceRange').addEventListener('click',function(e){var b=e.target.closest('[data-days]');if(!b)return;days=Number(b.dataset.days);this.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',String(x===b));});renderTrend();});
     new MutationObserver(function(){if(series)renderTrend();}).observe(doc.documentElement,{attributes:true,attributeFilter:['data-theme']});
@@ -492,12 +564,38 @@
       var data=root.REITS_DATA, rows=data.reits||[];
       $('workspaceDate').textContent=data.lastTradeDate||'日期未提供';
       Array.from($('kpis').children).slice(4).forEach(function(el){$('marketContext').append(el);});
+      renderClose(data);
+      if (data.updated) {
+        $('workspaceDate').title = '行情更新于 ' + data.updated;
+        // 将原有状态行按字段分行，便于在窄侧栏核对日期和来源。
+        var meta = $('meta');
+        if (meta.textContent.includes(' · ')) {
+          meta.textContent = meta.textContent.split(' · ').join('\n');
+        }
+      }
       renderSectors(rows);
       $('sectorRange').addEventListener('click',function(e){var b=e.target.closest('[data-k]');if(!b)return;sectorKey=b.dataset.k;this.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',String(x===b));});renderSectors(rows);});
-      rows.filter(function(r){return Number.isFinite(r.amount);}).sort(function(a,b){return b.amount-a.amount;}).slice(0,5).forEach(function(r){var b=doc.createElement('button');b.className='active-asset';var name=doc.createElement('span');name.textContent=r.name;var pct=doc.createElement('span');pct.textContent=Number.isFinite(r.pct)?signed(r.pct):'—';var code=doc.createElement('small');code.textContent=r.code;var amount=doc.createElement('span');amount.textContent=(r.amount/1e4).toFixed(0)+' 万元';b.append(name,pct,code,amount);b.addEventListener('click',function(){root.location.hash='/detail/'+r.code;});$('workspaceActive').append(b);});
+      renderLeaders(rows, 'amount');
+      $('rankRange').addEventListener('click', function (e) {
+        var button = e.target.closest('[data-order]');
+        if (!button) return;
+        this.querySelectorAll('button').forEach(function (b) {
+          b.classList.toggle('on', b === button);
+          b.setAttribute('aria-pressed', String(b === button));
+        });
+        renderLeaders(rows, button.dataset.order);
+      });
       $('exportMarket').addEventListener('click',function(){var csv=[['代码','名称','板块','收盘价','当日涨跌幅(%)','成交额(元)']].concat(rows.map(function(r){return [r.code,r.name,r.sector,r.close,r.pct,r.amount];})).map(function(row){return row.map(function(v){return '"'+String(v==null?'':v).replace(/"/g,'""')+'"';}).join(',');}).join('\r\n');var url=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}));var a=doc.createElement('a');a.href=url;a.download='REITs行情-'+data.lastTradeDate+'.csv';a.click();setTimeout(function(){URL.revokeObjectURL(url);},1000);});
       loadTrendLazily();
-    }).catch(function(){pageChanged('advice');$('workspaceDate').textContent='行情暂不可用';});
+    }).catch(function (error) {
+      $('workspaceDate').textContent = '行情暂不可用';
+      $('ovCardMarket').textContent = '行情加载失败，请刷新重试。';
+      $('ovCardMarket').removeAttribute('aria-busy');
+      $('workspaceTrend').textContent = $('workspaceSectors').textContent = '暂无行情数据';
+      $('workspaceTrendPeriod').textContent = '';
+      $('ovHero').hidden = $('ovCards').hidden = true;
+      root.console.warn('行情初始化失败', error);
+    });
   }
 
   // 首屏结论：脚本执行时 DOM 已解析（defer），数据 + 面板 + advice 就绪即一次性渲染（横幅只渲染一次，避免文字增长造成 CLS）

@@ -33,8 +33,8 @@ test("lazy CSS/JS for operating data, fund archive and allocation tools are not 
   assert.doesNotMatch(html, /<script[^>]+src="research\/operating-data\.js/);
   assert.doesNotMatch(html, /<script[^>]+src="research\/fund-archive\.js/);
   assert.doesNotMatch(html, /<script[^>]+src="allocation-tools\.js/);
-  assert.match(html, /<script src="ui-utils\.js\?v=20261119-perf" defer>/);
-  assert.match(html, /<script src="workspace\.js\?v=20261119-perf" defer>/);
+  assert.match(html, /<script src="ui-utils\.js\?v=20261218-market" defer>/);
+  assert.match(html, /<script src="workspace\.js\?v=20261218-market" defer>/);
   assert.match(html, /<script src="app\.js\?v=20261119-layout" defer>/);
   assert.match(html, /<link rel="stylesheet" href="fonts\.css/);
   assert.match(html, /<link rel="stylesheet" href="styles\.css/);
