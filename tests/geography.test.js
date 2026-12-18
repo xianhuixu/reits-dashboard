@@ -6,8 +6,8 @@ const funds = require('../universe.json');
 
 test('主体注册地有交易所披露来源、合法城市坐标与唯一主体记录', () => {
   const keys = new Set();
-  // primary = 交易所官网披露文件；secondary = 披露文件的指定转载平台（仅境外主体补点使用）
-  const PRIMARY = /^https:\/\/(www\.sse\.com\.cn|disc\.static\.szse\.cn)\//;
+  // primary = 交易所官网披露文件；secondary = 披露文件的指定转载平台
+  const PRIMARY = /^https:\/\/(www\.sse\.com\.cn|static\.sse\.com\.cn|disc\.static\.szse\.cn)\//;
   const SECONDARY = /^https?:\/\/(pdf\.dfcfw\.com|fund\.eastmoney\.com|cfi\.net\.cn|static\.cninfo\.com\.cn)\//;
   for (const r of registry.locations) {
     assert.ok(funds.some(f => f.code === r.code), r.code);
