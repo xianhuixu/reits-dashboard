@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 03:05:00",
+ "updated": "2026-12-24 00:40:34",
  "ndrc": [
   {
    "name": "招商蛇口租赁住房新购入项目",
@@ -262,6 +262,15 @@
   }
  ],
  "sse": [
+  {
+   "name": "南方万国数据中心封闭式基础设施证券投资基金",
+   "manager": "南方基金管理股份有限公司",
+   "assetType": "基础设施",
+   "status": "已申报",
+   "acceptDate": "",
+   "updateDate": "2026-12-23",
+   "link": "https://www.sse.com.cn/reits/info/index_detail.shtml?audit_id=32365b0415324627910f547a25dfcb6c"
+  },
   {
    "name": "汇添富上海地产租赁住房封闭式基础设施证券投资基金",
    "manager": "汇添富基金管理股份有限公司",
