@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24 17:25:15",
+ "updated": "2026-12-24 18:12:54",
  "lastTradeDate": "2026-12-24",
- "count": 100,
+ "count": 87,
  "sectors": [
   "产业园",
   "仓储物流",
@@ -716,8 +716,8 @@
     "moneyflow": -1,
     "performance": 0,
     "spread": 0,
-    "stockbond": -1,
-    "total": -3,
+    "stockbond": 0,
+    "total": -2,
     "label": "中性"
    }
   },
@@ -755,8 +755,8 @@
     "moneyflow": -1,
     "performance": 0,
     "spread": 0,
-    "stockbond": -1,
-    "total": 1,
+    "stockbond": 0,
+    "total": 2,
     "label": "中性"
    }
   },
@@ -950,8 +950,8 @@
     "moneyflow": -2,
     "performance": 0,
     "spread": 0,
-    "stockbond": -1,
-    "total": -1,
+    "stockbond": 0,
+    "total": 0,
     "label": "中性"
    }
   },
@@ -1457,8 +1457,8 @@
     "moneyflow": -2,
     "performance": 0,
     "spread": 0,
-    "stockbond": -1,
-    "total": -3,
+    "stockbond": 0,
+    "total": -2,
     "label": "中性"
    }
   },
@@ -1920,13 +1920,13 @@
    "volAnn": 17.7,
    "listDays": 500,
    "signals": {
-    "liquidity": -1,
+    "liquidity": 0,
     "sentiment": -1,
     "moneyflow": -2,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": -4,
+    "total": -3,
     "label": "中性"
    }
   },
@@ -1998,13 +1998,13 @@
    "volAnn": 17.1,
    "listDays": 500,
    "signals": {
-    "liquidity": -1,
+    "liquidity": 0,
     "sentiment": -2,
     "moneyflow": -1,
     "performance": 0,
     "spread": 0,
     "stockbond": 0,
-    "total": -4,
+    "total": -3,
     "label": "中性"
    }
   },
@@ -2276,8 +2276,8 @@
     "moneyflow": -2,
     "performance": 0,
     "spread": 0,
-    "stockbond": -1,
-    "total": -2,
+    "stockbond": 0,
+    "total": -1,
     "label": "中性"
    }
   },
@@ -2432,9 +2432,9 @@
     "moneyflow": 0,
     "performance": 0,
     "spread": 0,
-    "stockbond": 2,
-    "total": 6,
-    "label": "偏强"
+    "stockbond": 0,
+    "total": 4,
+    "label": "中性"
    }
   },
   {
@@ -2549,8 +2549,8 @@
     "moneyflow": -2,
     "performance": 0,
     "spread": 0,
-    "stockbond": -1,
-    "total": -5,
+    "stockbond": 0,
+    "total": -4,
     "label": "中性"
    }
   },
@@ -2627,8 +2627,8 @@
     "moneyflow": -2,
     "performance": 0,
     "spread": 0,
-    "stockbond": -1,
-    "total": -1,
+    "stockbond": 0,
+    "total": 0,
     "label": "中性"
    }
   },
@@ -2783,8 +2783,8 @@
     "moneyflow": 0,
     "performance": 0,
     "spread": 0,
-    "stockbond": -2,
-    "total": 0,
+    "stockbond": 0,
+    "total": 2,
     "label": "中性"
    }
   },
@@ -2861,8 +2861,8 @@
     "moneyflow": -2,
     "performance": 0,
     "spread": 0,
-    "stockbond": -1,
-    "total": -2,
+    "stockbond": 0,
+    "total": -1,
     "label": "中性"
    }
   },
@@ -3374,279 +3374,6 @@
    }
   },
   {
-   "code": "508093.SH",
-   "name": "易方达广西北投高速REIT",
-   "sector": "高速公路",
-   "right": "经营权",
-   "strategy": "周期型",
-   "close": 8.21,
-   "pct": 0.74,
-   "volume": 81700,
-   "amount": 670757.0,
-   "ret5": 0.24,
-   "ret20": -2.73,
-   "ret60": -0.61,
-   "macd": {
-    "dif": -0.0405,
-    "dea": -0.0233,
-    "hist": -0.0343,
-    "cross": null
-   },
-   "rsi14": 42.3,
-   "pctRank": 6.2,
-   "devMA250": null,
-   "amt5": 1099585.0,
-   "amt20": 2174339.0,
-   "amtRatio": 1.3,
-   "sinceIPO": -2.92,
-   "volAnn": 10.0,
-   "listDays": 146,
-   "signals": {
-    "liquidity": -1,
-    "sentiment": -1,
-    "moneyflow": 1,
-    "performance": 0,
-    "spread": 0,
-    "stockbond": 0,
-    "total": -1,
-    "label": "中性"
-   }
-  },
-  {
-   "code": "508095.SH",
-   "name": "国泰海通中建租赁住房REIT",
-   "sector": "保租房",
-   "right": "产权",
-   "strategy": "防御型",
-   "close": 3.11,
-   "pct": 0.42,
-   "volume": 206400,
-   "amount": 641904.0,
-   "ret5": 0.88,
-   "ret20": -0.67,
-   "ret60": null,
-   "macd": {
-    "dif": 0.0083,
-    "dea": 0.0132,
-    "hist": -0.0099,
-    "cross": null
-   },
-   "rsi14": 54.2,
-   "pctRank": 61.9,
-   "devMA250": null,
-   "amt5": 2146257.0,
-   "amt20": 6374187.0,
-   "amtRatio": null,
-   "sinceIPO": 3.67,
-   "volAnn": 11.2,
-   "listDays": 42,
-   "signals": {
-    "liquidity": 2,
-    "sentiment": 0,
-    "moneyflow": 0,
-    "performance": 0,
-    "spread": 0,
-    "stockbond": 0,
-    "total": 2,
-    "label": "中性"
-   }
-  },
-  {
-   "code": "508096.SH",
-   "name": "中航京能国际能源REIT",
-   "sector": "能源",
-   "right": "经营权",
-   "strategy": "防御型",
-   "close": 7.997,
-   "pct": -0.2,
-   "volume": 65700,
-   "amount": 525402.9,
-   "ret5": -1.78,
-   "ret20": -5.53,
-   "ret60": -11.16,
-   "macd": {
-    "dif": -0.1613,
-    "dea": -0.1584,
-    "hist": -0.0059,
-    "cross": null
-   },
-   "rsi14": 14.9,
-   "pctRank": 0.0,
-   "devMA250": -15.13,
-   "amt5": 785967.0,
-   "amt20": 2756893.0,
-   "amtRatio": 0.5,
-   "sinceIPO": -21.47,
-   "volAnn": 13.0,
-   "listDays": 500,
-   "signals": {
-    "liquidity": 0,
-    "sentiment": -2,
-    "moneyflow": -2,
-    "performance": 0,
-    "spread": 0,
-    "stockbond": 0,
-    "total": -4,
-    "label": "中性"
-   }
-  },
-  {
-   "code": "508097.SH",
-   "name": "华泰南京建邺REIT",
-   "sector": "产业园",
-   "right": "产权",
-   "strategy": "周期型",
-   "close": 1.977,
-   "pct": 1.13,
-   "volume": 339200,
-   "amount": 670598.4,
-   "ret5": 1.7,
-   "ret20": -3.56,
-   "ret60": -5.5,
-   "macd": {
-    "dif": -0.0153,
-    "dea": -0.0207,
-    "hist": 0.0108,
-    "cross": null
-   },
-   "rsi14": 49.4,
-   "pctRank": 7.4,
-   "devMA250": -18.14,
-   "amt5": 1813364.0,
-   "amt20": 2745122.0,
-   "amtRatio": 1.12,
-   "sinceIPO": -23.96,
-   "volAnn": 22.8,
-   "listDays": 500,
-   "signals": {
-    "liquidity": 0,
-    "sentiment": 0,
-    "moneyflow": 1,
-    "performance": 0,
-    "spread": 0,
-    "stockbond": 0,
-    "total": 1,
-    "label": "中性"
-   }
-  },
-  {
-   "code": "508098.SH",
-   "name": "嘉实京东仓储物流REIT",
-   "sector": "仓储物流",
-   "right": "产权",
-   "strategy": "周期型",
-   "close": 3.334,
-   "pct": 0.06,
-   "volume": 124100,
-   "amount": 413749.4,
-   "ret5": -0.33,
-   "ret20": 1.15,
-   "ret60": -0.15,
-   "macd": {
-    "dif": 0.013,
-    "dea": 0.008,
-    "hist": 0.01,
-    "cross": null
-   },
-   "rsi14": 57.2,
-   "pctRank": 22.4,
-   "devMA250": -2.84,
-   "amt5": 2028888.0,
-   "amt20": 1645673.0,
-   "amtRatio": 0.57,
-   "sinceIPO": 28.23,
-   "volAnn": 14.6,
-   "listDays": 500,
-   "signals": {
-    "liquidity": -2,
-    "sentiment": 2,
-    "moneyflow": -2,
-    "performance": 0,
-    "spread": 0,
-    "stockbond": 0,
-    "total": -2,
-    "label": "中性"
-   }
-  },
-  {
-   "code": "508099.SH",
-   "name": "建信中关村产业园REIT",
-   "sector": "产业园",
-   "right": "产权",
-   "strategy": "周期型",
-   "close": 1.091,
-   "pct": 0.46,
-   "volume": 3803600,
-   "amount": 4149727.6,
-   "ret5": -2.85,
-   "ret20": -9.98,
-   "ret60": -10.13,
-   "macd": {
-    "dif": -0.0329,
-    "dea": -0.0282,
-    "hist": -0.0092,
-    "cross": null
-   },
-   "rsi14": 36.7,
-   "pctRank": 2.2,
-   "devMA250": -27.95,
-   "amt5": 3248993.0,
-   "amt20": 6385573.0,
-   "amtRatio": 1.09,
-   "sinceIPO": -46.73,
-   "volAnn": 19.1,
-   "listDays": 500,
-   "signals": {
-    "liquidity": 2,
-    "sentiment": -1,
-    "moneyflow": 0,
-    "performance": 0,
-    "spread": 0,
-    "stockbond": 0,
-    "total": 1,
-    "label": "中性"
-   }
-  },
-  {
-   "code": "508600.SH",
-   "name": "汇添富上海地产商业REIT",
-   "sector": "商业不动产",
-   "right": "产权",
-   "strategy": "周期型",
-   "close": 3.031,
-   "pct": -0.66,
-   "volume": 2149800,
-   "amount": 6516043.8,
-   "ret5": -1.17,
-   "ret20": -4.26,
-   "ret60": -13.82,
-   "macd": {
-    "dif": -0.0522,
-    "dea": -0.0514,
-    "hist": -0.0014,
-    "cross": "death"
-   },
-   "rsi14": 28.6,
-   "pctRank": 0.0,
-   "devMA250": null,
-   "amt5": 2162838.0,
-   "amt20": 2609292.0,
-   "amtRatio": 0.77,
-   "sinceIPO": -25.95,
-   "volAnn": 12.4,
-   "listDays": 129,
-   "signals": {
-    "liquidity": 0,
-    "sentiment": -2,
-    "moneyflow": -1,
-    "performance": 0,
-    "spread": 0,
-    "stockbond": 0,
-    "total": -3,
-    "label": "中性"
-   }
-  },
-  {
    "code": "508601.SH",
    "name": "中信建投首农商业REIT",
    "sector": "商业不动产",
@@ -3684,252 +3411,20 @@
     "total": -1,
     "label": "中性"
    }
-  },
-  {
-   "code": "508602.SH",
-   "name": "国泰海通砂之船商业REIT",
-   "sector": "商业不动产",
-   "right": "产权",
-   "strategy": "周期型",
-   "close": 6.206,
-   "pct": 0.1,
-   "volume": 636200,
-   "amount": 3948257.2,
-   "ret5": -0.7,
-   "ret20": 0.76,
-   "ret60": -3.02,
-   "macd": {
-    "dif": -0.0189,
-    "dea": -0.0207,
-    "hist": 0.0038,
-    "cross": null
-   },
-   "rsi14": 40.7,
-   "pctRank": 10.9,
-   "devMA250": null,
-   "amt5": 2892047.0,
-   "amt20": 4872113.0,
-   "amtRatio": 1.07,
-   "sinceIPO": 1.01,
-   "volAnn": 10.3,
-   "listDays": 129,
-   "signals": {
-    "liquidity": 2,
-    "sentiment": -1,
-    "moneyflow": 0,
-    "performance": 0,
-    "spread": 0,
-    "stockbond": 0,
-    "total": 1,
-    "label": "中性"
-   }
-  },
-  {
-   "code": "508603.SH",
-   "name": "中金唯品会商业REIT",
-   "sector": "商业不动产",
-   "right": "产权",
-   "strategy": "周期型",
-   "close": 3.846,
-   "pct": -0.05,
-   "volume": 573000,
-   "amount": 2203758.0,
-   "ret5": 0.44,
-   "ret20": 0.42,
-   "ret60": -0.36,
-   "macd": {
-    "dif": 0.0071,
-    "dea": 0.0031,
-    "hist": 0.008,
-    "cross": null
-   },
-   "rsi14": 58.4,
-   "pctRank": 36.4,
-   "devMA250": null,
-   "amt5": 4381519.0,
-   "amt20": 4634538.0,
-   "amtRatio": 0.95,
-   "sinceIPO": -1.08,
-   "volAnn": 7.3,
-   "listDays": 129,
-   "signals": {
-    "liquidity": 1,
-    "sentiment": 2,
-    "moneyflow": 0,
-    "performance": 0,
-    "spread": 0,
-    "stockbond": 0,
-    "total": 3,
-    "label": "中性"
-   }
-  },
-  {
-   "code": "508605.SH",
-   "name": "华夏保利商业REIT",
-   "sector": "商业不动产",
-   "right": "产权",
-   "strategy": "周期型",
-   "close": 3.568,
-   "pct": 0.08,
-   "volume": 77400,
-   "amount": 276163.2,
-   "ret5": -0.28,
-   "ret20": 2.0,
-   "ret60": null,
-   "macd": {
-    "dif": 0.0035,
-    "dea": 0.0012,
-    "hist": 0.0047,
-    "cross": null
-   },
-   "rsi14": 33.9,
-   "pctRank": 51.6,
-   "devMA250": null,
-   "amt5": 286379.0,
-   "amt20": 3624179.0,
-   "amtRatio": null,
-   "sinceIPO": -0.72,
-   "volAnn": 12.8,
-   "listDays": 31,
-   "signals": {
-    "liquidity": 1,
-    "sentiment": -1,
-    "moneyflow": 0,
-    "performance": 0,
-    "spread": 0,
-    "stockbond": 0,
-    "total": 0,
-    "label": "中性"
-   }
-  },
-  {
-   "code": "508607.SH",
-   "name": "华安陆家嘴商业REIT",
-   "sector": "商业不动产",
-   "right": "产权",
-   "strategy": "周期型",
-   "close": 2.7,
-   "pct": -0.04,
-   "volume": 28499,
-   "amount": 76950.0,
-   "ret5": -0.11,
-   "ret20": -1.1,
-   "ret60": null,
-   "macd": {
-    "dif": -0.0078,
-    "dea": -0.0054,
-    "hist": -0.0046,
-    "cross": null
-   },
-   "rsi14": 19.0,
-   "pctRank": 0.0,
-   "devMA250": null,
-   "amt5": 268052.0,
-   "amt20": 1322628.0,
-   "amtRatio": null,
-   "sinceIPO": -1.14,
-   "volAnn": 2.5,
-   "listDays": 37,
-   "signals": {
-    "liquidity": -2,
-    "sentiment": -2,
-    "moneyflow": 0,
-    "performance": 0,
-    "spread": 0,
-    "stockbond": 0,
-    "total": -4,
-    "label": "中性"
-   }
-  },
-  {
-   "code": "508609.SH",
-   "name": "华安锦江商业REIT",
-   "sector": "商业不动产",
-   "right": "产权",
-   "strategy": "周期型",
-   "close": 2.147,
-   "pct": 0.8,
-   "volume": 338800,
-   "amount": 727403.6,
-   "ret5": 1.08,
-   "ret20": -2.59,
-   "ret60": null,
-   "macd": {
-    "dif": -0.0597,
-    "dea": -0.0724,
-    "hist": 0.0255,
-    "cross": null
-   },
-   "rsi14": 25.1,
-   "pctRank": 20.0,
-   "devMA250": null,
-   "amt5": 365834.0,
-   "amt20": 3100188.0,
-   "amtRatio": null,
-   "sinceIPO": -19.65,
-   "volAnn": 30.5,
-   "listDays": 40,
-   "signals": {
-    "liquidity": 0,
-    "sentiment": -2,
-    "moneyflow": 0,
-    "performance": 0,
-    "spread": 0,
-    "stockbond": 0,
-    "total": -2,
-    "label": "中性"
-   }
-  },
-  {
-   "code": "508610.SH",
-   "name": "广发新城吾悦商业REIT",
-   "sector": "商业不动产",
-   "right": "产权",
-   "strategy": "周期型",
-   "close": 3.2,
-   "pct": 0.44,
-   "volume": 210200,
-   "amount": 672640.0,
-   "ret5": 0.5,
-   "ret20": 0.95,
-   "ret60": null,
-   "macd": {
-    "dif": 0.0039,
-    "dea": 0.0072,
-    "hist": -0.0065,
-    "cross": null
-   },
-   "rsi14": 67.2,
-   "pctRank": 59.1,
-   "devMA250": null,
-   "amt5": 2065395.0,
-   "amt20": 4547357.0,
-   "amtRatio": null,
-   "sinceIPO": 1.98,
-   "volAnn": 20.6,
-   "listDays": 22,
-   "signals": {
-    "liquidity": 1,
-    "sentiment": 2,
-    "moneyflow": 0,
-    "performance": 0,
-    "spread": 0,
-    "stockbond": 1,
-    "total": 4,
-    "label": "中性"
-   }
   }
  ],
  "marketIndex": {
   "code": "932047.CSI",
   "name": "中证REITs全收益",
   "close": 918.78,
-  "pct": 0.14
+  "pct": 0.14,
+  "stale": true,
+  "staleNote": "实时数据获取失败，显示为最近一次成功数据"
  },
  "cycle": {
   "_comment": "四大周期与美林时钟判定（月度手动更新）。bond10y 用于利差因子打分；cycles 各阶段可选：早期/中期/晚期/筑底/启动等；clock 为当前美林时钟象限",
   "updated": "2026-12-24",
-  "bond10y": 1.52,
+  "bond10y": 1.54,
   "pm": {
    "pmi": 49.2,
    "cpi": 0.5,
@@ -4033,11 +3528,11 @@
    },
    "computedAt": "2026-12-24",
    "status": "ok",
-   "asOf": "2026-12-23",
-   "y10": 1.5211,
-   "y10Start": 1.6807,
-   "y10StartDate": "2026-09-23",
-   "d10y60bp": -16.0,
+   "asOf": "2026-12-24",
+   "y10": 1.5367,
+   "y10Start": 1.6738,
+   "y10StartDate": "2026-09-24",
+   "d10y60bp": -13.7,
    "sigma60bp": 4.5,
    "thresholdBp": 5.0,
    "exitBp": 2.5,
@@ -4048,20 +3543,20 @@
    "ratePending": 0,
    "rateDistance": {
     "target": "flat",
-    "bp": 13.5,
-    "label": "距退出下行（转走平）还差 13.5bp（60日变化需回升至 > −2.5bp）",
+    "bp": 11.2,
+    "label": "距退出下行（转走平）还差 11.2bp（60日变化需回升至 > −2.5bp）",
     "critical": false,
     "marginPct": 100,
     "all": {
-     "flat": 13.5,
-     "up": 21.0
+     "flat": 11.2,
+     "up": 18.7
     }
    },
    "state": "definite",
    "stateLabel": "复苏/泡沫",
    "summary": "增长高于趋势（临界）· 利率下行",
    "confidence": "中低",
-   "confidenceNote": "10Y 60日变化 -16.0bp，进入线 ±5.0bp（σ 4.5bp×0.7，下限 5bp）、退出线 ±2.5bp → 利率下行；距退出下行（转走平）还差 13.5bp（60日变化需回升至 > −2.5bp）；PMI 偏离 z3 +0.13σ → 增长高于趋势；距趋势附近（退出高于趋势）还差 0.00σ（临界）",
+   "confidenceNote": "10Y 60日变化 -13.7bp，进入线 ±5.0bp（σ 4.5bp×0.7，下限 5bp）、退出线 ±2.5bp → 利率下行；距退出下行（转走平）还差 11.2bp（60日变化需回升至 > −2.5bp）；PMI 偏离 z3 +0.13σ → 增长高于趋势；距趋势附近（退出高于趋势）还差 0.00σ（临界）",
    "growth": {
     "pmiLatest": 49.4,
     "pmiMonth": "2026-11",
@@ -4105,8 +3600,8 @@
    "leanNote": null,
    "backtest": {
     "from": "2016-03-31",
-    "to": "2026-12-23",
-    "tradingDays": 2684,
+    "to": "2026-12-24",
+    "tradingDays": 2685,
     "switchesPerYear": 4.7,
     "switches": 50,
     "medianStateDays": 50,
@@ -4666,9 +4161,9 @@
     },
     {
      "month": "2026-12",
-     "asOf": "2026-12-23",
-     "y10": 1.5211,
-     "d10y60bp": -16.0,
+     "asOf": "2026-12-24",
+     "y10": 1.5367,
+     "d10y60bp": -13.7,
      "thresholdBp": 5.0,
      "exitBp": 2.5,
      "ratePending": 0,
@@ -4722,36 +4217,36 @@
    "dataStatus": "lagged",
    "rateLeg": {
     "status": "ok",
-    "d10y60bp": -16.0,
-    "from": "2026-09-23",
-    "to": "2026-12-23",
+    "d10y60bp": -13.7,
+    "from": "2026-09-24",
+    "to": "2026-12-24",
     "met": false,
     "source": "东方财富数据中心 RPTA_WEB_TREASURYYIELD · EMM00166466 中国国债收益率10年（中债口径）"
    },
    "spreadLeg": {
     "status": "lagged",
-    "pctileChangePP": 3.4,
+    "pctileChangePP": 2.7,
     "from": "2026-09-23",
     "to": "2026-12-24",
     "basis": "滚动 3 年分位（市值加权），60 个交易日",
     "met": false,
     "source": "data_panel_l1l7.json.propertySpread（scripts/build_spread.py）",
-    "note": "新浪/东财取数覆盖不足（价格 41/69，分派 43/69），沿用缓存"
+    "note": "新浪/东财取数覆盖不足（价格 67/69，分派 61/69），沿用缓存"
    },
-   "asOf": "2026-12-23",
+   "asOf": "2026-12-24",
    "rentLeg": {
     "status": "lagged",
     "asOf": "2026-12-24",
-    "y10Avg1y": 1.723,
+    "y10Avg1y": 1.722,
     "y10AvgPrev1y": 1.741,
-    "rateTailwindBp": 1.8,
-    "y10Now": 1.521,
+    "rateTailwindBp": 1.9,
+    "y10Now": 1.537,
     "y10YearAgo": 1.836,
-    "pointToPointBp": -31.4,
-    "ttmYieldMcap": 5.39,
+    "pointToPointBp": -29.9,
+    "ttmYieldMcap": 5.91,
     "distYoYMedianPct": -0.86,
-    "distDragBp": -4.6,
-    "netBp": -2.9,
+    "distDragBp": -5.1,
+    "netBp": -3.2,
     "dominant": "distribution",
     "text": "分派拖累占优：租金（分派）回落快过利率下行",
     "method": "利率顺风 = −(近 1 年 10Y 日均 − 前 1 年日均)，与 TTM 分派同窗口；点对点（t vs t−365）仅作次要参考。分派拖累 = 市值加权 TTM 分派率 × 分派同比中位数。"
@@ -4933,18 +4428,12 @@
   }
  },
  "revaluation": {
-  "score": 1,
-  "stage": "重估暂停",
+  "score": 0,
+  "stage": "重估缺席",
   "items": [
    {
-    "name": "利率下行趋势",
-    "value": "国债指数60日 +1.27%",
-    "ok": true,
-    "desc": "无风险利率下行是重估的核心驱动力"
-   },
-   {
     "name": "资金中枢抬升",
-    "value": "60/250日成交额比 0.76",
+    "value": "60/250日成交额比 0.77",
     "ok": false,
     "desc": "流动性过剩溢出至 REITs 市场的直接证据"
    },
@@ -4956,7 +4445,7 @@
    },
    {
     "name": "估值分位抬升",
-    "value": "全市场历史分位均值 18%",
+    "value": "全市场历史分位均值 17%",
     "ok": false,
     "desc": "价格系统性站上历史中枢是重估的结果验证"
    }
@@ -4964,11 +4453,11 @@
  },
  "stratSignals": {
   "防御型": {
-   "avg": -0.6,
+   "avg": -0.3,
    "label": "中性"
   },
   "周期型": {
-   "avg": -1.6,
+   "avg": -1.8,
    "label": "中性"
   },
   "扩张型": {
