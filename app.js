@@ -109,14 +109,20 @@ window.__DATA_READY.then(function () {
   // 统一走 fetch + JSON：浏览器/CDN 用 ETag 做条件请求，数据未变时仅一次 304 往返，几乎零流量
   var _srcLoads = {};
   function withScript(src, key, cb) {
-    if (key && window[key]) { cb(); return; }
+    if (key && window[key]) { cb(null); return; }
     if (_srcLoads[src]) { _srcLoads[src].push(cb); return; }
     _srcLoads[src] = [cb];
     var url = src.replace(/\.js$/, ".json");
-    // Cloudflare 镜像若漏部署 JSON，会 200 回退 HTML；配置建议回退到 GitHub Pages
+    // 单站网络/CDN 异常时，配置建议和新闻自动切换另一站点镜像。
     var fallbacks = [url];
     if (url === "advice.json") {
       fallbacks.push("https://xianhuixu.github.io/reits-dashboard/advice.json");
+    }
+    if (url === "news.json") {
+      var onGitHub = /(^|\.)github\.io$/.test(window.location.hostname);
+      fallbacks.push(onGitHub
+        ? "https://reits-dashboard.pages.dev/news.json"
+        : "https://xianhuixu.github.io/reits-dashboard/news.json");
     }
     function parseJsonResponse(r) {
       if (!r.ok) throw new Error("HTTP " + r.status);
@@ -134,13 +140,13 @@ window.__DATA_READY.then(function () {
       if (i >= fallbacks.length) {
         var cbsFail = _srcLoads[src] || []; delete _srcLoads[src];
         console.error(url + " 加载失败（含回退）");
-        cbsFail.forEach(function (f) { try { f(); } catch (err) { console.error("[lazy-src]", err && err.message); } });
+        cbsFail.forEach(function (f) { try { f(new Error(url + " 加载失败")); } catch (err) { console.error("[lazy-src]", err && err.message); } });
         return;
       }
       fetch(fallbacks[i]).then(parseJsonResponse).then(function (j) {
         if (key) window[key] = j;
         var cbs = _srcLoads[src] || []; delete _srcLoads[src];
-        cbs.forEach(function (f) { try { f(); } catch (e) { console.error("[lazy-src]", e && e.message); } });
+        cbs.forEach(function (f) { try { f(null); } catch (e) { console.error("[lazy-src]", e && e.message); } });
       }).catch(function (e) {
         console.warn(fallbacks[i] + " 失败，尝试回退", e && e.message);
         tryAt(i + 1);
@@ -1717,7 +1723,16 @@ LAZY.research.push(function () {
       var active = document.querySelector(subId + ' button[data-v="' + v + '"]');
       if (active) setActiveNav(document.querySelectorAll(subId + " button"), active);
       stagger(target);
-      if (v === "news") withScript("news.js", "REITS_NEWS", function () { runLazy("news"); });
+      if (v === "news") {
+        if (!window.REITS_NEWS) $("newsFeed").innerHTML = '<div class="empty">新闻加载中…</div>';
+        withScript("news.js", "REITS_NEWS", function (err) {
+          if (err) {
+            $("newsFeed").innerHTML = '<div class="empty">新闻加载失败，请切换栏目后重试</div>';
+            return;
+          }
+          runLazy("news");
+        });
+      }
       else if (v.indexOf("proj-") === 0) withScript("projects.js", "REITS_PROJECTS", function () { runLazy("proj"); });
       else if (v === "track") {
         ensureViewModule("track").then(function () {

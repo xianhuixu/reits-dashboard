@@ -20,5 +20,5 @@ test('one sector uses full-width overview, independent core metrics, history and
 test('topbar receives mobile AI settings slot; track reading area has no launcher dock placeholder',()=>{
  const top=html.slice(html.indexOf('id="topbar"'),html.indexOf('</nav>',html.indexOf('id="topbar"')));
  assert.match(top,/id="rdAiTopSlot"/);assert.doesNotMatch(section,/trackAiTools|rdAiArchiveDock/);
- assert.match(html,/app\.js\?v=20261119-layout/);
+ assert.match(html,/app\.js\?v=20261224-news-retry/);
 });

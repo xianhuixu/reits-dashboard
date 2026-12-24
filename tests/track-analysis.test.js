@@ -130,7 +130,7 @@ test("track analysis assets are lazy-loaded only when 赛道透视 opens", () =>
   assert.match(html, /id="trackMetricPanels"/);
   assert.match(html, /id="trackTrendPanels"/);
   assert.match(css, /max-width:640px/);
-  assert.match(html, /<script src="app\.js\?v=20261119-layout" defer>/);
+  assert.match(html, /<script src="app\.js\?v=20261224-news-retry" defer>/);
 });
 
 test("user-requested removal is limited to the two track valuation cards", () => {
