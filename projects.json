@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 09:51:49",
+ "updated": "2026-12-24 00:40:34",
  "ndrc": [
   {
    "name": "招商蛇口租赁住房新购入项目",
@@ -262,6 +262,15 @@
   }
  ],
  "sse": [
+  {
+   "name": "南方万国数据中心封闭式基础设施证券投资基金",
+   "manager": "南方基金管理股份有限公司",
+   "assetType": "基础设施",
+   "status": "已申报",
+   "acceptDate": "",
+   "updateDate": "2026-12-23",
+   "link": "https://www.sse.com.cn/reits/info/index_detail.shtml?audit_id=32365b0415324627910f547a25dfcb6c"
+  },
   {
    "name": "汇添富上海地产租赁住房封闭式基础设施证券投资基金",
    "manager": "汇添富基金管理股份有限公司",
@@ -599,9 +608,9 @@
    "name": "华夏湖北交投楚天高速公路封闭式基础设施证券投资基金",
    "manager": "华夏基金管理有限公司",
    "assetType": "基础设施",
-   "status": "已反馈",
+   "status": "终止(撤回)",
    "acceptDate": "2025-08-22",
-   "updateDate": "2026-04-14",
+   "updateDate": "2026-12-21",
    "link": "https://www.sse.com.cn/reits/info/index_detail.shtml?audit_id=2b703424eb68448aafc7bd18f08e9a69"
   },
   {
@@ -1309,15 +1318,6 @@
    "link": "https://reits.szse.cn/projectdynamic/detail/index.html?id=5000067"
   },
   {
-   "name": "华夏华润电力燃煤发电封闭式基础设施证券投资基金",
-   "type": "首发",
-   "assetType": "基础设施",
-   "status": "注册生效",
-   "originator": "华润电力焦作有限公司",
-   "acceptDate": "2026-05-12",
-   "link": "https://reits.szse.cn/projectdynamic/detail/index.html?id=5000072"
-  },
-  {
    "name": "华夏蜀道集团高速公路封闭式基础设施证券投资基金",
    "type": "首发",
    "assetType": "基础设施",
@@ -1325,6 +1325,15 @@
    "originator": "四川高速公路建设开发集团有限公司",
    "acceptDate": "2026-05-12",
    "link": "https://reits.szse.cn/projectdynamic/detail/index.html?id=5000070"
+  },
+  {
+   "name": "华夏华润电力燃煤发电封闭式基础设施证券投资基金",
+   "type": "首发",
+   "assetType": "基础设施",
+   "status": "注册生效",
+   "originator": "华润电力焦作有限公司",
+   "acceptDate": "2026-05-12",
+   "link": "https://reits.szse.cn/projectdynamic/detail/index.html?id=5000072"
   },
   {
    "name": "中金杭州安居保障性租赁住房封闭式基础设施证券投资基金",
