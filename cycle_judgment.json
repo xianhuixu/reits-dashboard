@@ -801,14 +801,13 @@
       "source": "东方财富数据中心 RPTA_WEB_TREASURYYIELD · EMM00166466 中国国债收益率10年（中债口径）"
     },
     "spreadLeg": {
-      "status": "lagged",
-      "pctileChangePP": 2.7,
+      "status": "ok",
+      "pctileChangePP": -0.3,
       "from": "2026-09-23",
       "to": "2026-12-24",
       "basis": "滚动 3 年分位（市值加权），60 个交易日",
       "met": false,
-      "source": "data_panel_l1l7.json.propertySpread（scripts/build_spread.py）",
-      "note": "新浪/东财取数覆盖不足（价格 67/69，分派 61/69），沿用缓存"
+      "source": "data_panel_l1l7.json.propertySpread（scripts/build_spread.py）"
     },
     "asOf": "2026-12-24",
     "rentLeg": {
@@ -820,10 +819,10 @@
       "y10Now": 1.537,
       "y10YearAgo": 1.836,
       "pointToPointBp": -29.9,
-      "ttmYieldMcap": 5.91,
-      "distYoYMedianPct": -0.86,
-      "distDragBp": -5.1,
-      "netBp": -3.2,
+      "ttmYieldMcap": 5.23,
+      "distYoYMedianPct": -0.8,
+      "distDragBp": -4.2,
+      "netBp": -2.3,
       "dominant": "distribution",
       "text": "分派拖累占优：租金（分派）回落快过利率下行",
       "method": "利率顺风 = −(近 1 年 10Y 日均 − 前 1 年日均)，与 TTM 分派同窗口；点对点（t vs t−365）仅作次要参考。分派拖累 = 市值加权 TTM 分派率 × 分派同比中位数。"
