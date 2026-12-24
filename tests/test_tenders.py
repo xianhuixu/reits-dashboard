@@ -66,11 +66,31 @@ class TenderTests(unittest.TestCase):
         self.assertEqual(result['status'],'partial')
         self.assertEqual(len(result['items']),1)
 
-    def test_daily_schedule_is_independent_of_market_update(self) -> None:
-        workflow=Path('.github/workflows/tenders-update.yml').read_text()
-        self.assertIn("20 1,10 * * *",workflow)
+    def test_failover_installs_scrapling_fetchers_and_matching_browser(self) -> None:
+        workflow=Path('.github/workflows/tenders-failover.yml').read_text()
+        self.assertIn("52 1,10 * * *",workflow)
         self.assertNotIn('fetch_data_em.py',workflow)
+        self.assertIn('pip install -r requirements-tenders.txt',workflow)
+        self.assertIn('scrapling install',workflow)
+        requirements=Path('requirements-tenders.txt').read_text()
+        self.assertIn('scrapling[fetchers]',requirements)
         self.assertIn('pages/builds',workflow)
+
+    def test_public_fallback_parser_keeps_date_link_and_source_label(self) -> None:
+        raw = '''<tr><td><a href="/inviteBid/detail/20261223_660191511.html">雄安写字楼机构间<font>REITs</font>专项计划管理人项目</a></td><td>招标公告</td><td>河北</td><td>2026-12-23</td></tr>'''
+        rows = ft.parse_yfbzb(raw, '/inviteBid/detail/', date(2026, 11, 24))
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]['date'], '2026-12-23')
+        self.assertEqual(rows[0]['source'], 'yfbzb')
+        self.assertIn('转载', rows[0]['summary'])
+
+    def test_public_fallback_success_is_explicitly_degraded(self) -> None:
+        sources = [{'id':'ctbpsp','status':'failed','items':[]}, {'id':'ceb','status':'failed','items':[]},
+                   {'id':'yfbzb','status':'ok','items':[self.item('公募REITs招标公告')]}]
+        p = ft.build_payload({}, sources, '2026-12-24T18:52:00+08:00')
+        self.assertEqual(p['status'], 'degraded')
+        self.assertEqual(p['lastSuccessAt'], '2026-12-24T18:52:00+08:00')
+        self.assertIsNone(p['sources'][0]['lastSuccessAt'])
 
     @staticmethod
     def item(title: str) -> dict:

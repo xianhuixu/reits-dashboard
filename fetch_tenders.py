@@ -20,7 +20,7 @@ LOG = logging.getLogger('tenders')
 TZ = ZoneInfo('Asia/Shanghai')
 ROOT = Path(__file__).resolve().parent
 LIST_URL = 'https://ctbpsp.com/#/bulletinList?keyWords=reits'
-SOURCE_NAMES = {'ctbpsp':'中国招标投标公共服务平台（新站）','ceb':'中国招标投标公共服务平台（官方备用列表）','szwater':'深圳环水集团官网采购公告（补充）'}
+SOURCE_NAMES = {'ctbpsp':'中国招标投标公共服务平台（新站）','ceb':'中国招标投标公共服务平台（官方备用列表）','yfbzb':'乙方宝公开检索（公告转载线索）','szwater':'深圳环水集团官网采购公告（补充）'}
 REITS = re.compile(r'(?<![a-z])reits?(?![a-z])', re.I)
 BID_WORDS = re.compile(r'招标|中标|采购|选聘|遴选|比选|磋商|成交|投标')
 
@@ -160,6 +160,52 @@ def fetch_ctbpsp(cutoff: date) -> dict[str, Any]:
     return {'items':rows,'status':'partial','error':'列表未完成'}
 
 
+def parse_yfbzb(raw: str, detail_path: str, cutoff: date) -> list[dict[str, Any]]:
+    """只读取公开列表展示的标题、发布日期和链接，不读取登录后正文。"""
+    rows: list[dict[str, Any]] = []
+    for tr in re.findall(r'<tr\b[^>]*>(.*?)</tr>', raw, re.S | re.I):
+        link = re.search(r'<a\b[^>]*href=[\"\']([^\"\']*' + re.escape(detail_path) + r'[^\"\']*)[\"\'][^>]*>(.*?)</a>', tr, re.S | re.I)
+        cells = re.findall(r'<td\b[^>]*>(.*?)</td>', tr, re.S | re.I)
+        if not link or len(cells) < 4:
+            continue
+        title = clean(link.group(2))
+        published = clean(cells[-1])
+        if not valid_date(published) or date.fromisoformat(published) < cutoff:
+            continue
+        if REITS.search(title) and '非REIT' not in title.upper():
+            rows.append(dict(item(title, published, 'https://www.yfbzb.com' + link.group(1), 'yfbzb'),
+                             summary='公开公告转载线索（标题及日期），请通过链接核对原公告及后续更正。'))
+    return rows
+
+
+def fetch_yfbzb(cutoff: date) -> dict[str, Any]:
+    """官方主源阻断时，读取公开展示的公告标题列表作为降级补充。"""
+    from playwright.sync_api import sync_playwright
+    rows: list[dict[str, Any]] = []
+    with sync_playwright() as playwright:
+        browser = playwright.chromium.launch(headless=True)
+        try:
+            page = browser.new_page(locale='zh-CN')
+            for category, detail_path in [('invitedBidSearch', '/inviteBid/detail/'), ('winBidSearch', '/winbid/detail/')]:
+                for number in (1, 2):
+                    url = 'https://www.yfbzb.com/search/' + category + '?' + urlencode({
+                        'defaultSearch': 'true', 'keyword': 'REITs', 'pageNo': number, 'pageSize': 30})
+                    page.goto(url, wait_until='domcontentloaded', timeout=45000)
+                    try:
+                        page.wait_for_selector('a[href*="' + detail_path + '"]', timeout=45000)
+                    except Exception as error:
+                        if number == 2 and rows:
+                            return {'items': rows, 'status': 'partial', 'scope': '公开公告转载列表；第二页未取得'}
+                        raise RuntimeError('公开转载列表未加载，不等同于无新增公告') from error
+                    rows.extend(parse_yfbzb(page.content(), detail_path, cutoff))
+                    if '下一页' not in page.locator('body').inner_text():
+                        break
+                    page.wait_for_timeout(800)
+        finally:
+            browser.close()
+    return {'items': rows, 'status': 'ok', 'scope': '公开公告转载列表；仅作降级补充，不代替官方原文'}
+
+
 def fetch_szwater(cutoff: date) -> dict[str, Any]:
     """官网首页公开的最新采购公告作补充，不宣称覆盖历史完整列表。"""
     raw = request_text('https://cg.sz-water.com.cn/')
@@ -180,7 +226,7 @@ def fetch_szwater(cutoff: date) -> dict[str, Any]:
 def merge_items(old: list[dict[str, Any]], new: list[dict[str, Any]], today: date) -> list[dict[str, Any]]:
     """完整标题去重，保留同项目前缀的法律、审计及结果公告。"""
     unique: dict[tuple[str,str],dict[str,Any]] = {}
-    rank = {'ctbpsp':0,'ceb':1,'szwater':2}
+    rank = {'ctbpsp':0,'ceb':1,'yfbzb':2,'szwater':3}
     for row in old+new:
         title = clean(str(row.get('title','')))
         published = row.get('date','')
@@ -208,8 +254,8 @@ def build_payload(previous: dict[str,Any], results: list[dict[str,Any]], checked
         sources.append({k:v for k,v in dict(result,name=SOURCE_NAMES[result['id']],checkedAt=checked,
             count=len(fresh),latestBulletinDate=max((x['date'] for x in fresh),default=None),
             lastSuccessAt=checked if successful else old.get('lastSuccessAt')).items() if k!='items'})
-    # 局部补充源无命中，不能掩盖两个全国性来源均失效。
-    success = any(x['status']=='ok' and x['id'] in ('ctbpsp','ceb') for x in sources)
+    # 企业官网局部补充源无命中，不能掩盖全国公告来源均失效。
+    success = any(x['status']=='ok' and x['id'] in ('ctbpsp','ceb','yfbzb') for x in sources)
     primary = next((x for x in sources if x['id']=='ctbpsp'),{})
     status = 'ok' if primary.get('status')=='ok' else 'degraded' if success or new else 'failed'
     items = merge_items(previous.get('items',[]),new,today)
@@ -222,7 +268,7 @@ def collect(previous: dict[str,Any]) -> dict[str,Any]:
     now = datetime.now(TZ)
     cutoff = now.date()-timedelta(days=30)
     results = []
-    adapters: list[tuple[str,Callable[[date],dict[str,Any]]]] = [('ctbpsp',fetch_ctbpsp),('ceb',fetch_ceb),('szwater',fetch_szwater)]
+    adapters: list[tuple[str,Callable[[date],dict[str,Any]]]] = [('ctbpsp',fetch_ctbpsp),('ceb',fetch_ceb),('yfbzb',fetch_yfbzb),('szwater',fetch_szwater)]
     for source, adapter in adapters:
         try:
             result = adapter(cutoff)

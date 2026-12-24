@@ -147,48 +147,12 @@ def write_news(payload: dict) -> None:
         json.dumps(body, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-def update_tenders_json(new_items: list[dict]) -> None:
-    """同步刷新 tenders.json（tender-feed.js 读取的状态面板 + 合并源）。"""
-    p = ROOT / "tenders.json"
-    prev: dict = {}
-    if p.exists():
-        try:
-            prev = json.loads(p.read_text(encoding="utf-8"))
-        except Exception as e:
-            log(f"tenders.json 读取失败，重建: {e}")
-    now = datetime.now().astimezone()
-    ok = bool(new_items)
-    cutoff = (datetime.now() - timedelta(days=90)).strftime("%Y-%m-%d")
-
-    merged: dict[str, dict] = {}
-    for x in list(prev.get("items", [])) + list(new_items):
-        code = x.get("code") or (x.get("date", "") + x.get("title", ""))
-        if x.get("date", "") >= cutoff and code not in merged:
-            merged[code] = x
-    items = sorted(merged.values(), key=lambda x: (x.get("date", ""), x.get("title", "")), reverse=True)
-
-    sources = [s for s in prev.get("sources", []) if s.get("id") != "ctbpsp"]
-    sources.insert(0, {
-        "id": "ctbpsp",
-        "name": "中国招标投标公共服务平台（新站，Scrapling本机抓取）",
-        "status": "ok" if ok else "failed",
-        "count": len(new_items),
-        "checkedAt": now.isoformat(timespec="seconds"),
-        "lastSuccessAt": now.isoformat(timespec="seconds") if ok else None,
-        "latestBulletinDate": max((x["date"] for x in new_items), default=None),
-    })
-    payload = {
-        "checkedAt": now.isoformat(timespec="seconds"),
-        "lastSuccessAt": now.isoformat(timespec="seconds") if ok else prev.get("lastSuccessAt"),
-        "status": "ok" if ok else prev.get("status", "failed"),
-        "schedule": "本机每日09:47/18:47（Scrapling StealthyFetcher）",
-        "retentionDays": 90,
-        "latestBulletinDate": max((x.get("date", "") for x in items), default=None),
-        "sources": sources,
-        "items": items,
-    }
-    p.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    log(f"tenders.json 已刷新：{len(items)} 条，最新 {payload['latestBulletinDate']}")
+def update_tenders_json(payload: dict) -> None:
+    """按真实来源状态写盘；失败时由调用方保留旧文件，不用空结果刷新日期。"""
+    payload["schedule"] = "云端每日09:52/18:52；本机每日09:47/18:47（北京时间）"
+    (ROOT / "tenders.json").write_text(
+        json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    log(f"tenders.json 已刷新：{len(payload['items'])} 条，最新 {payload['latestBulletinDate']}，状态 {payload['status']}")
 
 
 def git_pull() -> bool:
@@ -235,16 +199,20 @@ def main() -> int:
         log("拉取失败，本次放弃（避免在旧基底上写数据）")
         return 1
 
-    new_items = fetch_ctbpsp(days)
-    if not new_items:
-        log("主源为空，启用备份源")
-        time.sleep(5)
-        new_items = fetch_ceb_backup(days)
+    import fetch_tenders as ft
+    previous_path = ROOT / "tenders.json"
+    previous = json.loads(previous_path.read_text(encoding="utf-8")) if previous_path.exists() else {}
+    tender_payload = ft.collect(previous)
+    if tender_payload["status"] == "failed":
+        log("所有全国公告来源均失败：保留旧公告，不刷新成功时间，不提交空更新")
+        return 1
+    new_items = [x for result in [tender_payload] for x in result.get("items", [])
+                 if x.get("date", "") >= (datetime.now() - timedelta(days=days)).strftime("%Y-%m-%d")]
 
     payload = merge(new_items)
     log(f"合并完成：新增 {payload['_added']} 条，招投标合计 {payload['_total_tenders']} 条")
     write_news(payload)
-    update_tenders_json(new_items)
+    update_tenders_json(tender_payload)
     log("news.js / news.json / tenders.json 已写入")
 
     ok = git_push()

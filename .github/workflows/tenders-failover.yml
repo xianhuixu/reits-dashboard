@@ -74,13 +74,15 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: 安装 Scrapling + Playwright
+      - name: 安装 Scrapling 完整抓取依赖
         if: steps.gate.outputs.stale == 'true'
-        run: pip install scrapling playwright
+        run: pip install -r requirements-tenders.txt
 
-      - name: 安装 Chromium 及系统依赖
+      - name: 安装 Scrapling 与 Chromium 浏览器组件
         if: steps.gate.outputs.stale == 'true'
-        run: python -m playwright install --with-deps chromium
+        run: |
+          scrapling install
+          python -m playwright install --with-deps chromium
 
       - name: 容灾抓取并推送（复用服务器同款脚本）
         if: steps.gate.outputs.stale == 'true'
