@@ -1,23 +1,12 @@
 name: 招投标容灾补抓
-# 设计定位：服务器 cron（每日 09:47/18:47，Scrapling）是主管道；
-# 本工作流是备胎 + 自愈机制——每次运行先检查 tenders.json 最新公告日期，
-# 数据新鲜就直接退出；发现陈旧（≥2 天）才抓取、合并、提交、推送，
-# 主管道任何原因断供后，最迟 13 小时内自动接管。
-# 旧版 tenders-update.yml（纯 requests/普通无头 Chrome）因无法过阿里云 WAF 已废弃删除。
-
+# 独立定时运行；不再用转载源 lastSuccessAt 跳过官方来源核查。
 on:
   schedule:
-    # 北京时间 09:52 / 18:52（UTC 01:52 / 10:52），比服务器晚 5 分钟，避免重复抓取
     - cron: '52 1,10 * * *'
   push:
-    # 工作流文件本身变更时立即触发一次（验证管道可用）
-    paths: [.github/workflows/tenders-failover.yml]
+    branches: [main]
+    paths: [.github/workflows/tenders-failover.yml, fetch_tenders.py, requirements-tenders.txt]
   workflow_dispatch:
-    inputs:
-      force:
-        description: '跳过新鲜度检查，强制抓取（true/false）'
-        required: false
-        default: 'false'
 
 permissions:
   contents: write
@@ -30,98 +19,40 @@ concurrency:
 jobs:
   failover:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
-
-      - name: 准备 main 分支与提交身份
-        run: |
-          git checkout -B main origin/main
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-
-      - name: 新鲜度闸门（管道活性检测）
-        id: gate
-        env:
-          FORCE: ${{ inputs.force }}
-        run: |
-          python3 - <<'EOF'
-          import datetime
-          import json
-          import os
-
-          d = json.load(open('tenders.json', encoding='utf-8'))
-          # 活性信号：lastSuccessAt（每次成功抓取都会刷新）。
-          # 不用公告日期做信号——周末无新公告不代表管道故障，
-          # 而 lastSuccessAt 超过 36h 未更新 = 服务器 cron 确实断了。
-          raw = d.get('lastSuccessAt') or d.get('checkedAt') or ''
-          try:
-              last = datetime.datetime.fromisoformat(raw).astimezone(datetime.timezone.utc)
-              age_h = (datetime.datetime.now(datetime.timezone.utc) - last).total_seconds() / 3600
-          except ValueError:
-              age_h = 9999
-          force = os.environ.get('FORCE', 'false').lower() == 'true'
-          stale = force or age_h > 36
-          print(f'lastSuccessAt={raw or "(空)"} 距今 {age_h:.1f}h force={force} → {"执行抓取" if stale else "管道活跃，退出"}')
-          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
-              f.write(f'stale={str(stale).lower()}\n')
-          EOF
-
       - uses: actions/setup-python@v5
-        if: steps.gate.outputs.stale == 'true'
         with:
           python-version: '3.12'
-
-      - name: 安装 Scrapling 完整抓取依赖
-        if: steps.gate.outputs.stale == 'true'
+      - name: 安装公开页面抓取依赖
         run: pip install -r requirements-tenders.txt
-
-      - name: 安装 Scrapling 与 Chromium 浏览器组件
-        if: steps.gate.outputs.stale == 'true'
+      - name: 安装标准 Chromium
+        run: python -m playwright install --with-deps chromium
+      - name: 抓取公告并记录真实来源状态
+        id: collect
+        continue-on-error: true
+        run: python fetch_tenders.py
+      - name: 发布专用数据（含失败状态）
+        id: publish
         run: |
-          scrapling install
-          python -m playwright install --with-deps chromium
-
-      - name: 容灾抓取并推送（复用服务器同款脚本）
-        if: steps.gate.outputs.stale == 'true'
-        env:
-          TZ: Asia/Shanghai  # 让提交时间戳与公告日期使用北京时间
-        run: python update_tenders_daily.py
-
-      - name: 显式请求 Pages 重建（兜底）
-        if: steps.gate.outputs.stale == 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds" || true
-
-      - name: 接管后复查管道活性
-        id: recheck
-        if: always() && steps.gate.outputs.stale == 'true'
-        run: |
-          python3 - <<'EOF'
-          import datetime
-          import json
-
-          d = json.load(open('tenders.json', encoding='utf-8'))
-          raw = d.get('lastSuccessAt') or d.get('checkedAt') or ''
-          try:
-              last = datetime.datetime.fromisoformat(raw).astimezone(datetime.timezone.utc)
-              age_h = (datetime.datetime.now(datetime.timezone.utc) - last).total_seconds() / 3600
-          except ValueError:
-              age_h = 9999
-          print(f'接管后 lastSuccessAt={raw or "(空)"} 距今 {age_h:.1f}h')
-          # 已接管一次却仍 >60h 无成功记录 = 主备双挂，告警
-          if age_h > 60:
-              raise SystemExit('接管后管道仍无成功记录，触发告警')
-          EOF
-
-      - name: 持续陈旧则开 issue 告警
-        if: always() && steps.gate.outputs.stale == 'true' && steps.recheck.outcome == 'failure'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add tenders.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'data: 招投标独立核查'
+          # 非快进冲突时停止，不覆盖本机同时写入的公告。
+          git pull --rebase origin main
+          git push origin main
+      - name: 显式请求 Pages 重建
+        if: steps.publish.outcome == 'success'
         env:
           GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"
+      - name: 失败状态告警
+        if: always() && steps.collect.outcome == 'failure'
         run: |
-          gh issue create --title "⚠️ 招投标信息流断供超2天（容灾接管失败）" \
-            --body "服务器 cron 与 GitHub 容灾工作流均未恢复数据，请检查 ctbpsp 反爬与管道状态。 $(date -u +%FT%TZ)" \
-            --label "ops-alert" || true
+          echo "::error::本轮全国公告来源未恢复；历史公告已保留，请查看来源状态与独立检索补充。"
+          exit 1

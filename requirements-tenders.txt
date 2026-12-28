@@ -1,3 +1,2 @@
-requests==2.33.1
-scrapling[fetchers]==0.4.15
-playwright==1.62.0
+requests>=2.32,<3
+playwright>=1.50,<2

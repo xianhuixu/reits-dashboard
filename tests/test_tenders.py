@@ -66,14 +66,16 @@ class TenderTests(unittest.TestCase):
         self.assertEqual(result['status'],'partial')
         self.assertEqual(len(result['items']),1)
 
-    def test_failover_installs_scrapling_fetchers_and_matching_browser(self) -> None:
+    def test_failover_tracks_failure_and_uses_standard_browser(self) -> None:
         workflow=Path('.github/workflows/tenders-failover.yml').read_text()
         self.assertIn("52 1,10 * * *",workflow)
         self.assertNotIn('fetch_data_em.py',workflow)
         self.assertIn('pip install -r requirements-tenders.txt',workflow)
-        self.assertIn('scrapling install',workflow)
+        self.assertIn('playwright install --with-deps chromium',workflow)
+        self.assertIn('git add tenders.json',workflow)
+        self.assertNotIn('steps.gate',workflow)
         requirements=Path('requirements-tenders.txt').read_text()
-        self.assertIn('scrapling[fetchers]',requirements)
+        self.assertNotIn('scrapling',requirements)
         self.assertIn('pages/builds',workflow)
 
     def test_public_fallback_parser_keeps_date_link_and_source_label(self) -> None:
@@ -91,6 +93,15 @@ class TenderTests(unittest.TestCase):
         self.assertEqual(p['status'], 'degraded')
         self.assertEqual(p['lastSuccessAt'], '2026-12-24T18:52:00+08:00')
         self.assertIsNone(p['sources'][0]['lastSuccessAt'])
+
+    def test_xiongan_official_visible_rows_use_publication_not_deadline(self):
+        raw = '''<tr><td>服务</td><td><a class="datagrid-link" href="/fzbzq/003001/20261223/notice.html">雄安机构间REITs专项计划管理人项目</a></td><td><span data-count="2026/12/30 09:00:00"></span></td><td>2026-12-23 22:19</td></tr>'''
+        p = ft.parse_xiongan(raw, date(2026,12,1))
+        self.assertEqual(p['items'][0]['date'], '2026-12-23')
+        self.assertEqual(p['items'][0]['source'], 'xiongan')
+        self.assertEqual(p['items'][0]['url'], 'https://ebidding.chinaxiongan.cn/fzbzq/003001/20261223/notice.html')
+        with self.assertRaises(ValueError):
+            ft.parse_xiongan('<html>访问异常</html>', date(2026,12,1))
 
     @staticmethod
     def item(title: str) -> dict:

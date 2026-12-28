@@ -12,7 +12,7 @@ import time
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Any, Callable
-from urllib.parse import quote, urlencode, urlparse
+from urllib.parse import quote, urlencode, urlparse, urljoin
 import requests
 from zoneinfo import ZoneInfo
 
@@ -20,7 +20,7 @@ LOG = logging.getLogger('tenders')
 TZ = ZoneInfo('Asia/Shanghai')
 ROOT = Path(__file__).resolve().parent
 LIST_URL = 'https://ctbpsp.com/#/bulletinList?keyWords=reits'
-SOURCE_NAMES = {'ctbpsp':'中国招标投标公共服务平台（新站）','ceb':'中国招标投标公共服务平台（官方备用列表）','yfbzb':'乙方宝公开检索（公告转载线索）','szwater':'深圳环水集团官网采购公告（补充）'}
+SOURCE_NAMES = {'ctbpsp':'中国招标投标公共服务平台（新站）','ceb':'中国招标投标公共服务平台（官方备用列表）','yfbzb':'乙方宝公开检索（公告转载线索）','szwater':'深圳环水集团官网采购公告（补充）','xiongan':'雄安集团电子招标采购交易平台（官方补充）'}
 REITS = re.compile(r'(?<![a-z])reits?(?![a-z])', re.I)
 BID_WORDS = re.compile(r'招标|中标|采购|选聘|遴选|比选|磋商|成交|投标')
 
@@ -35,7 +35,7 @@ def request_text(url: str) -> str:
             return response.text
         except (requests.RequestException, ValueError) as error:
             LOG.warning('请求失败 %s attempt=%d: %s', urlparse(url).netloc, attempt+1, error)
-            if attempt == 1:
+            if attempt == 1 or (getattr(error, 'response', None) is not None and error.response.status_code in (401, 403, 405, 429)):
                 raise
             time.sleep(2)
     raise RuntimeError('请求未完成')
@@ -223,10 +223,37 @@ def fetch_szwater(cutoff: date) -> dict[str, Any]:
     return {'items':rows,'status':'ok','scope':'官网首页最新公告，仅作补充'}
 
 
+def parse_xiongan(raw: str, cutoff: date) -> dict[str, Any]:
+    """只读取集团官网公开首页的真实标题、公告链接与发布时间。"""
+    base = 'https://ebidding.chinaxiongan.cn/'
+    rows = []
+    valid_rows = 0
+    for tr in re.findall(r'<tr\b[^>]*>(.*?)</tr>', raw, re.S | re.I):
+        link = re.search(r'<a\b[^>]*class=["\']datagrid-link["\'][^>]*href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', tr, re.S | re.I)
+        dates = re.findall(r'<td\b[^>]*>\s*(20\d{2}-\d{2}-\d{2})\s+\d{2}:\d{2}\s*</td>', tr)
+        if not link or not dates or not valid_date(dates[-1]):
+            continue
+        url = urljoin(base, link.group(1))
+        if urlparse(url).netloc != 'ebidding.chinaxiongan.cn' or not url.endswith('.html'):
+            continue
+        valid_rows += 1
+        title = clean(link.group(2))
+        published = dates[-1]
+        if REITS.search(title) and date.fromisoformat(published) >= cutoff:
+            rows.append(dict(item(title, published, url, 'xiongan'), summary='雄安集团采购官网公开公告；以原文及后续更正为准。'))
+    if not valid_rows:
+        raise ValueError('雄安集团公告首页结构缺失，不能确认空结果')
+    return {'items': rows, 'status': 'ok', 'scope': '集团官网首页最新公告，仅为局部补充，不代表全国覆盖'}
+
+
+def fetch_xiongan(cutoff: date) -> dict[str, Any]:
+    return parse_xiongan(request_text('https://ebidding.chinaxiongan.cn/'), cutoff)
+
+
 def merge_items(old: list[dict[str, Any]], new: list[dict[str, Any]], today: date) -> list[dict[str, Any]]:
     """完整标题去重，保留同项目前缀的法律、审计及结果公告。"""
     unique: dict[tuple[str,str],dict[str,Any]] = {}
-    rank = {'ctbpsp':0,'ceb':1,'yfbzb':2,'szwater':3}
+    rank = {'ctbpsp':0,'ceb':1,'xiongan':1,'szwater':1,'yfbzb':2}
     for row in old+new:
         title = clean(str(row.get('title','')))
         published = row.get('date','')
@@ -260,7 +287,7 @@ def build_payload(previous: dict[str,Any], results: list[dict[str,Any]], checked
     status = 'ok' if primary.get('status')=='ok' else 'degraded' if success or new else 'failed'
     items = merge_items(previous.get('items',[]),new,today)
     return {'checkedAt':checked,'lastSuccessAt':checked if success else previous.get('lastSuccessAt'),
-            'status':status,'schedule':'云端每日09:20/18:20；本机补充09:50/18:50（北京时间；Mac需开机联网）','retentionDays':90,
+            'status':status,'schedule':'云端每日09:52/18:52；本机补充按现有配置运行（北京时间）','retentionDays':90,
             'latestBulletinDate':max((x['date'] for x in items),default=None),'sources':sources,'items':items}
 
 
@@ -268,7 +295,7 @@ def collect(previous: dict[str,Any]) -> dict[str,Any]:
     now = datetime.now(TZ)
     cutoff = now.date()-timedelta(days=30)
     results = []
-    adapters: list[tuple[str,Callable[[date],dict[str,Any]]]] = [('ctbpsp',fetch_ctbpsp),('ceb',fetch_ceb),('yfbzb',fetch_yfbzb),('szwater',fetch_szwater)]
+    adapters: list[tuple[str,Callable[[date],dict[str,Any]]]] = [('ctbpsp',fetch_ctbpsp),('ceb',fetch_ceb),('yfbzb',fetch_yfbzb),('szwater',fetch_szwater),('xiongan',fetch_xiongan)]
     for source, adapter in adapters:
         try:
             result = adapter(cutoff)

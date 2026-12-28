@@ -1,0 +1,29 @@
+{
+  "checkedAt": "2026-12-28T11:36:25+08:00",
+  "status": "partial",
+  "scope": "独立公开检索（非全国全量）；官方原文与明确标注的转载线索分列，主源失败不视为恢复。",
+  "items": [
+    {
+      "code": "search_510974caf198e6a01192",
+      "date": "2026-12-23",
+      "title": "雄安鑫城资产运营有限公司写字楼机构间REITs专项计划管理人项目",
+      "url": "https://ebidding.chinaxiongan.cn/fzbzq/003001/20261223/dc7b2b0c-cbf3-4eb3-9581-57c1ee6fd408.html",
+      "media": "雄安集团电子招标采购交易平台",
+      "summary": "官方公告：机构间REITs专项计划管理人询比采购；响应截止2026-12-30 09:00（以更正公告为准）。",
+      "source": "websearch",
+      "verification": "official",
+      "tag": "招投标"
+    },
+    {
+      "code": "search_f8e6f29213777e0b0264",
+      "date": "2026-12-24",
+      "title": "如东产业集团基础设施REITs基金管理人及计划管理人选聘项目招标公告",
+      "url": "https://www.arrbid.com/biddetail/2026-81FDEE685D444F49AB0F3039262EF770.html",
+      "media": "立达标讯（转载线索）",
+      "summary": "公开转载：拟选聘公募基金及专项计划管理人，投标截止2027-01-14 09:00；原文据称在南通公共资源交易网，尚未核实原始公告链接。",
+      "source": "websearch",
+      "verification": "repost",
+      "tag": "招投标"
+    }
+  ]
+}
