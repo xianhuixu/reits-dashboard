@@ -1,17 +1,39 @@
 {
-  "checkedAt": "2026-12-28T11:36:25+08:00",
+  "checkedAt": "2026-12-28T17:48:12+08:00",
   "status": "partial",
-  "scope": "独立公开检索（非全国全量）；官方原文与明确标注的转载线索分列，主源失败不视为恢复。",
+  "scope": "独立公开检索（非全国全量），重点近7天招投标、结果及更正；可核实官方原文和明确标注的公开转载线索分列，主源失败不视为恢复。",
   "items": [
     {
-      "code": "search_510974caf198e6a01192",
-      "date": "2026-12-23",
-      "title": "雄安鑫城资产运营有限公司写字楼机构间REITs专项计划管理人项目",
-      "url": "https://ebidding.chinaxiongan.cn/fzbzq/003001/20261223/dc7b2b0c-cbf3-4eb3-9581-57c1ee6fd408.html",
-      "media": "雄安集团电子招标采购交易平台",
-      "summary": "官方公告：机构间REITs专项计划管理人询比采购；响应截止2026-12-30 09:00（以更正公告为准）。",
+      "code": "search_0000fe329a708f4a5af4",
+      "date": "2026-12-28",
+      "title": "贵州水投贵阳市水务环境集团白云水务有限公司机构间REITs项目资产评估机构采购项目中标结果公示",
+      "url": "https://www.arrbid.com/biddetail/2026-4A5A8DFDCDC44D989F337172775EE040.html",
+      "media": "立达标讯（转载线索）",
+      "summary": "公开转载公告正文显示评估机构中标结果为深圳市瑞联资产房地产土地评估有限公司，金额19.8万元；不是新招标，原公告平台尚未核实。",
+      "source": "websearch",
+      "verification": "repost",
+      "tag": "招投标"
+    },
+    {
+      "code": "search_00009eef39ff04053e0b",
+      "date": "2026-12-25",
+      "title": "徐州市轨道交通类REITs项目资产评估服务采购项目询比公告（资格后审）",
+      "url": "https://www.xzdtjt.com/article/6/162/9498.html",
+      "media": "徐州地铁集团官方网站",
+      "summary": "官方公告：以壹号线公司部分固定资产及轨道交通经营资产拟发行类REITs，选聘发行及存续期评估机构；估算40万元，报名至12月30日17:00，响应截止2027-01-05 10:00。",
       "source": "websearch",
       "verification": "official",
+      "tag": "招投标"
+    },
+    {
+      "code": "search_00009cee60d01faf2e67",
+      "date": "2026-12-25",
+      "title": "贵州水投贵阳市水务环境集团白云水务有限公司机构间REITs项目法律顾问采购项目（二次）询比采购公告",
+      "url": "https://www.lbtong.cn/zhaobiao/info/97515.html",
+      "media": "律标通（转载线索）",
+      "summary": "公开转载：二次选聘法律顾问，采购文件获取截至12月29日17:00；响应截止时间及正式公告直链尚未核实。",
+      "source": "websearch",
+      "verification": "repost",
       "tag": "招投标"
     },
     {
@@ -23,6 +45,28 @@
       "summary": "公开转载：拟选聘公募基金及专项计划管理人，投标截止2027-01-14 09:00；原文据称在南通公共资源交易网，尚未核实原始公告链接。",
       "source": "websearch",
       "verification": "repost",
+      "tag": "招投标"
+    },
+    {
+      "code": "search_0000697f28a389c121c9",
+      "date": "2026-12-24",
+      "title": "贵州水投贵阳市水务环境集团白云水务有限公司机构间REITs项目资产评估机构采购项目候选人公示",
+      "url": "https://www.arrbid.com/biddetail/2026-4E3FC36AA0884FEC8AE6D591A08FE427.html",
+      "media": "立达标讯（转载线索）",
+      "summary": "公开转载：评估机构第一候选人为深圳市瑞联资产房地产土地评估有限公司，报价19.8万元；12月28日另有结果公示，原文平台尚未核实。",
+      "source": "websearch",
+      "verification": "repost",
+      "tag": "招投标"
+    },
+    {
+      "code": "search_510974caf198e6a01192",
+      "date": "2026-12-23",
+      "title": "雄安鑫城资产运营有限公司写字楼机构间REITs专项计划管理人项目",
+      "url": "https://ebidding.chinaxiongan.cn/fzbzq/003001/20261223/dc7b2b0c-cbf3-4eb3-9581-57c1ee6fd408.html",
+      "media": "雄安集团电子招标采购交易平台",
+      "summary": "官方公告：机构间REITs专项计划管理人询比采购；响应截止2026-12-30 09:00（以更正公告为准）。",
+      "source": "websearch",
+      "verification": "official",
       "tag": "招投标"
     }
   ]
