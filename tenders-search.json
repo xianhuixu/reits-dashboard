@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-28T17:48:12+08:00",
+  "checkedAt": "2026-12-29T08:48:28+08:00",
   "status": "partial",
-  "scope": "独立公开检索（非全国全量），重点近7天招投标、结果及更正；可核实官方原文和明确标注的公开转载线索分列，主源失败不视为恢复。",
+  "scope": "独立公开检索（非全国全量），重点近7天及仍在期限内的招投标、结果和更正；可核实官方原文和明确标注的公开转载线索分列，主源失败不视为恢复。",
   "items": [
     {
       "code": "search_0000fe329a708f4a5af4",
@@ -37,6 +37,17 @@
       "tag": "招投标"
     },
     {
+      "code": "search_000026d019433ff60506",
+      "date": "2026-12-25",
+      "title": "天津港集团公司REITs项目申报中标候选人公示",
+      "url": "https://www.bidcenter.com.cn/news-462065669-4.html",
+      "media": "采招网（转载线索）",
+      "summary": "转载正文显示候选人公示期12月25日至28日；天津港阳光智采平台官网列表可交叉核对标题，具体候选人名称及正式公告直链尚未核实，不是新增招标。",
+      "source": "websearch",
+      "verification": "repost",
+      "tag": "招投标"
+    },
+    {
       "code": "search_f8e6f29213777e0b0264",
       "date": "2026-12-24",
       "title": "如东产业集团基础设施REITs基金管理人及计划管理人选聘项目招标公告",
@@ -67,6 +78,39 @@
       "summary": "官方公告：机构间REITs专项计划管理人询比采购；响应截止2026-12-30 09:00（以更正公告为准）。",
       "source": "websearch",
       "verification": "official",
+      "tag": "招投标"
+    },
+    {
+      "code": "search_0000761ab0a457ed0593",
+      "date": "2026-12-22",
+      "title": "中核汇能有限公司类REITs一期首次续发项目管理服务采购结果公告",
+      "url": "https://www.arrbid.com/biddetail/2026-F82292C74DF14741BDF6A26FB2726F5F.html",
+      "media": "立达标讯（转载线索）",
+      "summary": "公开转载公告正文：HNGS-XJD-26-02395，中选人为中国人保资产管理有限公司；已完成选聘，不是新的管理人招标，官方原始公告直链尚未核实。",
+      "source": "websearch",
+      "verification": "repost",
+      "tag": "招投标"
+    },
+    {
+      "code": "search_0000d2d2e25df04f4d59",
+      "date": "2026-12-18",
+      "title": "泉州水务水利基础设施公募基金（REITs）项目的服务机构采购更正公告",
+      "url": "https://www.jinrongzhaobiao.com/news-da68a02aade3a41d64b1883b9ca15edc/",
+      "media": "金融招标网（转载线索）",
+      "summary": "公开转载更正事项页面显示获取投标码和投标截止均为2027-01-04 09:00；具体更正条款与正式公告直链尚未核实，须以泉州国资阳光集中采购平台为准。",
+      "source": "websearch",
+      "verification": "repost",
+      "tag": "招投标"
+    },
+    {
+      "code": "search_00007d3c6192a310c7ae",
+      "date": "2026-12-14",
+      "title": "泉州水务水利基础设施公募基金（REITs）项目的服务机构采购招标公告",
+      "url": "https://www.yfbzb.com/inviteBid/detail/20261214_657232610.html",
+      "media": "乙方宝（转载线索）",
+      "summary": "公开转载公告：泉州原水运营有限公司选聘基金管理人、计划管理人及财务顾问，接受至多3家组成联合体，基金及计划管理人须同一控制体系；发行费用限价800万元，存续费用限价净资产0.22%/年，投标截止2027-01-04 09:00。另有12月18日更正，资格及最终条款以官方文件为准。",
+      "source": "websearch",
+      "verification": "repost",
       "tag": "招投标"
     }
   ]
