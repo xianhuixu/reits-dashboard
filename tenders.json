@@ -1,17 +1,17 @@
 {
-  "checkedAt": "2026-12-30T02:20:10+08:00",
-  "lastSuccessAt": "2026-12-30T02:20:10+08:00",
+  "checkedAt": "2026-12-30T16:44:03+08:00",
+  "lastSuccessAt": "2026-12-30T16:44:03+08:00",
   "status": "degraded",
   "schedule": "云端每日09:52/18:52；本机补充按现有配置运行（北京时间）",
   "retentionDays": 90,
-  "latestBulletinDate": "2026-12-29",
+  "latestBulletinDate": "2026-12-30",
   "sources": [
     {
       "status": "failed",
       "error": "公开列表未加载：访问验证、登录限制或源站异常；不等同于无新增公告",
       "id": "ctbpsp",
       "name": "中国招标投标公共服务平台（新站）",
-      "checkedAt": "2026-12-30T02:20:10+08:00",
+      "checkedAt": "2026-12-30T16:44:03+08:00",
       "count": 0,
       "latestBulletinDate": null,
       "lastSuccessAt": null
@@ -21,7 +21,7 @@
       "error": "405 Client Error: Not Allowed for url: https://bulletin.cebpubservice.com/xxfbcmses/search/bulletin.html?searchDate=2026-11-30&dates=30&word=REITs&page=1",
       "id": "ceb",
       "name": "中国招标投标公共服务平台（官方备用列表）",
-      "checkedAt": "2026-12-30T02:20:10+08:00",
+      "checkedAt": "2026-12-30T16:44:03+08:00",
       "count": 0,
       "latestBulletinDate": null,
       "lastSuccessAt": null
@@ -31,33 +31,83 @@
       "scope": "公开公告转载列表；仅作降级补充，不代替官方原文",
       "id": "yfbzb",
       "name": "乙方宝公开检索（公告转载线索）",
-      "checkedAt": "2026-12-30T02:20:10+08:00",
-      "count": 79,
-      "latestBulletinDate": "2026-12-29",
-      "lastSuccessAt": "2026-12-30T02:20:10+08:00"
+      "checkedAt": "2026-12-30T16:44:03+08:00",
+      "count": 84,
+      "latestBulletinDate": "2026-12-30",
+      "lastSuccessAt": "2026-12-30T16:44:03+08:00"
     },
     {
       "status": "ok",
       "scope": "官网首页最新公告，仅作补充",
       "id": "szwater",
       "name": "深圳环水集团官网采购公告（补充）",
-      "checkedAt": "2026-12-30T02:20:10+08:00",
+      "checkedAt": "2026-12-30T16:44:03+08:00",
       "count": 0,
       "latestBulletinDate": null,
-      "lastSuccessAt": "2026-12-30T02:20:10+08:00"
+      "lastSuccessAt": "2026-12-30T16:44:03+08:00"
     },
     {
       "status": "ok",
       "scope": "集团官网首页最新公告，仅为局部补充，不代表全国覆盖",
       "id": "xiongan",
       "name": "雄安集团电子招标采购交易平台（官方补充）",
-      "checkedAt": "2026-12-30T02:20:10+08:00",
+      "checkedAt": "2026-12-30T16:44:03+08:00",
       "count": 1,
       "latestBulletinDate": "2026-12-29",
-      "lastSuccessAt": "2026-12-30T02:20:10+08:00"
+      "lastSuccessAt": "2026-12-30T16:44:03+08:00"
     }
   ],
   "items": [
+    {
+      "code": "bid_d9adcd71b6218745322a",
+      "date": "2026-12-30",
+      "title": "贵州水投贵阳市水务环境集团白云水务有限公司机构间REITs项目法律顾问采购项目(二次)交易特殊情况",
+      "url": "https://www.yfbzb.com/winbid/detail/20261230_662003100.html",
+      "source": "yfbzb",
+      "tag": "招投标",
+      "media": "乙方宝公开检索（公告转载线索）",
+      "summary": "公开公告转载线索（标题及日期），请通过链接核对原公告及后续更正。"
+    },
+    {
+      "code": "bid_5b44e95ff55f84c20ab4",
+      "date": "2026-12-30",
+      "title": "山东通达产业投资发展集团有限公司资产支持专项计划（类REITs）管理人暨销售机构选聘采购项目招标公告",
+      "url": "https://www.yfbzb.com/inviteBid/detail/20261230_661828647.html",
+      "source": "yfbzb",
+      "tag": "招投标",
+      "media": "乙方宝公开检索（公告转载线索）",
+      "summary": "公开公告转载线索（标题及日期），请通过链接核对原公告及后续更正。"
+    },
+    {
+      "code": "bid_079190a9511189434d73",
+      "date": "2026-12-30",
+      "title": "保租房机构间REITs项目计划管理人采购招标公告",
+      "url": "https://www.yfbzb.com/inviteBid/detail/20261230_662007291.html",
+      "source": "yfbzb",
+      "tag": "招投标",
+      "media": "乙方宝公开检索（公告转载线索）",
+      "summary": "公开公告转载线索（标题及日期），请通过链接核对原公告及后续更正。"
+    },
+    {
+      "code": "bid_06878260d6a0a2b90bdb",
+      "date": "2026-12-30",
+      "title": "保租房机构间REITs项目现金流预测机构采购",
+      "url": "https://www.yfbzb.com/inviteBid/detail/20261230_661862484.html",
+      "source": "yfbzb",
+      "tag": "招投标",
+      "media": "乙方宝公开检索（公告转载线索）",
+      "summary": "公开公告转载线索（标题及日期），请通过链接核对原公告及后续更正。"
+    },
+    {
+      "code": "bid_c551ffcc0b56b92c3378",
+      "date": "2026-12-30",
+      "title": "保租房机构间REITs项目审计单位采购",
+      "url": "https://www.yfbzb.com/inviteBid/detail/20261230_661862521.html",
+      "source": "yfbzb",
+      "tag": "招投标",
+      "media": "乙方宝公开检索（公告转载线索）",
+      "summary": "公开公告转载线索（标题及日期），请通过链接核对原公告及后续更正。"
+    },
     {
       "code": "bid_a63db8db0294ab29bba8",
       "date": "2026-12-29",
