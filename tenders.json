@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-31T16:40:18+08:00",
-  "lastSuccessAt": "2026-12-31T16:40:18+08:00",
+  "checkedAt": "2027-01-01T02:17:29+08:00",
+  "lastSuccessAt": "2027-01-01T02:17:29+08:00",
   "status": "degraded",
   "schedule": "云端每日09:52/18:52；本机补充按现有配置运行（北京时间）",
   "retentionDays": 90,
@@ -11,17 +11,17 @@
       "error": "公开列表未加载：访问验证、登录限制或源站异常；不等同于无新增公告",
       "id": "ctbpsp",
       "name": "中国招标投标公共服务平台（新站）",
-      "checkedAt": "2026-12-31T16:40:18+08:00",
+      "checkedAt": "2027-01-01T02:17:29+08:00",
       "count": 0,
       "latestBulletinDate": null,
       "lastSuccessAt": null
     },
     {
       "status": "failed",
-      "error": "405 Client Error: Not Allowed for url: https://bulletin.cebpubservice.com/xxfbcmses/search/bulletin.html?searchDate=2026-12-01&dates=30&word=REITs&page=1",
+      "error": "405 Client Error: Not Allowed for url: https://bulletin.cebpubservice.com/xxfbcmses/search/bulletin.html?searchDate=2026-12-02&dates=30&word=REITs&page=1",
       "id": "ceb",
       "name": "中国招标投标公共服务平台（官方备用列表）",
-      "checkedAt": "2026-12-31T16:40:18+08:00",
+      "checkedAt": "2027-01-01T02:17:29+08:00",
       "count": 0,
       "latestBulletinDate": null,
       "lastSuccessAt": null
@@ -31,33 +31,53 @@
       "scope": "公开公告转载列表；仅作降级补充，不代替官方原文",
       "id": "yfbzb",
       "name": "乙方宝公开检索（公告转载线索）",
-      "checkedAt": "2026-12-31T16:40:18+08:00",
-      "count": 85,
+      "checkedAt": "2027-01-01T02:17:29+08:00",
+      "count": 87,
       "latestBulletinDate": "2026-12-31",
-      "lastSuccessAt": "2026-12-31T16:40:18+08:00"
+      "lastSuccessAt": "2027-01-01T02:17:29+08:00"
     },
     {
       "status": "ok",
       "scope": "官网首页最新公告，仅作补充",
       "id": "szwater",
       "name": "深圳环水集团官网采购公告（补充）",
-      "checkedAt": "2026-12-31T16:40:18+08:00",
+      "checkedAt": "2027-01-01T02:17:29+08:00",
       "count": 0,
       "latestBulletinDate": null,
-      "lastSuccessAt": "2026-12-31T16:40:18+08:00"
+      "lastSuccessAt": "2027-01-01T02:17:29+08:00"
     },
     {
       "status": "ok",
       "scope": "集团官网首页最新公告，仅为局部补充，不代表全国覆盖",
       "id": "xiongan",
       "name": "雄安集团电子招标采购交易平台（官方补充）",
-      "checkedAt": "2026-12-31T16:40:18+08:00",
+      "checkedAt": "2027-01-01T02:17:29+08:00",
       "count": 1,
       "latestBulletinDate": "2026-12-29",
-      "lastSuccessAt": "2026-12-31T16:40:18+08:00"
+      "lastSuccessAt": "2027-01-01T02:17:29+08:00"
     }
   ],
   "items": [
+    {
+      "code": "bid_08b0c4f50d7179a127a6",
+      "date": "2026-12-31",
+      "title": "招募银行间私募REITs受托管理机构项目",
+      "url": "https://www.yfbzb.com/winbid/detail/20261231_662449342.html",
+      "source": "yfbzb",
+      "tag": "招投标",
+      "media": "乙方宝公开检索（公告转载线索）",
+      "summary": "公开公告转载线索（标题及日期），请通过链接核对原公告及后续更正。"
+    },
+    {
+      "code": "bid_c459c1775ec62c9dc1a1",
+      "date": "2026-12-31",
+      "title": "招募银行间私募REITs主承销商项目",
+      "url": "https://www.yfbzb.com/winbid/detail/20261231_662449334.html",
+      "source": "yfbzb",
+      "tag": "招投标",
+      "media": "乙方宝公开检索（公告转载线索）",
+      "summary": "公开公告转载线索（标题及日期），请通过链接核对原公告及后续更正。"
+    },
     {
       "code": "bid_9a7b2d04bcc1f9bb259e",
       "date": "2026-12-31",
@@ -69,10 +89,40 @@
       "summary": "公开公告转载线索（标题及日期），请通过链接核对原公告及后续更正。"
     },
     {
+      "code": "bid_65721dac8dae0f70b112",
+      "date": "2026-12-31",
+      "title": "天津港集团公司REITs项目申报中标结果公告",
+      "url": "https://www.yfbzb.com/winbid/detail/20261231_662440349.html",
+      "source": "yfbzb",
+      "tag": "招投标",
+      "media": "乙方宝公开检索（公告转载线索）",
+      "summary": "公开公告转载线索（标题及日期），请通过链接核对原公告及后续更正。"
+    },
+    {
+      "code": "bid_a7097915759617fc69e8",
+      "date": "2026-12-31",
+      "title": "合肥高新城市发展集团有限公司机构间REITs托管、监管账户合作金融机构比选结果公告",
+      "url": "https://www.yfbzb.com/winbid/detail/20261231_662410755.html",
+      "source": "yfbzb",
+      "tag": "招投标",
+      "media": "乙方宝公开检索（公告转载线索）",
+      "summary": "公开公告转载线索（标题及日期），请通过链接核对原公告及后续更正。"
+    },
+    {
       "code": "bid_e5136efe10c62253db0e",
       "date": "2026-12-31",
       "title": "义马市热力供热资产支持证券（类REITs）牵头券商服务项目",
       "url": "https://www.yfbzb.com/winbid/detail/20261231_662194569.html",
+      "source": "yfbzb",
+      "tag": "招投标",
+      "media": "乙方宝公开检索（公告转载线索）",
+      "summary": "公开公告转载线索（标题及日期），请通过链接核对原公告及后续更正。"
+    },
+    {
+      "code": "bid_976fdd2792207a66c746",
+      "date": "2026-12-31",
+      "title": "2026年REITS范围内CCTV视频监控系统故障点位进行维修采购公告",
+      "url": "https://www.yfbzb.com/inviteBid/detail/20261231_662520684.html",
       "source": "yfbzb",
       "tag": "招投标",
       "media": "乙方宝公开检索（公告转载线索）",
@@ -452,7 +502,7 @@
       "code": "bid_fdbad2064ec9ddc6e647",
       "date": "2026-12-21",
       "title": "2026中核汇能类REITs续发项目法律服务采购结果公告",
-      "url": "https://www.yfbzb.com/winbid/detail/20261221_660439215.html",
+      "url": "https://www.yfbzb.com/winbid/detail/20261221_659137658.html",
       "source": "yfbzb",
       "tag": "招投标",
       "media": "乙方宝公开检索（公告转载线索）",
