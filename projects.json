@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 01:07:07",
+ "updated": "2027-01-02 01:29:04",
  "ndrc": [
   {
    "name": "贵阳投发筑巢保障性租赁住房项目",
@@ -334,9 +334,9 @@
    "name": "中金温州公用水利封闭式基础设施证券投资基金",
    "manager": "中金基金管理有限公司",
    "assetType": "基础设施",
-   "status": "已反馈",
+   "status": "通过（注册生效）",
    "acceptDate": "2026-08-20",
-   "updateDate": "2026-11-19",
+   "updateDate": "2026-12-30",
    "link": "https://www.sse.com.cn/reits/info/index_detail.shtml?audit_id=c330717c560146148c72a9a3bdeb4de8"
   },
   {
@@ -424,9 +424,9 @@
    "name": "国联安复星封闭式商业不动产证券投资基金",
    "manager": "国联安基金管理有限公司",
    "assetType": "商业不动产",
-   "status": "已反馈",
+   "status": "通过（注册生效）",
    "acceptDate": "2026-03-30",
-   "updateDate": "2026-11-03",
+   "updateDate": "2026-12-30",
    "link": "https://www.sse.com.cn/reits/info/index_detail.shtml?audit_id=7c28dbd738914f278d7b55b510cf44e9"
   },
   {
@@ -1272,7 +1272,7 @@
    "name": "中金中国绿发封闭式商业不动产证券投资基金",
    "type": "首发",
    "assetType": "商业不动产",
-   "status": "已问询",
+   "status": "注册生效",
    "originator": "鲁能集团有限公司;山东绿发商业管理有限公司",
    "acceptDate": "2026-08-25",
    "link": "https://reits.szse.cn/projectdynamic/detail/index.html?id=5000078"
