@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T02:17:29+08:00",
+  "checkedAt": "2027-01-01T16:56:56+08:00",
   "lastSuccessAt": "2027-01-01T02:17:29+08:00",
   "status": "degraded",
   "schedule": "云端每日09:52/18:52；本机补充按现有配置运行（北京时间）",
@@ -11,7 +11,7 @@
       "error": "公开列表未加载：访问验证、登录限制或源站异常；不等同于无新增公告",
       "id": "ctbpsp",
       "name": "中国招标投标公共服务平台（新站）",
-      "checkedAt": "2027-01-01T02:17:29+08:00",
+      "checkedAt": "2027-01-01T16:56:56+08:00",
       "count": 0,
       "latestBulletinDate": null,
       "lastSuccessAt": null
@@ -21,19 +21,19 @@
       "error": "405 Client Error: Not Allowed for url: https://bulletin.cebpubservice.com/xxfbcmses/search/bulletin.html?searchDate=2026-12-02&dates=30&word=REITs&page=1",
       "id": "ceb",
       "name": "中国招标投标公共服务平台（官方备用列表）",
-      "checkedAt": "2027-01-01T02:17:29+08:00",
+      "checkedAt": "2027-01-01T16:56:56+08:00",
       "count": 0,
       "latestBulletinDate": null,
       "lastSuccessAt": null
     },
     {
-      "status": "ok",
-      "scope": "公开公告转载列表；仅作降级补充，不代替官方原文",
+      "status": "failed",
+      "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.yfbzb.com/search/invitedBidSearch?defaultSearch=true&keyword=REITs&pageNo=1&pageSize=30\", waiting until \"domcontentloaded\"\n",
       "id": "yfbzb",
       "name": "乙方宝公开检索（公告转载线索）",
-      "checkedAt": "2027-01-01T02:17:29+08:00",
-      "count": 87,
-      "latestBulletinDate": "2026-12-31",
+      "checkedAt": "2027-01-01T16:56:56+08:00",
+      "count": 0,
+      "latestBulletinDate": null,
       "lastSuccessAt": "2027-01-01T02:17:29+08:00"
     },
     {
@@ -41,20 +41,20 @@
       "scope": "官网首页最新公告，仅作补充",
       "id": "szwater",
       "name": "深圳环水集团官网采购公告（补充）",
-      "checkedAt": "2027-01-01T02:17:29+08:00",
+      "checkedAt": "2027-01-01T16:56:56+08:00",
       "count": 0,
       "latestBulletinDate": null,
-      "lastSuccessAt": "2027-01-01T02:17:29+08:00"
+      "lastSuccessAt": "2027-01-01T16:56:56+08:00"
     },
     {
       "status": "ok",
       "scope": "集团官网首页最新公告，仅为局部补充，不代表全国覆盖",
       "id": "xiongan",
       "name": "雄安集团电子招标采购交易平台（官方补充）",
-      "checkedAt": "2027-01-01T02:17:29+08:00",
+      "checkedAt": "2027-01-01T16:56:56+08:00",
       "count": 1,
       "latestBulletinDate": "2026-12-29",
-      "lastSuccessAt": "2027-01-01T02:17:29+08:00"
+      "lastSuccessAt": "2027-01-01T16:56:56+08:00"
     }
   ],
   "items": [
